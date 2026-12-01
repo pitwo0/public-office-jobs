@@ -838,8 +838,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-20T20:47:43.167+00:00",
-      "lastAttemptAt": "2026-10-26T04:44:25.282+00:00",
-      "lastSuccessAt": "2026-10-26T04:44:25.282+00:00",
+      "lastAttemptAt": "2026-12-01T01:58:14.129+00:00",
+      "lastSuccessAt": "2026-12-01T01:58:14.129+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-304649": {
@@ -889,8 +889,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-13T08:12:30.129+00:00",
-      "lastAttemptAt": "2026-10-31T21:31:17.995+00:00",
-      "lastSuccessAt": "2026-10-31T21:31:17.995+00:00",
+      "lastAttemptAt": "2026-12-01T01:58:17.131+00:00",
+      "lastSuccessAt": "2026-12-01T01:58:17.131+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-304341": {
@@ -9111,18 +9111,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.16",
-        "closing_raw": "26.12.01 D+0",
+        "closing_raw": "26.12.01 D-Day",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=306979",
-        "list_page": 7,
+        "list_page": 8,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-30T08:16:32.780+00:00",
+      "lastSeenAt": "2026-12-01T01:58:04.906+00:00",
       "lastAttemptAt": "2026-11-15T18:49:39.114+00:00",
       "lastSuccessAt": "2026-11-15T18:49:39.114+00:00"
     },
@@ -9296,8 +9296,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-30T08:16:32.780+00:00",
-      "lastAttemptAt": "2026-11-24T22:24:34.061+00:00",
-      "lastSuccessAt": "2026-11-24T22:24:34.061+00:00"
+      "lastAttemptAt": "2026-12-01T01:58:11.058+00:00",
+      "lastSuccessAt": "2026-12-01T01:58:11.058+00:00"
     },
     "job-alio-307104": {
       "state": "queued",
@@ -10753,7 +10753,7 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.11.27",
-        "closing_raw": "26.12.11 D-10",
+        "closing_raw": "26.12.11 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -10764,7 +10764,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-30T08:16:28.963+00:00",
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
       "lastAttemptAt": "2026-11-29T07:23:01.992+00:00",
       "lastSuccessAt": "2026-11-29T07:23:01.992+00:00"
     },
@@ -10778,7 +10778,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.27",
-        "closing_raw": "26.12.17 D-16",
+        "closing_raw": "26.12.17 D-15",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -10789,7 +10789,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-30T08:16:28.963+00:00",
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
       "lastAttemptAt": "2026-11-29T07:23:12.841+00:00",
       "lastSuccessAt": "2026-11-29T07:23:12.841+00:00"
     },
@@ -10853,7 +10853,7 @@
         "region_raw": "부산",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.14 D-13",
+        "closing_raw": "26.12.14 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -10864,9 +10864,172 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-30T08:16:28.963+00:00",
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
       "lastAttemptAt": "2026-11-30T08:16:36.903+00:00",
       "lastSuccessAt": "2026-11-30T08:16:36.903+00:00"
+    },
+    "job-alio-307635": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307635",
+        "idx": "307635",
+        "title": "한전KPS(주) 대구경북전력지사 단기노무원 채용(영주지점)",
+        "org": "한전KPS(주)",
+        "region_raw": "경북",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.01",
+        "closing_raw": "26.12.03 D-1",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307635",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307597": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307597",
+        "idx": "307597",
+        "title": "2026년도 제1차 사업지원팀 기간제 근로자(일반계약직) 채용 공고",
+        "org": "한국농업기술진흥원",
+        "region_raw": "전북",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.01",
+        "closing_raw": "26.12.11 D-9",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307597",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307528": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307528",
+        "idx": "307528",
+        "title": "한국토지주택공사 광주전남지역본부 기간제근로자(사업관리) 채용공고(2026.12)",
+        "org": "한국토지주택공사",
+        "region_raw": "전남광주",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.01",
+        "closing_raw": "26.12.15 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307528",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307628": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307628",
+        "idx": "307628",
+        "title": "2027년 한국노인인력개발원 기간제 근로자(장애인 제한경쟁) 채용 공고",
+        "org": "한국노인인력개발원",
+        "region_raw": "서울 외 11",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.11.30",
+        "closing_raw": "26.12.14 D-12",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307628",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307626": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307626",
+        "idx": "307626",
+        "title": "2027년 한국노인인력개발원 기간제 근로자(보훈 제한경쟁) 채용 공고",
+        "org": "한국노인인력개발원",
+        "region_raw": "서울 외 11",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.11.30",
+        "closing_raw": "26.12.14 D-12",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307626",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307621": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307621",
+        "idx": "307621",
+        "title": "2027년 1분기 한국노인인력개발원 기간제 근로자 채용 공고",
+        "org": "한국노인인력개발원",
+        "region_raw": "서울 외 9",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.11.30",
+        "closing_raw": "26.12.14 D-12",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307621",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+    },
+    "job-alio-307615": {
+      "state": "published",
+      "row": {
+        "id": "job-alio-307615",
+        "idx": "307615",
+        "title": "[전북혈액원] 비정규직 한시적 근로자(사무보조원) 채용공고",
+        "org": "대한적십자사",
+        "region_raw": "전북",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.11.30",
+        "closing_raw": "26.12.15 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307615",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
+      "lastAttemptAt": "2026-12-01T01:58:08.063+00:00",
+      "lastSuccessAt": "2026-12-01T01:58:08.063+00:00"
     }
   },
   "candidates": {
@@ -16990,84 +17153,6 @@
         "url": "https://job.alio.go.kr/recruitview.do?idx=305159",
         "sha256": "9c29f9c87fc0522b339407bd96ec1cb1d7c83ec0ac852292af2f73142a948f58",
         "receivedAt": "2026-10-25T04:38:49.498+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-9b35a50f16081c6c": {
-      "id": "job-alio-304654:auto-9b35a50f16081c6c",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "글로벌전략(연구직)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-8e1a4c2f826c84c2": {
-      "id": "job-alio-304654:auto-8e1a4c2f826c84c2",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "시스템혁신(전문연구직)(~'28.05.31.)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-2dbe5cff464cfa28": {
-      "id": "job-alio-304654:auto-2dbe5cff464cfa28",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "시스템혁신(전문연구직)(~2년)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-ac2cca9d46dac647": {
-      "id": "job-alio-304654:auto-ac2cca9d46dac647",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "글로벌전략(전문연구직)(~'27.02.28.)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-d0b5484af1aa96ae": {
-      "id": "job-alio-304654:auto-d0b5484af1aa96ae",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "글로벌전략(전문연구직)(~'27.12.31.)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304654:auto-694f43f5119a1863": {
-      "id": "job-alio-304654:auto-694f43f5119a1863",
-      "noticeId": "job-alio-304654",
-      "rawUnitName": "중소·벤처기술혁신정책(전문연구직)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
-        "sha256": "25a102221a2fede8abb3c1a153ff12ea5a63535acc8f04e40a2d65de0f88d459",
-        "receivedAt": "2026-10-26T04:44:25.282+00:00"
       },
       "employmentEvidence": "비정규직"
     },
@@ -27652,8 +27737,86 @@
         "receivedAt": "2026-11-30T08:16:47.784+00:00"
       },
       "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-9b35a50f16081c6c": {
+      "id": "job-alio-304654:auto-9b35a50f16081c6c",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "글로벌전략(연구직)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-8e1a4c2f826c84c2": {
+      "id": "job-alio-304654:auto-8e1a4c2f826c84c2",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "시스템혁신(전문연구직)(~'28.05.31.)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-2dbe5cff464cfa28": {
+      "id": "job-alio-304654:auto-2dbe5cff464cfa28",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "시스템혁신(전문연구직)(~2년)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-ac2cca9d46dac647": {
+      "id": "job-alio-304654:auto-ac2cca9d46dac647",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "글로벌전략(전문연구직)(~'27.02.28.)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-d0b5484af1aa96ae": {
+      "id": "job-alio-304654:auto-d0b5484af1aa96ae",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "글로벌전략(전문연구직)(~'27.12.31.)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304654:auto-694f43f5119a1863": {
+      "id": "job-alio-304654:auto-694f43f5119a1863",
+      "noticeId": "job-alio-304654",
+      "rawUnitName": "중소·벤처기술혁신정책(전문연구직)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304654",
+        "sha256": "bfc885f009d3a83181f88959d160ffc2f269387584b43176a23362c705e92383",
+        "receivedAt": "2026-12-01T01:58:14.129+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 8,
+  "nextPage": 2,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
