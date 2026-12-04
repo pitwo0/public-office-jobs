@@ -267,9 +267,9 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-23T04:43:40.398+00:00",
-      "lastAttemptAt": "2026-10-26T13:00:10.443+00:00",
+      "lastAttemptAt": "2026-12-04T07:54:19.249+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error",
-      "lastSuccessAt": "2026-10-10T05:50:34.850+00:00"
+      "lastSuccessAt": "2026-12-04T07:54:19.249+00:00"
     },
     "job-alio-304776": {
       "state": "published",
@@ -1599,8 +1599,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-14T12:43:50.363+00:00",
-      "lastAttemptAt": "2026-11-01T21:59:53.791+00:00",
-      "lastSuccessAt": "2026-11-01T21:59:53.791+00:00"
+      "lastAttemptAt": "2026-12-04T07:54:21.932+00:00",
+      "lastSuccessAt": "2026-12-04T07:54:21.932+00:00"
     },
     "job-alio-304948": {
       "state": "held",
@@ -10519,8 +10519,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-30T08:16:28.963+00:00",
-      "lastAttemptAt": "2026-11-26T08:13:55.757+00:00",
-      "lastSuccessAt": "2026-11-26T08:13:55.757+00:00"
+      "lastAttemptAt": "2026-12-04T07:54:16.184+00:00",
+      "lastSuccessAt": "2026-12-04T07:54:16.184+00:00"
     },
     "job-alio-307500": {
       "state": "queued",
@@ -10753,18 +10753,18 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.11.27",
-        "closing_raw": "26.12.11 D-9",
+        "closing_raw": "26.12.11 D-6",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307550",
-        "list_page": 1,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00",
       "lastAttemptAt": "2026-11-29T07:23:01.992+00:00",
       "lastSuccessAt": "2026-11-29T07:23:01.992+00:00"
     },
@@ -10853,18 +10853,18 @@
         "region_raw": "부산",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.14 D-12",
+        "closing_raw": "26.12.14 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307567",
-        "list_page": 1,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00",
       "lastAttemptAt": "2026-11-30T08:16:36.903+00:00",
       "lastSuccessAt": "2026-11-30T08:16:36.903+00:00"
     },
@@ -10901,18 +10901,18 @@
         "region_raw": "전북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.01",
-        "closing_raw": "26.12.11 D-7",
+        "closing_raw": "26.12.11 D-6",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307597",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307528": {
       "state": "queued",
@@ -10924,18 +10924,18 @@
         "region_raw": "전남광주",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.01",
-        "closing_raw": "26.12.15 D-11",
+        "closing_raw": "26.12.15 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307528",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307628": {
       "state": "queued",
@@ -10947,18 +10947,18 @@
         "region_raw": "서울 외 11",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.14 D-10",
+        "closing_raw": "26.12.14 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307628",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307626": {
       "state": "queued",
@@ -10970,18 +10970,18 @@
         "region_raw": "서울 외 11",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.14 D-10",
+        "closing_raw": "26.12.14 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307626",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307621": {
       "state": "queued",
@@ -10993,18 +10993,18 @@
         "region_raw": "서울 외 9",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.14 D-12",
+        "closing_raw": "26.12.14 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307621",
-        "list_page": 1,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-01T01:58:02.112+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307615": {
       "state": "published",
@@ -11016,18 +11016,18 @@
         "region_raw": "전북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.30",
-        "closing_raw": "26.12.15 D-13",
+        "closing_raw": "26.12.15 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307615",
-        "list_page": 1,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-01T01:58:02.112+00:00",
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00",
       "lastAttemptAt": "2026-12-01T01:58:08.063+00:00",
       "lastSuccessAt": "2026-12-01T01:58:08.063+00:00"
     },
@@ -11041,7 +11041,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.03",
-        "closing_raw": "26.12.21 D-17",
+        "closing_raw": "26.12.21 D-16",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -11052,7 +11052,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:41.277+00:00"
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
     },
     "job-alio-307729": {
       "state": "queued",
@@ -11064,7 +11064,7 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.03",
-        "closing_raw": "26.12.18 D-14",
+        "closing_raw": "26.12.18 D-13",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -11075,7 +11075,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:41.277+00:00"
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
     },
     "job-alio-307727": {
       "state": "queued",
@@ -11087,7 +11087,7 @@
         "region_raw": "부산",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.02",
-        "closing_raw": "26.12.09 D-5",
+        "closing_raw": "26.12.09 D-4",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -11098,7 +11098,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:41.277+00:00"
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
     },
     "job-alio-307725": {
       "state": "queued",
@@ -11342,18 +11342,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.01",
-        "closing_raw": "26.12.16 D-12",
+        "closing_raw": "26.12.16 D-11",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307669",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
     },
     "job-alio-307641": {
       "state": "queued",
@@ -11365,18 +11365,181 @@
         "region_raw": "전남광주",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.01",
-        "closing_raw": "26.12.17 D-13",
+        "closing_raw": "26.12.17 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307641",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-03T07:12:44.922+00:00"
+      "lastSeenAt": "2026-12-04T07:54:09.532+00:00"
+    },
+    "job-alio-307850": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307850",
+        "idx": "307850",
+        "title": "노사발전재단 2027-01호 대체직원 채용",
+        "org": "노사발전재단",
+        "region_raw": "서울",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.22 D-17",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307850",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
+    },
+    "job-alio-307842": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307842",
+        "idx": "307842",
+        "title": "2026년 제4차 한국자활복지개발원 직원채용 공고",
+        "org": "재단법인 한국자활복지개발원",
+        "region_raw": "서울 외 1",
+        "employment_raw": "무기계약직 외 2",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.18 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
+    },
+    "job-alio-307841": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307841",
+        "idx": "307841",
+        "title": "한국환경공단 국가물산업클러스터 인재창업육성부 기간제 근로자(촉탁 다급) 채용 공고",
+        "org": "한국환경공단",
+        "region_raw": "대구",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.18 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307841",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
+    },
+    "job-alio-307833": {
+      "state": "published",
+      "row": {
+        "id": "job-alio-307833",
+        "idx": "307833",
+        "title": "[근로복지공단] 공무직(근로자정보입력원) 및 기간제(사무원, 퇴직연금운영요원) 채용 공고",
+        "org": "근로복지공단",
+        "region_raw": "울산",
+        "employment_raw": "무기계약직 외 1",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.11 D-6",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307833",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00",
+      "lastAttemptAt": "2026-12-04T07:54:12.895+00:00",
+      "lastSuccessAt": "2026-12-04T07:54:12.895+00:00"
+    },
+    "job-alio-307810": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307810",
+        "idx": "307810",
+        "title": "한국폴리텍대학 창원캠퍼스 행정지원직(사무직원 휴직 대체인력) 채용 공고",
+        "org": "학교법인한국폴리텍",
+        "region_raw": "경남",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.13 D-8",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307810",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
+    },
+    "job-alio-307769": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307769",
+        "idx": "307769",
+        "title": "한국토지주택공사 경기남부지역본부 기간제근로자 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "경기",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.18 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307769",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
+    },
+    "job-alio-307766": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-307766",
+        "idx": "307766",
+        "title": "[한국수자원공사] 예천수도지사 특수직(수탁운영_지방상수도 고객관리) 채용 공고",
+        "org": "한국수자원공사",
+        "region_raw": "경북",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.04",
+        "closing_raw": "26.12.18 D-13",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=307766",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-04T07:54:06.731+00:00"
     }
   },
   "candidates": {
@@ -14798,58 +14961,6 @@
         "receivedAt": "2026-10-09T22:37:13.981+00:00"
       },
       "employmentEvidence": "기간제근로자 (시드볼트센터) 영상편집"
-    },
-    "job-alio-304793:auto-18eb8514e7acd21e": {
-      "id": "job-alio-304793:auto-18eb8514e7acd21e",
-      "noticeId": "job-alio-304793",
-      "rawUnitName": "연구직(정규직) 5급(A07)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
-        "sha256": "b92519cb6188bab6a4c6bec74b2722ff76a3711c0fb80f556dc2c592eea92809",
-        "receivedAt": "2026-10-10T05:50:34.850+00:00"
-      },
-      "employmentEvidence": "연구직(정규직) 5급(A07)"
-    },
-    "job-alio-304793:auto-b6dca703caabc1cd": {
-      "id": "job-alio-304793:auto-b6dca703caabc1cd",
-      "noticeId": "job-alio-304793",
-      "rawUnitName": "행정직(정규직) 5급(A08)",
-      "status": "held",
-      "reason": "not_target_employment",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
-        "sha256": "b92519cb6188bab6a4c6bec74b2722ff76a3711c0fb80f556dc2c592eea92809",
-        "receivedAt": "2026-10-10T05:50:34.850+00:00"
-      },
-      "employmentEvidence": "행정직(정규직) 5급(A08)"
-    },
-    "job-alio-304793:auto-c1027676f5f9e031": {
-      "id": "job-alio-304793:auto-c1027676f5f9e031",
-      "noticeId": "job-alio-304793",
-      "rawUnitName": "전산직(정규직) 5급(A09)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
-        "sha256": "b92519cb6188bab6a4c6bec74b2722ff76a3711c0fb80f556dc2c592eea92809",
-        "receivedAt": "2026-10-10T05:50:34.850+00:00"
-      },
-      "employmentEvidence": "전산직(정규직) 5급(A09)"
-    },
-    "job-alio-304793:auto-5fca28f6fd78152e": {
-      "id": "job-alio-304793:auto-5fca28f6fd78152e",
-      "noticeId": "job-alio-304793",
-      "rawUnitName": "전산직(계약직) 5급(B12)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
-        "sha256": "b92519cb6188bab6a4c6bec74b2722ff76a3711c0fb80f556dc2c592eea92809",
-        "receivedAt": "2026-10-10T05:50:34.850+00:00"
-      },
-      "employmentEvidence": "전산직(계약직) 5급(B12)"
     },
     "job-alio-304999:auto-9ef9a42c7eaaaf5b": {
       "id": "job-alio-304999:auto-9ef9a42c7eaaaf5b",
@@ -28162,8 +28273,86 @@
         "receivedAt": "2026-12-03T07:13:00.333+00:00"
       },
       "employmentEvidence": "비정규직"
+    },
+    "job-alio-307833:auto-7fd7bd87710716f3": {
+      "id": "job-alio-307833:auto-7fd7bd87710716f3",
+      "noticeId": "job-alio-307833",
+      "rawUnitName": "근로자정보입력원(공무직)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307833",
+        "sha256": "94ed81d27da0fcb88c902b1c874e0fc9b59d254e85953692d03b13f3d10813c2",
+        "receivedAt": "2026-12-04T07:54:12.895+00:00"
+      },
+      "employmentEvidence": "무기계약직,비정규직"
+    },
+    "job-alio-307833:auto-f0b33e82c0145ca4": {
+      "id": "job-alio-307833:auto-f0b33e82c0145ca4",
+      "noticeId": "job-alio-307833",
+      "rawUnitName": "퇴직연금운영요원(기간제)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307833",
+        "sha256": "94ed81d27da0fcb88c902b1c874e0fc9b59d254e85953692d03b13f3d10813c2",
+        "receivedAt": "2026-12-04T07:54:12.895+00:00"
+      },
+      "employmentEvidence": "퇴직연금운영요원(기간제)"
+    },
+    "job-alio-304793:auto-18eb8514e7acd21e": {
+      "id": "job-alio-304793:auto-18eb8514e7acd21e",
+      "noticeId": "job-alio-304793",
+      "rawUnitName": "연구직(정규직) 5급(A07)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
+        "sha256": "09f16a94ea01f55d28a76f2adddf5551e0501220f54f9d521eaf7287b7132aa0",
+        "receivedAt": "2026-12-04T07:54:19.249+00:00"
+      },
+      "employmentEvidence": "연구직(정규직) 5급(A07)"
+    },
+    "job-alio-304793:auto-b6dca703caabc1cd": {
+      "id": "job-alio-304793:auto-b6dca703caabc1cd",
+      "noticeId": "job-alio-304793",
+      "rawUnitName": "행정직(정규직) 5급(A08)",
+      "status": "held",
+      "reason": "not_target_employment",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
+        "sha256": "09f16a94ea01f55d28a76f2adddf5551e0501220f54f9d521eaf7287b7132aa0",
+        "receivedAt": "2026-12-04T07:54:19.249+00:00"
+      },
+      "employmentEvidence": "행정직(정규직) 5급(A08)"
+    },
+    "job-alio-304793:auto-c1027676f5f9e031": {
+      "id": "job-alio-304793:auto-c1027676f5f9e031",
+      "noticeId": "job-alio-304793",
+      "rawUnitName": "전산직(정규직) 5급(A09)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
+        "sha256": "09f16a94ea01f55d28a76f2adddf5551e0501220f54f9d521eaf7287b7132aa0",
+        "receivedAt": "2026-12-04T07:54:19.249+00:00"
+      },
+      "employmentEvidence": "전산직(정규직) 5급(A09)"
+    },
+    "job-alio-304793:auto-5fca28f6fd78152e": {
+      "id": "job-alio-304793:auto-5fca28f6fd78152e",
+      "noticeId": "job-alio-304793",
+      "rawUnitName": "전산직(계약직) 5급(B12)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304793",
+        "sha256": "09f16a94ea01f55d28a76f2adddf5551e0501220f54f9d521eaf7287b7132aa0",
+        "receivedAt": "2026-12-04T07:54:19.249+00:00"
+      },
+      "employmentEvidence": "전산직(계약직) 5급(B12)"
     }
   },
-  "nextPage": 3,
+  "nextPage": 4,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
