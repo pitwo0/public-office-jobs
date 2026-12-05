@@ -1,24 +1,24 @@
 {
-  "startedAt": "2026-12-04T20:47:48+00:00",
+  "startedAt": "2026-12-05T07:42:06+00:00",
   "mode": "live",
   "records": [
     {
-      "id": "job-alio-307810",
-      "status": "added",
-      "unitCount": 1
+      "id": "job-alio-307862",
+      "status": "held",
+      "unitCount": 0
     },
     {
-      "id": "job-alio-307486",
+      "id": "job-alio-307306",
       "status": "unchanged",
       "unitCount": 1
     },
     {
-      "id": "job-alio-306027",
+      "id": "job-alio-305398",
       "status": "results_changed",
-      "unitCount": 1
+      "unitCount": 2
     },
     {
-      "id": "job-alio-305633",
+      "id": "job-alio-304778",
       "status": "unchanged",
       "unitCount": 1
     }
@@ -27,19 +27,12 @@
   "newRemoteRequests": 6,
   "status": "success",
   "noticeCount": 203,
-  "added": 1,
+  "added": 0,
   "changedIds": [
-    "job-alio-306027"
+    "job-alio-305398"
   ],
-  "deadlineEvents": [
-    {
-      "id": "job-alio-307468",
-      "from": "open",
-      "to": "deadline_elapsed",
-      "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
-    }
-  ],
+  "deadlineEvents": [],
   "actualListPages": 2,
   "preservedFailedIds": [],
-  "finishedAt": "2026-12-04T20:48:06+00:00"
+  "finishedAt": "2026-12-05T07:42:21+00:00"
 }
