@@ -4000,8 +4000,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-15T16:59:06.001+00:00",
-      "lastAttemptAt": "2026-11-04T06:17:26.045+00:00",
-      "lastSuccessAt": "2026-11-04T06:17:26.045+00:00"
+      "lastAttemptAt": "2026-12-05T20:27:22.434+00:00",
+      "lastSuccessAt": "2026-12-05T20:27:22.434+00:00"
     },
     "job-alio-305633": {
       "state": "published",
@@ -6032,8 +6032,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-01T21:59:42.347+00:00",
-      "lastAttemptAt": "2026-10-27T05:01:27.074+00:00",
-      "lastSuccessAt": "2026-10-27T05:01:27.074+00:00"
+      "lastAttemptAt": "2026-12-05T20:27:19.653+00:00",
+      "lastSuccessAt": "2026-12-05T20:27:19.653+00:00"
     },
     "job-alio-306193": {
       "state": "published",
@@ -9760,18 +9760,18 @@
         "region_raw": "울산",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.19",
-        "closing_raw": "26.12.10 D-11",
+        "closing_raw": "26.12.10 D-4",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307234",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-28T19:59:06.589+00:00",
+      "lastSeenAt": "2026-12-05T20:27:11.786+00:00",
       "lastAttemptAt": "2026-11-28T19:59:11.889+00:00",
       "lastSuccessAt": "2026-11-28T19:59:11.889+00:00"
     },
@@ -9979,18 +9979,18 @@
         "region_raw": "충북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.20",
-        "closing_raw": "26.12.06 D-7",
+        "closing_raw": "26.12.06 D+0",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307306",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-28T19:59:06.589+00:00",
+      "lastSeenAt": "2026-12-05T20:27:11.786+00:00",
       "lastAttemptAt": "2026-12-05T07:42:15.893+00:00",
       "lastSuccessAt": "2026-12-05T07:42:15.893+00:00"
     },
@@ -10004,20 +10004,20 @@
         "region_raw": "충북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.11.20",
-        "closing_raw": "26.12.06 D-7",
+        "closing_raw": "26.12.06 D+0",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307303",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-28T19:59:06.589+00:00",
-      "lastAttemptAt": "2026-11-28T07:45:13.735+00:00",
-      "lastSuccessAt": "2026-11-28T07:45:13.735+00:00"
+      "lastSeenAt": "2026-12-05T20:27:11.786+00:00",
+      "lastAttemptAt": "2026-12-05T20:27:17.088+00:00",
+      "lastSuccessAt": "2026-12-05T20:27:17.088+00:00"
     },
     "job-alio-307118": {
       "state": "queued",
@@ -10100,18 +10100,18 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.11.23",
-        "closing_raw": "26.12.07 D-8",
+        "closing_raw": "26.12.07 D-1",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=307307",
-        "list_page": 3,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-11-28T07:45:08.173+00:00",
+      "lastSeenAt": "2026-12-05T20:27:11.786+00:00",
       "lastAttemptAt": "2026-11-22T19:36:25.476+00:00",
       "lastSuccessAt": "2026-11-22T19:36:25.476+00:00"
     },
@@ -11052,7 +11052,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307729": {
       "state": "queued",
@@ -11399,7 +11399,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307842": {
       "state": "queued",
@@ -11422,7 +11422,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307841": {
       "state": "queued",
@@ -11445,7 +11445,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307833": {
       "state": "published",
@@ -11468,7 +11468,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00",
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00",
       "lastAttemptAt": "2026-12-04T07:54:12.895+00:00",
       "lastSuccessAt": "2026-12-04T07:54:12.895+00:00"
     },
@@ -11493,7 +11493,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00",
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00",
       "lastAttemptAt": "2026-12-04T20:47:57.899+00:00",
       "lastSuccessAt": "2026-12-04T20:47:57.899+00:00"
     },
@@ -11518,7 +11518,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307766": {
       "state": "queued",
@@ -11541,7 +11541,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00"
     },
     "job-alio-307862": {
       "state": "held",
@@ -11564,12 +11564,12 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00",
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00",
       "lastAttemptAt": "2026-12-05T07:42:13.550+00:00",
       "lastSuccessAt": "2026-12-05T07:42:13.550+00:00"
     },
     "job-alio-307854": {
-      "state": "queued",
+      "state": "held",
       "row": {
         "id": "job-alio-307854",
         "idx": "307854",
@@ -11589,7 +11589,9 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-05T07:42:08.174+00:00"
+      "lastSeenAt": "2026-12-05T20:27:09.106+00:00",
+      "lastAttemptAt": "2026-12-05T20:27:14.460+00:00",
+      "lastSuccessAt": "2026-12-05T20:27:14.460+00:00"
     }
   },
   "candidates": {
@@ -28427,8 +28429,112 @@
         "receivedAt": "2026-12-05T07:42:18.334+00:00"
       },
       "employmentEvidence": "정규직 일반6급(정보화)"
+    },
+    "job-alio-307854:auto-54ddb11babac2ea6": {
+      "id": "job-alio-307854:auto-54ddb11babac2ea6",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "대학수학능력시험본부(수능출제실(A))_부연구위원(위촉)_러시아어문학",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-72c3244f810ef0ea": {
+      "id": "job-alio-307854:auto-72c3244f810ef0ea",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "대학수학능력시험본부(수능출제실(B))_부연구위원(위촉)_아랍어문학, 아랍지역학",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-5c56e244b6b614e1": {
+      "id": "job-alio-307854:auto-5c56e244b6b614e1",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "교육과정·교과서연구본부(국가교육과정연구센터(A))_연구조원(위촉)_전공 무관",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-9c54eceaadf5ed3f": {
+      "id": "job-alio-307854:auto-9c54eceaadf5ed3f",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "교육과정·교과서연구본부(국가교육과정연구센터(B))_연구조원(위촉)(휴직자 대체)_교육학, 교과교육",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-25dce5bdcc4ceb36": {
+      "id": "job-alio-307854:auto-25dce5bdcc4ceb36",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "수업·평가혁신연구본부(고교학점제지원센터(A))_부연구위원(위촉)(휴직자 대체)_지구과학",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-3da090b56d273675": {
+      "id": "job-alio-307854:auto-3da090b56d273675",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "수업·평가혁신연구본부(고교학점제지원센터(B))_부연구위원(위촉)(휴직자 대체)_교육과정",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-cf3936789758be3b": {
+      "id": "job-alio-307854:auto-cf3936789758be3b",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "학업성취도연구본부(국가수준학업성취도평가실)_전문연구원(위촉)_교과교육(국, 사, 수, 과, 영)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307854:auto-7d3806623f9d7a0a": {
+      "id": "job-alio-307854:auto-7d3806623f9d7a0a",
+      "noticeId": "job-alio-307854",
+      "rawUnitName": "수업·평가혁신연구본부(수업·평가혁신연구지원부)_행정조원(위촉)(휴직자 대체)",
+      "status": "held",
+      "reason": "office_and_other_role_mixed_in_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307854",
+        "sha256": "556658178ecf0c4cfea27cde9a6964c06e65bd03e896c22772d176bed92e56ef",
+        "receivedAt": "2026-12-05T20:27:14.460+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 6,
+  "nextPage": 2,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
