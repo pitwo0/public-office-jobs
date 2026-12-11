@@ -1,37 +1,51 @@
 {
-  "startedAt": "2026-12-10T22:37:02+00:00",
+  "startedAt": "2026-12-11T15:01:16+00:00",
   "mode": "live",
   "records": [
     {
-      "id": "job-alio-307999",
+      "id": "job-alio-307878",
       "status": "added",
-      "unitCount": 1
+      "unitCount": 3
     },
     {
-      "id": "job-alio-307501",
+      "id": "job-alio-307810",
       "status": "unchanged",
       "unitCount": 1
     },
     {
-      "id": "job-alio-306378",
-      "status": "unchanged",
-      "unitCount": 6
+      "id": "job-alio-306219",
+      "status": "results_changed",
+      "unitCount": 19
     },
     {
-      "id": "job-alio-305238",
+      "id": "job-alio-305769",
       "status": "unchanged",
-      "unitCount": 2
+      "unitCount": 1
     }
   ],
   "errors": [],
   "newRemoteRequests": 6,
   "status": "success",
-  "noticeCount": 209,
+  "noticeCount": 210,
   "added": 1,
-  "changedIds": [],
+  "changedIds": [
+    "job-alio-306219"
+  ],
   "deadlineEvents": [
     {
-      "id": "job-alio-307234",
+      "id": "job-alio-307501",
+      "from": "open",
+      "to": "deadline_elapsed",
+      "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+    },
+    {
+      "id": "job-alio-307465",
+      "from": "open",
+      "to": "deadline_elapsed",
+      "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+    },
+    {
+      "id": "job-alio-307833",
       "from": "open",
       "to": "deadline_elapsed",
       "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
@@ -39,5 +53,5 @@
   ],
   "actualListPages": 2,
   "preservedFailedIds": [],
-  "finishedAt": "2026-12-10T22:37:20+00:00"
+  "finishedAt": "2026-12-11T15:01:33+00:00"
 }
