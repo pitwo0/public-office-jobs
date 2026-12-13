@@ -1,24 +1,24 @@
 {
-  "startedAt": "2026-12-12T09:30:42+00:00",
+  "startedAt": "2026-12-13T04:22:30+00:00",
   "mode": "live",
   "records": [
     {
-      "id": "job-alio-307876",
-      "status": "added",
-      "unitCount": 1
+      "id": "job-alio-308012",
+      "status": "held",
+      "unitCount": 0
     },
     {
-      "id": "job-alio-307850",
+      "id": "job-alio-307842",
       "status": "unchanged",
-      "unitCount": 1
+      "unitCount": 3
     },
     {
-      "id": "job-alio-306035",
+      "id": "job-alio-305453",
       "status": "results_changed",
       "unitCount": 1
     },
     {
-      "id": "job-alio-304221",
+      "id": "job-alio-305169",
       "status": "unchanged",
       "unitCount": 1
     }
@@ -27,12 +27,12 @@
   "newRemoteRequests": 6,
   "status": "success",
   "noticeCount": 211,
-  "added": 1,
+  "added": 0,
   "changedIds": [
-    "job-alio-306035"
+    "job-alio-305453"
   ],
   "deadlineEvents": [],
   "actualListPages": 2,
   "preservedFailedIds": [],
-  "finishedAt": "2026-12-12T09:31:01+00:00"
+  "finishedAt": "2026-12-13T04:22:48+00:00"
 }
