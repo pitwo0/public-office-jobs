@@ -1,76 +1,43 @@
 {
-  "startedAt": "2026-12-15T13:54:05+00:00",
+  "startedAt": "2026-12-16T08:30:56+00:00",
   "mode": "live",
-  "records": [],
-  "errors": [
+  "records": [
     {
-      "id": null,
-      "phase": "list",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": false
+      "id": "job-alio-308079",
+      "status": "added",
+      "unitCount": 1
     },
     {
-      "id": "job-alio-308058",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": false
+      "id": "job-alio-307928",
+      "status": "unchanged",
+      "unitCount": 1
     },
     {
-      "id": "job-alio-307549",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
+      "id": "job-alio-304924",
+      "status": "unchanged",
+      "unitCount": 1
     },
     {
-      "id": "job-alio-306079",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
-    },
-    {
-      "id": "job-alio-304846",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
-    },
-    {
-      "phase": "list",
-      "page": 1,
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-308058",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-307549",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-306079",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-304846",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
+      "id": "job-alio-306051",
+      "status": "unchanged",
+      "unitCount": 1
     }
   ],
-  "newRemoteRequests": 5,
-  "status": "failed",
-  "noticeCount": 213,
-  "added": 0,
+  "errors": [],
+  "newRemoteRequests": 6,
+  "status": "success",
+  "noticeCount": 214,
+  "added": 1,
   "changedIds": [],
-  "deadlineEvents": [],
-  "actualListPages": 0,
-  "preservedFailedIds": [
-    "job-alio-304846",
-    "job-alio-306079",
-    "job-alio-307549",
-    "job-alio-308058"
+  "deadlineEvents": [
+    {
+      "id": "job-alio-307615",
+      "from": "open",
+      "to": "deadline_elapsed",
+      "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+    }
   ],
-  "finishedAt": "2026-12-15T13:55:50+00:00"
+  "actualListPages": 2,
+  "preservedFailedIds": [],
+  "finishedAt": "2026-12-16T08:31:15+00:00"
 }
