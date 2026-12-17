@@ -13261,7 +13261,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=304990",
           "sha256": "d115c41ab65d6e0ec9d8a7e64de2f77960dde2fca716bdb9079806da4c1db154",
-          "receivedAt": "2026-10-29T22:44:15.912+00:00"
+          "receivedAt": "2026-12-17T05:49:15.745+00:00"
         }
       ],
       "attachments": [
@@ -13340,13 +13340,13 @@
         "semanticHash": "79e91291ac101be553193d5bb24a0b64829662fcc5314e0a1f397a5256a624e1",
         "conditionsHash": "8b443024b480b1f23f0b86e6cd4830ac706e8d45e03952e11caa76b822f919da",
         "rawSha256": "d115c41ab65d6e0ec9d8a7e64de2f77960dde2fca716bdb9079806da4c1db154",
-        "lastFetchedAt": "2026-10-29T22:44:15.912+00:00",
+        "lastFetchedAt": "2026-12-17T05:49:15.745+00:00",
         "contentChangedAt": "2026-09-15T11:43:00.368+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-10-29T22:44:15.912+00:00",
+          "checkedAt": "2026-12-17T05:49:15.745+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -34669,7 +34669,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305162",
           "sha256": "d466d1e1267eeb7e7dc3d56cdcae872578be6b4602dd774c37ce43df1452940e",
-          "receivedAt": "2026-11-11T06:13:11.949+00:00"
+          "receivedAt": "2026-12-17T05:49:19.477+00:00"
         }
       ],
       "attachments": [
@@ -34730,32 +34730,15 @@
         "semanticHash": "3bda14e1f29b64305bf0fa265e8ca246dc573c9e8e4c8e7ff028a942ff1252da",
         "conditionsHash": "af0e7a5e3b0ed59e7af2268dc08d4166426b3232ed240a3f58b917178b472998",
         "rawSha256": "d466d1e1267eeb7e7dc3d56cdcae872578be6b4602dd774c37ce43df1452940e",
-        "lastFetchedAt": "2026-11-11T06:13:11.949+00:00",
+        "lastFetchedAt": "2026-12-17T05:49:19.477+00:00",
         "contentChangedAt": "2026-11-11T06:13:11.949+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-11T06:13:11.949+00:00",
+          "checkedAt": "2026-12-17T05:49:19.477+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-7fbdddc59b7c24ec",
-            "auto-50721c2ee540ed40",
-            "auto-63e446993f55f672",
-            "auto-6c38a176e296ef42",
-            "auto-1f4e38a1691be68b",
-            "auto-8fe98e00eb0b166e",
-            "auto-c887894d855d5f0f",
-            "auto-726b9c1eee4f160d",
-            "auto-d9af673937d3ee2f",
-            "auto-b66a490891d01dad",
-            "auto-4b68dc6d03eb7ca7",
-            "auto-c7f3276836d0edc5",
-            "auto-c78c0c367e3bd8eb",
-            "auto-98039ba7189c10b5",
-            "auto-f48aff65f43118e7",
-            "auto-1dd4bacbf1f1ead0"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -126594,16 +126577,16 @@
       ],
       "sources": [
         {
-          "id": "auto_alio",
-          "label": "JOB-ALIO 상세 · 코드 수신·자동 정리",
-          "url": "https://job.alio.go.kr/recruitview.do?idx=307878",
-          "sha256": "687ec4f5fe5eafc18b452f04bf60eab8d77a3304f9becc7b1537223569fde318",
-          "receivedAt": "2026-12-11T15:01:24.262+00:00"
-        },
-        {
           "id": "auto_original_1",
           "label": "기관 원문 링크 · 내용 미확인",
           "url": "https://www.kicte.or.kr/portal/community/noticeViewAction.do?buSeqNo=25243"
+        },
+        {
+          "id": "auto_alio",
+          "label": "JOB-ALIO 상세 · 자동 수신",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=307878",
+          "sha256": "687ec4f5fe5eafc18b452f04bf60eab8d77a3304f9becc7b1537223569fde318",
+          "receivedAt": "2026-12-17T05:49:11.704+00:00"
         }
       ],
       "attachments": [
@@ -126676,19 +126659,15 @@
         "semanticHash": "ed17f47eed154055a5d1c2e3a9437fc3049fa5e8fe217975575094f687f56635",
         "conditionsHash": "93e703dbaab9e8361a90f7b6613af3e6ff5e776a665745f4fab03619f89f30bb",
         "rawSha256": "687ec4f5fe5eafc18b452f04bf60eab8d77a3304f9becc7b1537223569fde318",
-        "lastFetchedAt": "2026-12-11T15:01:24.262+00:00",
+        "lastFetchedAt": "2026-12-17T05:49:11.704+00:00",
         "contentChangedAt": "2026-12-11T15:01:24.262+00:00",
-        "baselineStatus": "first_capture",
+        "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-11T15:01:24.262+00:00",
+          "checkedAt": "2026-12-17T05:49:11.704+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-41f2a2a6bf50bdfc",
-            "auto-26e267c2bfd3d8f2",
-            "auto-67e8c93fb2ab88eb"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -128806,14 +128785,14 @@
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-16T21:01:22+00:00",
-    "lastSuccessAt": "2026-12-16T21:01:22+00:00",
-    "candidatesCount": 1444,
+    "lastAttemptAt": "2026-12-17T05:48:58+00:00",
+    "lastSuccessAt": "2026-12-17T05:48:58+00:00",
+    "candidatesCount": 1449,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 120,
-      "heldUnitCount": 1324,
-      "nextPage": 3,
+      "queuedNoticeCount": 124,
+      "heldUnitCount": 1325,
+      "nextPage": 4,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
@@ -128824,6 +128803,17 @@
       "requestLimit": 6,
       "automaticRetries": 0,
       "heldNotices": [
+        {
+          "id": "job-alio-308160",
+          "organization": "한국수자원공사",
+          "title": "[한국수자원공사] 천안권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308160",
+          "lastFetchedAt": "2026-12-17T05:49:08.255+00:00",
+          "reasons": [
+            "모집단위명만으로 사무직 여부 미확인"
+          ],
+          "status": "unverified"
+        },
         {
           "id": "job-alio-308012",
           "organization": "한국지식재산보호원",
@@ -129033,20 +129023,9 @@
             "모집단위명만으로 사무직 여부 미확인"
           ],
           "status": "unverified"
-        },
-        {
-          "id": "job-alio-307007",
-          "organization": "한국교통안전공단",
-          "title": "한국교통안전공단 경영지원본부 운영지원처 2026년 제5차 기간제 근로자 채용(실무원-상담)",
-          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307007",
-          "lastFetchedAt": "2026-11-18T20:29:00.064+00:00",
-          "reasons": [
-            "모집단위명만으로 사무직 여부 미확인"
-          ],
-          "status": "unverified"
         }
       ],
-      "heldNoticesTotal": 169,
+      "heldNoticesTotal": 170,
       "heldNoticesShownLimit": 20
     }
   }
