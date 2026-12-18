@@ -2771,8 +2771,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-04T12:19:31.190+00:00",
-      "lastAttemptAt": "2026-11-12T15:11:13.331+00:00",
-      "lastSuccessAt": "2026-11-12T15:11:13.331+00:00"
+      "lastAttemptAt": "2026-12-18T05:18:14.184+00:00",
+      "lastSuccessAt": "2026-12-18T05:18:14.184+00:00"
     },
     "job-alio-305258": {
       "state": "published",
@@ -6283,8 +6283,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-27T22:12:17.256+00:00",
-      "lastAttemptAt": "2026-10-30T12:52:18.491+00:00",
-      "lastSuccessAt": "2026-10-30T12:52:18.491+00:00"
+      "lastAttemptAt": "2026-12-18T05:18:11.407+00:00",
+      "lastSuccessAt": "2026-12-18T05:18:11.407+00:00"
     },
     "job-alio-306266": {
       "state": "held",
@@ -11426,8 +11426,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-12-14T13:59:41.987+00:00",
-      "lastAttemptAt": "2026-12-13T04:22:42.838+00:00",
-      "lastSuccessAt": "2026-12-13T04:22:42.838+00:00"
+      "lastAttemptAt": "2026-12-18T05:18:07.262+00:00",
+      "lastSuccessAt": "2026-12-18T05:18:07.262+00:00"
     },
     "job-alio-307841": {
       "state": "queued",
@@ -12226,18 +12226,18 @@
         "region_raw": "대전",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.14",
-        "closing_raw": "26.12.28 D-11",
+        "closing_raw": "26.12.28 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308061",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-16T21:01:24.978+00:00",
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00",
       "lastAttemptAt": "2026-12-14T13:59:45.080+00:00",
       "lastSuccessAt": "2026-12-14T13:59:45.080+00:00"
     },
@@ -12251,18 +12251,18 @@
         "region_raw": "대구",
         "employment_raw": "무기계약직 외 1",
         "registered_raw": "2026.12.14",
-        "closing_raw": "26.12.29 D-12",
+        "closing_raw": "26.12.29 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308058",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-16T21:01:24.978+00:00",
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00",
       "lastAttemptAt": "2026-12-15T13:54:47.103+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
@@ -12276,18 +12276,18 @@
         "region_raw": "세종",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.16",
-        "closing_raw": "26.12.31 D-13",
+        "closing_raw": "26.12.31 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308119",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308103": {
       "state": "queued",
@@ -12299,18 +12299,18 @@
         "region_raw": "해외",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-12",
+        "closing_raw": "26.12.30 D-11",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308103",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308096": {
       "state": "queued",
@@ -12322,18 +12322,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.29 D-11",
+        "closing_raw": "26.12.29 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308096",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T05:49:01.299+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308085": {
       "state": "queued",
@@ -12345,18 +12345,18 @@
         "region_raw": "대전 외 1",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-12",
+        "closing_raw": "26.12.30 D-11",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308085",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T05:49:01.299+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308079": {
       "state": "published",
@@ -12368,18 +12368,18 @@
         "region_raw": "경기",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-13",
+        "closing_raw": "26.12.30 D-11",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308079",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-16T21:01:24.978+00:00",
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00",
       "lastAttemptAt": "2026-12-16T08:31:05.408+00:00",
       "lastSuccessAt": "2026-12-16T08:31:05.408+00:00"
     },
@@ -12393,18 +12393,18 @@
         "region_raw": "대전",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.29 D-12",
+        "closing_raw": "26.12.29 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308072",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-16T21:01:24.978+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308002": {
       "state": "published",
@@ -12416,18 +12416,18 @@
         "region_raw": "충북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-13",
+        "closing_raw": "26.12.30 D-11",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308002",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-16T21:01:24.978+00:00",
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00",
       "lastAttemptAt": "2026-12-16T21:01:32.733+00:00",
       "lastSuccessAt": "2026-12-16T21:01:32.733+00:00"
     },
@@ -12441,18 +12441,18 @@
         "region_raw": "대전",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "27.01.03 D-16",
+        "closing_raw": "27.01.03 D-15",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308133",
-        "list_page": 1,
+        "list_page": 2,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:59.539+00:00"
     },
     "job-alio-308160": {
       "state": "held",
@@ -12464,7 +12464,7 @@
         "region_raw": "충남",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.24 D-6",
+        "closing_raw": "26.12.24 D-5",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12475,7 +12475,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00",
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00",
       "lastAttemptAt": "2026-12-17T05:49:08.255+00:00",
       "lastSuccessAt": "2026-12-17T05:49:08.255+00:00"
     },
@@ -12489,7 +12489,7 @@
         "region_raw": "충남",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-13",
+        "closing_raw": "26.12.31 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12500,7 +12500,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00",
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00",
       "lastAttemptAt": "2026-12-17T22:02:31.081+00:00",
       "lastSuccessAt": "2026-12-17T22:02:31.081+00:00"
     },
@@ -12514,7 +12514,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-13",
+        "closing_raw": "26.12.31 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12525,7 +12525,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
     },
     "job-alio-308152": {
       "state": "queued",
@@ -12537,7 +12537,7 @@
         "region_raw": "충남",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.24 D-6",
+        "closing_raw": "26.12.24 D-5",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12548,7 +12548,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
     },
     "job-alio-308151": {
       "state": "queued",
@@ -12560,7 +12560,7 @@
         "region_raw": "충남",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.24 D-6",
+        "closing_raw": "26.12.24 D-5",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12571,7 +12571,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
     },
     "job-alio-308171": {
       "state": "published",
@@ -12583,7 +12583,7 @@
         "region_raw": "경기",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-13",
+        "closing_raw": "26.12.31 D-12",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12594,7 +12594,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00",
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00",
       "lastAttemptAt": "2026-12-17T12:59:06.060+00:00",
       "lastSuccessAt": "2026-12-17T12:59:06.060+00:00"
     },
@@ -12608,7 +12608,7 @@
         "region_raw": "강원",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "27.01.03 D-16",
+        "closing_raw": "27.01.03 D-15",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12619,7 +12619,78 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-17T22:02:25.524+00:00"
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
+    },
+    "job-alio-308189": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308189",
+        "idx": "308189",
+        "title": "육아휴직 대체직 채용공고(주택관리공단 대전충남지사)",
+        "org": "주택관리공단(주)",
+        "region_raw": "대전",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.18",
+        "closing_raw": "26.12.28 D-9",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308189",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
+    },
+    "job-alio-308188": {
+      "state": "held",
+      "row": {
+        "id": "job-alio-308188",
+        "idx": "308188",
+        "title": "[한국수자원공사] 대산산업용수관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+        "org": "한국수자원공사",
+        "region_raw": "충남",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.18",
+        "closing_raw": "26.12.28 D-9",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308188",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00",
+      "lastAttemptAt": "2026-12-18T05:18:03.045+00:00",
+      "lastSuccessAt": "2026-12-18T05:18:03.045+00:00"
+    },
+    "job-alio-308182": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308182",
+        "idx": "308182",
+        "title": "2026년 한국어촌어항공단 기간제계약직(사무지원(장애)) 제한경쟁 공개채용 공고",
+        "org": "한국어촌어항공단",
+        "region_raw": "서울",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.18",
+        "closing_raw": "27.01.04 D-16",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308182",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-18T05:17:56.257+00:00"
     }
   },
   "candidates": {
@@ -19122,253 +19193,6 @@
         "receivedAt": "2026-10-30T12:52:14.466+00:00"
       },
       "employmentEvidence": "비정규직,정규직"
-    },
-    "job-alio-306267:auto-aebe698ccfcd363c": {
-      "id": "job-alio-306267:auto-aebe698ccfcd363c",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[무기직(일반), 운영직] 무일A-01 국방신뢰성연구센터 운영관리(경비)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-788f44850c426585": {
-      "id": "job-alio-306267:auto-788f44850c426585",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[무기직(일반), 운영직] 무일A-02 국방신뢰성연구센터 운영관리(조리 및 미화)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-c542b280cb10a67a": {
-      "id": "job-alio-306267:auto-c542b280cb10a67a",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[무기직(일반), 운영직] 무일A-03 국방종합시험센터 운영관리(조리 및 미화)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-ddae916eb9f7cc68": {
-      "id": "job-alio-306267:auto-ddae916eb9f7cc68",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[무기직(일반), 운영직] 무일A-04 기동화력센터 운영관리(조리 및 미화)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-5ce95d2dce52c3fb": {
-      "id": "job-alio-306267:auto-5ce95d2dce52c3fb",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[무기직(일반), 운영직] 무일A-05 기동화력센터 운영관리(미화 및 조리)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-abaed68bc9efeaa3": {
-      "id": "job-alio-306267:auto-abaed68bc9efeaa3",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-01 현존전력 성능 극대화 사업(사업관리 및 조사·분석)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-8659c7303d3a9a6d": {
-      "id": "job-alio-306267:auto-8659c7303d3a9a6d",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-02 유도탄약분야 수출품 품질관리(K9 자주포용 탄약, 대전)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-209bfaea710fc4fe": {
-      "id": "job-alio-306267:auto-209bfaea710fc4fe",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-03 유도탄약분야 수출품 품질관리(K9 자주포용 탄약, 대구)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-ff7a1d57f1749305": {
-      "id": "job-alio-306267:auto-ff7a1d57f1749305",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-04 유도탄약분야 수출품 품질관리 (120mm 날개안정철갑탄 K276 등 4종)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-9543b43aaeed2d86": {
-      "id": "job-alio-306267:auto-9543b43aaeed2d86",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-05 방산물자(FA-50) 수출품 품질보증(기계/항공)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-e041b1e1755e0d2d": {
-      "id": "job-alio-306267:auto-e041b1e1755e0d2d",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-06 방산물자(FA-50) 수출품 품질보증(전기/전자/통신)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-313401f8dc0247cf": {
-      "id": "job-alio-306267:auto-313401f8dc0247cf",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-07 군용항공기 감항인증(전기, 전자)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-b46880fd76727f6a": {
-      "id": "job-alio-306267:auto-b46880fd76727f6a",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-08 방위산업기술보호(휴직대체)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "[기간사업직, 연구직] 기사A-08 방위산업기술보호(휴직대체)"
-    },
-    "job-alio-306267:auto-30300198a9fe0ffd": {
-      "id": "job-alio-306267:auto-30300198a9fe0ffd",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-09 현존전력 성능 극대화 사업(사업관리)(휴직대체)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "[기간사업직, 연구직] 기사A-09 현존전력 성능 극대화 사업(사업관리)(휴직대체)"
-    },
-    "job-alio-306267:auto-31e81ae32bf2fcd6": {
-      "id": "job-alio-306267:auto-31e81ae32bf2fcd6",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-10 기동화력분야 품질관리(휴직대체)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "[기간사업직, 연구직] 기사A-10 기동화력분야 품질관리(휴직대체)"
-    },
-    "job-alio-306267:auto-c2fd26add303ae8c": {
-      "id": "job-alio-306267:auto-c2fd26add303ae8c",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 연구직] 기사A-11 기동화력분야 양산단계 품질관리(휴직대체)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "[기간사업직, 연구직] 기사A-11 기동화력분야 양산단계 품질관리(휴직대체)"
-    },
-    "job-alio-306267:auto-8953aa2385e533ca": {
-      "id": "job-alio-306267:auto-8953aa2385e533ca",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 관리직] 기사B-01 현존전력 성능 극대화 사업(원가관리)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-2a6d229c451ec2a8": {
-      "id": "job-alio-306267:auto-2a6d229c451ec2a8",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 관리직] 기사B-02 현존전력 성능 극대화 사업(계약관리)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-306267:auto-9fb2f340a5813f51": {
-      "id": "job-alio-306267:auto-9fb2f340a5813f51",
-      "noticeId": "job-alio-306267",
-      "rawUnitName": "[기간사업직, 관리직] 기사B-03 안전관리(휴직대체)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-        "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "receivedAt": "2026-10-30T12:52:18.491+00:00"
-      },
-      "employmentEvidence": "[기간사업직, 관리직] 기사B-03 안전관리(휴직대체)"
     },
     "job-alio-306555:auto-b45af4701d1f4c03": {
       "id": "job-alio-306555:auto-b45af4701d1f4c03",
@@ -28990,84 +28814,6 @@
       },
       "employmentEvidence": "⑥ 기간제계약직(6시간 근무)"
     },
-    "job-alio-307842:auto-6d6734b3888ea81b": {
-      "id": "job-alio-307842:auto-6d6734b3888ea81b",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(정규직(6급)) 일반행정(경영지원)",
-      "status": "held",
-      "reason": "not_target_employment",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(정규직(6급)) 일반행정(경영지원)"
-    },
-    "job-alio-307842:auto-6d521c16be08d617": {
-      "id": "job-alio-307842:auto-6d521c16be08d617",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(무기계약직) 정보기술",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(무기계약직) 정보기술"
-    },
-    "job-alio-307842:auto-a0920c0dc10223ab": {
-      "id": "job-alio-307842:auto-a0920c0dc10223ab",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(무기계약직) 일반행정(자산형성지원)",
-      "status": "held",
-      "reason": "not_target_employment",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(무기계약직) 일반행정(자산형성지원)"
-    },
-    "job-alio-307842:auto-727db721d7e5e281": {
-      "id": "job-alio-307842:auto-727db721d7e5e281",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(무기계약직) (보훈제한경쟁) 시설관리(경비)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(무기계약직) (보훈제한경쟁) 시설관리(경비)"
-    },
-    "job-alio-307842:auto-4f369bcbe39b7b05": {
-      "id": "job-alio-307842:auto-4f369bcbe39b7b05",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(기간제계약직) 정보보안",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(기간제계약직) 정보보안"
-    },
-    "job-alio-307842:auto-ed6c8d855673eac7": {
-      "id": "job-alio-307842:auto-ed6c8d855673eac7",
-      "noticeId": "job-alio-307842",
-      "rawUnitName": "(기간제계약직) 시설관리(미화)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
-        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "receivedAt": "2026-12-13T04:22:42.838+00:00"
-      },
-      "employmentEvidence": "(기간제계약직) 시설관리(미화)"
-    },
     "job-alio-308017:auto-bbb60aa2896335e9": {
       "id": "job-alio-308017:auto-bbb60aa2896335e9",
       "noticeId": "job-alio-308017",
@@ -29860,8 +29606,346 @@
         "receivedAt": "2026-12-17T22:02:40.559+00:00"
       },
       "employmentEvidence": "기간제계약직(휴직대체 정보화)"
+    },
+    "job-alio-308188:auto-9b3dc061548a6b99": {
+      "id": "job-alio-308188:auto-9b3dc061548a6b99",
+      "noticeId": "job-alio-308188",
+      "rawUnitName": "(사회형평)단기계약근로자(대산산업용수관리단)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308188",
+        "sha256": "8c11b33b212fd7e05fed45e530a73c62e21f8d38b26bb7cb826f7267d02599fe",
+        "receivedAt": "2026-12-18T05:18:03.045+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-307842:auto-6d6734b3888ea81b": {
+      "id": "job-alio-307842:auto-6d6734b3888ea81b",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(정규직(6급)) 일반행정(경영지원)",
+      "status": "held",
+      "reason": "not_target_employment",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(정규직(6급)) 일반행정(경영지원)"
+    },
+    "job-alio-307842:auto-6d521c16be08d617": {
+      "id": "job-alio-307842:auto-6d521c16be08d617",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(무기계약직) 정보기술",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(무기계약직) 정보기술"
+    },
+    "job-alio-307842:auto-a0920c0dc10223ab": {
+      "id": "job-alio-307842:auto-a0920c0dc10223ab",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(무기계약직) 일반행정(자산형성지원)",
+      "status": "held",
+      "reason": "not_target_employment",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(무기계약직) 일반행정(자산형성지원)"
+    },
+    "job-alio-307842:auto-727db721d7e5e281": {
+      "id": "job-alio-307842:auto-727db721d7e5e281",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(무기계약직) (보훈제한경쟁) 시설관리(경비)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(무기계약직) (보훈제한경쟁) 시설관리(경비)"
+    },
+    "job-alio-307842:auto-4f369bcbe39b7b05": {
+      "id": "job-alio-307842:auto-4f369bcbe39b7b05",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(기간제계약직) 정보보안",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(기간제계약직) 정보보안"
+    },
+    "job-alio-307842:auto-ed6c8d855673eac7": {
+      "id": "job-alio-307842:auto-ed6c8d855673eac7",
+      "noticeId": "job-alio-307842",
+      "rawUnitName": "(기간제계약직) 시설관리(미화)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
+        "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
+        "receivedAt": "2026-12-18T05:18:07.262+00:00"
+      },
+      "employmentEvidence": "(기간제계약직) 시설관리(미화)"
+    },
+    "job-alio-306267:auto-aebe698ccfcd363c": {
+      "id": "job-alio-306267:auto-aebe698ccfcd363c",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[무기직(일반), 운영직] 무일A-01 국방신뢰성연구센터 운영관리(경비)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-788f44850c426585": {
+      "id": "job-alio-306267:auto-788f44850c426585",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[무기직(일반), 운영직] 무일A-02 국방신뢰성연구센터 운영관리(조리 및 미화)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-c542b280cb10a67a": {
+      "id": "job-alio-306267:auto-c542b280cb10a67a",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[무기직(일반), 운영직] 무일A-03 국방종합시험센터 운영관리(조리 및 미화)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-ddae916eb9f7cc68": {
+      "id": "job-alio-306267:auto-ddae916eb9f7cc68",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[무기직(일반), 운영직] 무일A-04 기동화력센터 운영관리(조리 및 미화)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-5ce95d2dce52c3fb": {
+      "id": "job-alio-306267:auto-5ce95d2dce52c3fb",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[무기직(일반), 운영직] 무일A-05 기동화력센터 운영관리(미화 및 조리)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-abaed68bc9efeaa3": {
+      "id": "job-alio-306267:auto-abaed68bc9efeaa3",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-01 현존전력 성능 극대화 사업(사업관리 및 조사·분석)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-8659c7303d3a9a6d": {
+      "id": "job-alio-306267:auto-8659c7303d3a9a6d",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-02 유도탄약분야 수출품 품질관리(K9 자주포용 탄약, 대전)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-209bfaea710fc4fe": {
+      "id": "job-alio-306267:auto-209bfaea710fc4fe",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-03 유도탄약분야 수출품 품질관리(K9 자주포용 탄약, 대구)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-ff7a1d57f1749305": {
+      "id": "job-alio-306267:auto-ff7a1d57f1749305",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-04 유도탄약분야 수출품 품질관리 (120mm 날개안정철갑탄 K276 등 4종)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-9543b43aaeed2d86": {
+      "id": "job-alio-306267:auto-9543b43aaeed2d86",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-05 방산물자(FA-50) 수출품 품질보증(기계/항공)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-e041b1e1755e0d2d": {
+      "id": "job-alio-306267:auto-e041b1e1755e0d2d",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-06 방산물자(FA-50) 수출품 품질보증(전기/전자/통신)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-313401f8dc0247cf": {
+      "id": "job-alio-306267:auto-313401f8dc0247cf",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-07 군용항공기 감항인증(전기, 전자)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-b46880fd76727f6a": {
+      "id": "job-alio-306267:auto-b46880fd76727f6a",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-08 방위산업기술보호(휴직대체)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "[기간사업직, 연구직] 기사A-08 방위산업기술보호(휴직대체)"
+    },
+    "job-alio-306267:auto-30300198a9fe0ffd": {
+      "id": "job-alio-306267:auto-30300198a9fe0ffd",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-09 현존전력 성능 극대화 사업(사업관리)(휴직대체)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "[기간사업직, 연구직] 기사A-09 현존전력 성능 극대화 사업(사업관리)(휴직대체)"
+    },
+    "job-alio-306267:auto-31e81ae32bf2fcd6": {
+      "id": "job-alio-306267:auto-31e81ae32bf2fcd6",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-10 기동화력분야 품질관리(휴직대체)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "[기간사업직, 연구직] 기사A-10 기동화력분야 품질관리(휴직대체)"
+    },
+    "job-alio-306267:auto-c2fd26add303ae8c": {
+      "id": "job-alio-306267:auto-c2fd26add303ae8c",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 연구직] 기사A-11 기동화력분야 양산단계 품질관리(휴직대체)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "[기간사업직, 연구직] 기사A-11 기동화력분야 양산단계 품질관리(휴직대체)"
+    },
+    "job-alio-306267:auto-8953aa2385e533ca": {
+      "id": "job-alio-306267:auto-8953aa2385e533ca",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 관리직] 기사B-01 현존전력 성능 극대화 사업(원가관리)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-2a6d229c451ec2a8": {
+      "id": "job-alio-306267:auto-2a6d229c451ec2a8",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 관리직] 기사B-02 현존전력 성능 극대화 사업(계약관리)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-306267:auto-9fb2f340a5813f51": {
+      "id": "job-alio-306267:auto-9fb2f340a5813f51",
+      "noticeId": "job-alio-306267",
+      "rawUnitName": "[기간사업직, 관리직] 기사B-03 안전관리(휴직대체)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
+        "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "receivedAt": "2026-12-18T05:18:11.407+00:00"
+      },
+      "employmentEvidence": "[기간사업직, 관리직] 기사B-03 안전관리(휴직대체)"
     }
   },
-  "nextPage": 2,
+  "nextPage": 3,
   "schemaVersion": "automatic-refresh-state-0.2"
 }

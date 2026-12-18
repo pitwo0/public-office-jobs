@@ -22326,7 +22326,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305263",
           "sha256": "e3f566392e181a8170bf6b54f3f6acd3683fa2157990705a5226690504e1d77f",
-          "receivedAt": "2026-11-12T15:11:13.331+00:00"
+          "receivedAt": "2026-12-18T05:18:14.184+00:00"
         }
       ],
       "attachments": [
@@ -22399,17 +22399,15 @@
         "semanticHash": "18e818298f1b4229b005c507813c9d76cdb73ee900a72721c5bcd60da830ed58",
         "conditionsHash": "3968cbb7d1b43215852b393ad202c5a1365f57fecc50eacefd29eabfe8a9e0e3",
         "rawSha256": "e3f566392e181a8170bf6b54f3f6acd3683fa2157990705a5226690504e1d77f",
-        "lastFetchedAt": "2026-11-12T15:11:13.331+00:00",
+        "lastFetchedAt": "2026-12-18T05:18:14.184+00:00",
         "contentChangedAt": "2026-11-12T15:11:13.331+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-12T15:11:13.331+00:00",
+          "checkedAt": "2026-12-18T05:18:14.184+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-a4f24ba76b27ac58"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -80235,8 +80233,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306267",
-          "sha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-          "receivedAt": "2026-10-30T12:52:18.491+00:00"
+          "sha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+          "receivedAt": "2026-12-18T05:18:11.407+00:00"
         }
       ],
       "attachments": [
@@ -80302,14 +80300,14 @@
       "autoSync": {
         "semanticHash": "8f1a06ad6ac8ca072e67b2f99eb19945f4099e64a22ef48f2b452b408c21e369",
         "conditionsHash": "df46a8f04774eb2b155293b1982578b6496ecbca25ccb098d713d0cbdd73cd36",
-        "rawSha256": "e8438eff2932e0a4ad6d2630052c43519567469b4266b6daaa7c9b5c4c647d92",
-        "lastFetchedAt": "2026-10-30T12:52:18.491+00:00",
+        "rawSha256": "a7ae94f829c81f336ffeb80bb36897843df3ea44e349025f2568826d6491b0f1",
+        "lastFetchedAt": "2026-12-18T05:18:11.407+00:00",
         "contentChangedAt": "2026-10-22T17:09:12.400+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-10-30T12:52:18.491+00:00",
+          "checkedAt": "2026-12-18T05:18:11.407+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -124516,7 +124514,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=307842",
           "sha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-          "receivedAt": "2026-12-13T04:22:42.838+00:00"
+          "receivedAt": "2026-12-18T05:18:07.262+00:00"
         }
       ],
       "attachments": [
@@ -124583,13 +124581,13 @@
         "semanticHash": "700b86056cf81d9faefc7934d565910fa14798f3196ac46ee3f33084fb577e24",
         "conditionsHash": "23d20b8f65e45480bfd97d6d37b356ac5f0dbb6586012fb4904bea0a56ea4037",
         "rawSha256": "18e250cb77f74c2b7e4ccc3283156d13cf1fc8ab05c48f726165eea5f5f3cc38",
-        "lastFetchedAt": "2026-12-13T04:22:42.838+00:00",
+        "lastFetchedAt": "2026-12-18T05:18:07.262+00:00",
         "contentChangedAt": "2026-12-06T20:28:32.623+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-13T04:22:42.838+00:00",
+          "checkedAt": "2026-12-18T05:18:07.262+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -129394,14 +129392,14 @@
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-17T22:02:23+00:00",
-    "lastSuccessAt": "2026-12-17T22:02:23+00:00",
-    "candidatesCount": 1450,
+    "lastAttemptAt": "2026-12-18T05:17:53+00:00",
+    "lastSuccessAt": "2026-12-18T05:17:53+00:00",
+    "candidatesCount": 1453,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 124,
-      "heldUnitCount": 1326,
-      "nextPage": 2,
+      "queuedNoticeCount": 126,
+      "heldUnitCount": 1327,
+      "nextPage": 3,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
@@ -129412,6 +129410,17 @@
       "requestLimit": 6,
       "automaticRetries": 0,
       "heldNotices": [
+        {
+          "id": "job-alio-308188",
+          "organization": "한국수자원공사",
+          "title": "[한국수자원공사] 대산산업용수관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308188",
+          "lastFetchedAt": "2026-12-18T05:18:03.045+00:00",
+          "reasons": [
+            "모집단위명만으로 사무직 여부 미확인"
+          ],
+          "status": "unverified"
+        },
         {
           "id": "job-alio-308159",
           "organization": "한국수자원공사",
@@ -129621,20 +129630,9 @@
             "모집단위명만으로 사무직 여부 미확인"
           ],
           "status": "unverified"
-        },
-        {
-          "id": "job-alio-307276",
-          "organization": "코레일테크(주)",
-          "title": "2027년 제1차 현장 기간제사원 채용 공고",
-          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307276",
-          "lastFetchedAt": "2026-11-21T07:03:43.762+00:00",
-          "reasons": [
-            "모집단위명만으로 사무직 여부 미확인"
-          ],
-          "status": "unverified"
         }
       ],
-      "heldNoticesTotal": 171,
+      "heldNoticesTotal": 172,
       "heldNoticesShownLimit": 20
     }
   }
