@@ -1,38 +1,62 @@
 {
-  "startedAt": "2026-12-18T12:40:57+00:00",
+  "startedAt": "2026-12-18T21:57:13+00:00",
   "mode": "live",
   "records": [
     {
-      "id": "job-alio-308182",
-      "status": "added",
-      "unitCount": 2
+      "id": "job-alio-308152",
+      "status": "held",
+      "unitCount": 0
     },
     {
-      "id": "job-alio-308017",
+      "id": "job-alio-307886",
       "status": "unchanged",
       "unitCount": 1
     },
     {
-      "id": "job-alio-306285",
-      "status": "results_changed",
+      "id": "job-alio-304890",
+      "status": "unchanged",
       "unitCount": 2
     },
     {
-      "id": "job-alio-301306",
+      "id": "job-alio-298815",
       "status": "unchanged",
       "unitCount": 1
     }
   ],
-  "errors": [],
-  "newRemoteRequests": 6,
-  "status": "success",
-  "noticeCount": 217,
-  "added": 1,
-  "changedIds": [
-    "job-alio-306285"
+  "errors": [
+    {
+      "id": "job-alio-304890",
+      "phase": "result_fields",
+      "issues": [
+        {
+          "unitId": "arts",
+          "status": "unverified",
+          "note": "현재 공식 표와 모집단위명이 정확히 대응하지 않아 결과를 연결하지 않았습니다."
+        },
+        {
+          "unitId": "pr",
+          "status": "unverified",
+          "note": "현재 공식 표와 모집단위명이 정확히 대응하지 않아 결과를 연결하지 않았습니다."
+        }
+      ],
+      "error": "결과 표 일부 미확인·추출 실패. 기존 정상 결과를 보존했습니다.",
+      "existingNoticePreserved": true
+    }
   ],
-  "deadlineEvents": [],
+  "newRemoteRequests": 6,
+  "status": "partial_success",
+  "noticeCount": 217,
+  "added": 0,
+  "changedIds": [],
+  "deadlineEvents": [
+    {
+      "id": "job-alio-307842",
+      "from": "open",
+      "to": "deadline_elapsed",
+      "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+    }
+  ],
   "actualListPages": 2,
   "preservedFailedIds": [],
-  "finishedAt": "2026-12-18T12:41:17+00:00"
+  "finishedAt": "2026-12-18T21:57:30+00:00"
 }
