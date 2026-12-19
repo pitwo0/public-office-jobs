@@ -28081,7 +28081,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305237",
           "sha256": "7bddc938ebf19708081d8e156f0500046e052888cb4c16828c6bc8690614b017",
-          "receivedAt": "2026-11-13T19:39:49.746+00:00"
+          "receivedAt": "2026-12-19T21:15:09.910+00:00"
         }
       ],
       "attachments": [
@@ -28154,13 +28154,13 @@
         "semanticHash": "eca4f75fe9b176b8dec885cb8312223eeef10e46108c19a3529cc834da4f7b93",
         "conditionsHash": "1b3ef3fc906c8a549a8d8c9ec992d57783c9a8bed05a82c0cfb41a7d9fa87b46",
         "rawSha256": "7bddc938ebf19708081d8e156f0500046e052888cb4c16828c6bc8690614b017",
-        "lastFetchedAt": "2026-11-13T19:39:49.746+00:00",
+        "lastFetchedAt": "2026-12-19T21:15:09.910+00:00",
         "contentChangedAt": "2026-10-15T11:26:38.087+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-13T19:39:49.746+00:00",
+          "checkedAt": "2026-12-19T21:15:09.910+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -66237,33 +66237,34 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 13,
+            "publishedRaw": "13",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 13,
+                "selected": 5,
+                "date": "2026-11-04"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 2,
+                "selected": 1,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306107",
-              "sha256": "7bacc7dc91841b6ccadadf098412fb0c0fa51b6953806547c211626be5e4df7f",
-              "receivedAt": "2026-10-16T16:37:20.395+00:00",
+              "sha256": "0efa7072625c17d5b03bae41df1ea4539f2fb4c295e3e369c5bd081363d1325a",
+              "receivedAt": "2026-12-19T21:15:06.032+00:00",
               "rawUnitName": "비정규직 대체인력(사무보조)",
               "rows": [
                 [
@@ -66277,20 +66278,80 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "13명",
+                  "2026.11.04"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "1명",
+                  "2명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 13 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "13",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 13,
+                "selected": 5,
+                "date": "2026-11-04"
+              },
+              {
+                "name": "최종",
+                "applicants": 2,
+                "selected": 1,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306107",
+              "sha256": "0efa7072625c17d5b03bae41df1ea4539f2fb4c295e3e369c5bd081363d1325a",
+              "receivedAt": "2026-12-19T21:15:06.032+00:00",
+              "rawUnitName": "비정규직 대체인력(사무보조)",
+              "rows": [
+                [
+                  "비정규직 대체인력(사무보조)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "5명",
+                  "13명",
+                  "2026.11.04"
+                ],
+                [
+                  "최종",
+                  "1명",
+                  "2명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 13 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -66364,7 +66425,67 @@
               "sha256": "7bacc7dc91841b6ccadadf098412fb0c0fa51b6953806547c211626be5e4df7f",
               "receivedAt": "2026-10-16T16:37:20.395+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-19T21:15:06.032+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306107",
+                  "sha256": "7bacc7dc91841b6ccadadf098412fb0c0fa51b6953806547c211626be5e4df7f",
+                  "receivedAt": "2026-10-16T16:37:20.395+00:00",
+                  "rawUnitName": "비정규직 대체인력(사무보조)",
+                  "rows": [
+                    [
+                      "비정규직 대체인력(사무보조)"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         }
       ],
       "sources": [
@@ -66377,8 +66498,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306107",
-          "sha256": "7bacc7dc91841b6ccadadf098412fb0c0fa51b6953806547c211626be5e4df7f",
-          "receivedAt": "2026-10-31T12:24:40.396+00:00"
+          "sha256": "0efa7072625c17d5b03bae41df1ea4539f2fb4c295e3e369c5bd081363d1325a",
+          "receivedAt": "2026-12-19T21:15:06.032+00:00"
         }
       ],
       "attachments": [
@@ -66442,18 +66563,20 @@
         "heldUnitCount": 0
       },
       "autoSync": {
-        "semanticHash": "91c9b7ed151787b2f3aedf64e67d110283008f24c62fca32fe5c7658012850bc",
+        "semanticHash": "d788b2f39900d80e2650ea7cf403f28c10c079310fa29d94f8664ee45c2669af",
         "conditionsHash": "7cdd17271fdd16dfb8e3354f65302c46c7a9a8bff8aef8b2f5f7bcc3e49802f2",
-        "rawSha256": "7bacc7dc91841b6ccadadf098412fb0c0fa51b6953806547c211626be5e4df7f",
-        "lastFetchedAt": "2026-10-31T12:24:40.396+00:00",
-        "contentChangedAt": "2026-10-16T16:37:20.395+00:00",
+        "rawSha256": "0efa7072625c17d5b03bae41df1ea4539f2fb4c295e3e369c5bd081363d1325a",
+        "lastFetchedAt": "2026-12-19T21:15:06.032+00:00",
+        "contentChangedAt": "2026-12-19T21:15:06.032+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-10-31T12:24:40.396+00:00",
+          "checkedAt": "2026-12-19T21:15:06.032+00:00",
           "status": "checked",
-          "changedUnitIds": [],
+          "changedUnitIds": [
+            "auto-9f9d2a564552d494"
+          ],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -126147,7 +126270,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=307928",
           "sha256": "0a8dcd8f476aa5433b9d9dc05c0b13f40bd13d14177ae33fc4b815032865aa6e",
-          "receivedAt": "2026-12-16T08:31:08.802+00:00"
+          "receivedAt": "2026-12-19T21:15:02.800+00:00"
         }
       ],
       "attachments": [
@@ -126214,13 +126337,13 @@
         "semanticHash": "f80a32738060a42127bf304e5ab0806b734158a54a190f816e3a398025c256a5",
         "conditionsHash": "08d3efb98478522fc8110b5c1cced1cf70805600451bc269014ed12c858a7b58",
         "rawSha256": "0a8dcd8f476aa5433b9d9dc05c0b13f40bd13d14177ae33fc4b815032865aa6e",
-        "lastFetchedAt": "2026-12-16T08:31:08.802+00:00",
+        "lastFetchedAt": "2026-12-19T21:15:02.800+00:00",
         "contentChangedAt": "2026-12-08T18:19:39.508+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-16T08:31:08.802+00:00",
+          "checkedAt": "2026-12-19T21:15:02.800+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -131485,19 +131608,859 @@
         "evaluatedDate": "2026-12-20",
         "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
       }
+    },
+    {
+      "id": "job-alio-308156",
+      "idx": 308156,
+      "organization": "국가생명윤리정책원",
+      "title": "제2026-5차 직원 채용 공고",
+      "posted": "2026-12-17",
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementPeriod": {
+        "start": "2026-12-17",
+        "end": "2026-12-31",
+        "scope": "announcement"
+      },
+      "applicationPeriod": {
+        "start": null,
+        "end": null,
+        "endTime": null,
+        "status": "unverified",
+        "scope": "announcement",
+        "sources": [
+          "auto_alio"
+        ],
+        "raw": null,
+        "note": "명시된 접수기간을 단일 기간으로 해석하지 못했습니다. 공고기간으로 대체하지 않습니다."
+      },
+      "applicationStart": null,
+      "regions": [
+        "서울"
+      ],
+      "totalVacancies": 14,
+      "employment": "계약직",
+      "units": [
+        {
+          "id": "auto-9923b17d5c232e76",
+          "title": "행정직(계약직) 5급(B16)",
+          "sourceUnitName": "행정직(계약직) 5급(B16)",
+          "employment": "계약직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "ㅇ 전산직(정규직) 4급(A13)\r\n- 채용 예정 직무 경력 3년 이상 경력자\r\nㅇ 행정직(정규직) 5급(A14)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 연구직(계약직) 4급(B15)\r\n- 생명윤리 관련분야 박사학위자 또는 석사학위 취득 후 관련분야 3년 이상 업무 경력자\r\n- 의사 또는 변호사\r\n※ 생명윤리 관련분야 : 생명윤리, 법학, 의학, 간호학, 약학, 윤리학, 생명과학/생명공학, 사회복지학 및 유사 분야, 유전자 검사 분야\r\nㅇ 행정직(계약직) 5급(B16)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B17)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B18)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 전산직(계약직) 5급(B19)\r\n- 채용 예정 직무 경력 1년 이상 경력자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "ㅇ 전형절차: 서류전형+면접전형\r\n- 서류전형\r\n· 채용예정인원이 3명 이하일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 5배수 이내를 선발\r\n· 채용예정인원이 4명 이상일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 3배수 이내를 선발\r\n- 면접전형: 전형결과 80점 이상자를 대상으로 최고득점자를 선발",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00",
+              "rawUnitName": "행정직(계약직) 5급(B16)",
+              "rows": [
+                [
+                  "행정직(계약직) 5급(B16)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "recruitment_unit",
+            "method": "unit_name",
+            "value": "계약직",
+            "quote": "행정직(계약직) 5급(B16)",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "국가생명윤리정책원",
+            "job": "행정직(계약직) 5급(B16)",
+            "rawUnitName": "행정직(계약직) 5급(B16)",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "계약직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00"
+            }
+          }
+        },
+        {
+          "id": "auto-7adc2b3484bfe04d",
+          "title": "행정직(계약직) 5급(B17)",
+          "sourceUnitName": "행정직(계약직) 5급(B17)",
+          "employment": "계약직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "ㅇ 전산직(정규직) 4급(A13)\r\n- 채용 예정 직무 경력 3년 이상 경력자\r\nㅇ 행정직(정규직) 5급(A14)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 연구직(계약직) 4급(B15)\r\n- 생명윤리 관련분야 박사학위자 또는 석사학위 취득 후 관련분야 3년 이상 업무 경력자\r\n- 의사 또는 변호사\r\n※ 생명윤리 관련분야 : 생명윤리, 법학, 의학, 간호학, 약학, 윤리학, 생명과학/생명공학, 사회복지학 및 유사 분야, 유전자 검사 분야\r\nㅇ 행정직(계약직) 5급(B16)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B17)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B18)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 전산직(계약직) 5급(B19)\r\n- 채용 예정 직무 경력 1년 이상 경력자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "ㅇ 전형절차: 서류전형+면접전형\r\n- 서류전형\r\n· 채용예정인원이 3명 이하일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 5배수 이내를 선발\r\n· 채용예정인원이 4명 이상일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 3배수 이내를 선발\r\n- 면접전형: 전형결과 80점 이상자를 대상으로 최고득점자를 선발",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00",
+              "rawUnitName": "행정직(계약직) 5급(B17)",
+              "rows": [
+                [
+                  "행정직(계약직) 5급(B17)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "recruitment_unit",
+            "method": "unit_name",
+            "value": "계약직",
+            "quote": "행정직(계약직) 5급(B17)",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "국가생명윤리정책원",
+            "job": "행정직(계약직) 5급(B17)",
+            "rawUnitName": "행정직(계약직) 5급(B17)",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "계약직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00"
+            }
+          }
+        },
+        {
+          "id": "auto-b6a5a22a12314b8d",
+          "title": "행정직(계약직) 5급(B18)",
+          "sourceUnitName": "행정직(계약직) 5급(B18)",
+          "employment": "계약직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "ㅇ 전산직(정규직) 4급(A13)\r\n- 채용 예정 직무 경력 3년 이상 경력자\r\nㅇ 행정직(정규직) 5급(A14)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 연구직(계약직) 4급(B15)\r\n- 생명윤리 관련분야 박사학위자 또는 석사학위 취득 후 관련분야 3년 이상 업무 경력자\r\n- 의사 또는 변호사\r\n※ 생명윤리 관련분야 : 생명윤리, 법학, 의학, 간호학, 약학, 윤리학, 생명과학/생명공학, 사회복지학 및 유사 분야, 유전자 검사 분야\r\nㅇ 행정직(계약직) 5급(B16)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B17)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 행정직(계약직) 5급(B18)\r\n- 채용 예정 직무 경력 1년 이상 경력자\r\nㅇ 전산직(계약직) 5급(B19)\r\n- 채용 예정 직무 경력 1년 이상 경력자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "ㅇ 전형절차: 서류전형+면접전형\r\n- 서류전형\r\n· 채용예정인원이 3명 이하일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 5배수 이내를 선발\r\n· 채용예정인원이 4명 이상일 경우: 100점 만점 기준 80점 이상자를 대상으로 채용예정인원의 3배수 이내를 선발\r\n- 면접전형: 전형결과 80점 이상자를 대상으로 최고득점자를 선발",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00",
+              "rawUnitName": "행정직(계약직) 5급(B18)",
+              "rows": [
+                [
+                  "행정직(계약직) 5급(B18)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "recruitment_unit",
+            "method": "unit_name",
+            "value": "계약직",
+            "quote": "행정직(계약직) 5급(B18)",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "국가생명윤리정책원",
+            "job": "행정직(계약직) 5급(B18)",
+            "rawUnitName": "행정직(계약직) 5급(B18)",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "계약직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+              "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+              "receivedAt": "2026-12-19T21:14:59.786+00:00"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto_alio",
+          "label": "JOB-ALIO 상세 · 코드 수신·자동 정리",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+          "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+          "receivedAt": "2026-12-19T21:14:59.786+00:00"
+        },
+        {
+          "id": "auto_original_1",
+          "label": "기관 원문 링크 · 내용 미확인",
+          "url": "https://recruit.incruit.com/nibp/"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "공식 첨부 1",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3095098",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        },
+        {
+          "name": "공식 첨부 2",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3095099",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        },
+        {
+          "name": "공식 첨부 3",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3095100",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        }
+      ],
+      "checkedAt": "2026-12-19T21:14:59.786+00:00",
+      "collectionMethod": "automatic_public_html",
+      "collectionLabel": "코드 원격 수신 → 규칙 기반 모집단위 정리 → 저장·화면 생성 · GPT 미사용",
+      "sourceNote": "자동으로 확인 가능한 본문·결과 표만 정리했습니다. 첨부·모집단위별 상세 조건은 미확인이며, 공고 전체 원문은 별도로 표시합니다.",
+      "announcementMetadata": {
+        "raw": {
+          "표준직무(NCS)": "사업관리,경영.회계.사무,교육.자연.사회과학,보건.의료,정보통신,연구",
+          "학력정보": "학력무관,중졸이하,고졸,대졸(2~3년),대졸(4년),석사,박사",
+          "근무분야": "행정직,연구직,전산직",
+          "채용구분": "신입+경력",
+          "고용형태": "비정규직,정규직",
+          "대체인력여부": "아니오",
+          "근무지": "서울",
+          "급여정보": "신입 / 평균",
+          "채용인원": "14명",
+          "우대조건": "취업지원대상자, 장애인 및 취업보호대상자, 저소득층, 한부모가족, 북한이탈주민, 다문화가족, 자립지원청년, 체험형 청년인턴 수료자 및 우수인턴 선발자",
+          "채용기간": "26.12.17 ~ 26.12.31",
+          "등록일": "2026.12.17"
+        },
+        "rawApplicationPeriod": {
+          "raw": null,
+          "status": "미확인",
+          "source_section": "전형절차/방법",
+          "note": "명시된 접수기간 원문만 추출; 날짜 정규화·모집단위별 상이한 기간 검토는 별도"
+        },
+        "sourceSha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+        "sourceReceivedAt": "2026-12-19T21:14:59.786+00:00",
+        "method": "auto-normalize-0.1"
+      },
+      "autoNormalization": {
+        "version": "auto-normalize-0.1",
+        "semanticHash": "32ce464d01cc24cb5cef92c0d054cb8b200c994c7e99888a7c9ccb2a9e3b247d",
+        "generatedFrom": {
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+          "sha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+          "receivedAt": "2026-12-19T21:14:59.786+00:00"
+        },
+        "aiUsed": false,
+        "heldUnitCount": 4
+      },
+      "autoSync": {
+        "semanticHash": "32ce464d01cc24cb5cef92c0d054cb8b200c994c7e99888a7c9ccb2a9e3b247d",
+        "conditionsHash": "7ced94dbb0564615265bcffb6aee4634a0dec5b70b0e97970c9a365bbb6cfb55",
+        "rawSha256": "b97d20fa83f45a9c2149e8ac45b58356b7fd9611aa3b224603fab4a632ca31ea",
+        "lastFetchedAt": "2026-12-19T21:14:59.786+00:00",
+        "contentChangedAt": "2026-12-19T21:14:59.786+00:00",
+        "baselineStatus": "first_capture",
+        "needsReview": true,
+        "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
+        "resultCheck": {
+          "checkedAt": "2026-12-19T21:14:59.786+00:00",
+          "status": "checked",
+          "changedUnitIds": [
+            "auto-9923b17d5c232e76",
+            "auto-7adc2b3484bfe04d",
+            "auto-b6a5a22a12314b8d"
+          ],
+          "preservedUnitIds": [],
+          "unmatchedUnitIds": [],
+          "issues": []
+        }
+      },
+      "lifecycle": {
+        "status": "open",
+        "evaluatedDate": "2026-12-20",
+        "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+      }
     }
   ],
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-19T17:01:04+00:00",
-    "lastSuccessAt": "2026-12-19T17:01:04+00:00",
-    "candidatesCount": 1453,
+    "lastAttemptAt": "2026-12-19T21:14:51+00:00",
+    "lastSuccessAt": "2026-12-19T21:14:51+00:00",
+    "candidatesCount": 1456,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 121,
-      "heldUnitCount": 1332,
-      "nextPage": 4,
+      "queuedNoticeCount": 120,
+      "heldUnitCount": 1336,
+      "nextPage": 5,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
