@@ -11328,15 +11328,16 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 9.4,
+            "publishedRaw": "9.40",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
@@ -11352,15 +11353,15 @@
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 17,
+                "selected": 5,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
-              "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-              "receivedAt": "2026-11-01T13:20:12.246+00:00",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
               "rawUnitName": "기간제계약직 신입 5급 일반행정/서울",
               "rows": [
                 [
@@ -11386,14 +11387,86 @@
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "17명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 9.40 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "9.40",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 47,
+                "selected": 27,
+                "date": "2026-10-12"
+              },
+              {
+                "name": "2차",
+                "applicants": 24,
+                "selected": 24,
+                "date": "2026-10-20"
+              },
+              {
+                "name": "최종",
+                "applicants": 17,
+                "selected": 5,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
+              "rawUnitName": "기간제계약직 신입 5급 일반행정/서울",
+              "rows": [
+                [
+                  "기간제계약직 신입 5급 일반행정/서울"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "27명",
+                  "47명",
+                  "2026.10.12"
+                ],
+                [
+                  "2차",
+                  "24명",
+                  "24명",
+                  "2026.10.20"
+                ],
+                [
+                  "최종",
+                  "5명",
+                  "17명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 9.40 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -11545,6 +11618,76 @@
                 },
                 "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
               }
+            },
+            {
+              "supersededAt": "2026-12-20T21:34:27.888+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": 47,
+                    "selected": 27,
+                    "date": "2026-10-12"
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": 24,
+                    "selected": 24,
+                    "date": "2026-10-20"
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+                  "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
+                  "receivedAt": "2026-11-01T13:20:12.246+00:00",
+                  "rawUnitName": "기간제계약직 신입 5급 일반행정/서울",
+                  "rows": [
+                    [
+                      "기간제계약직 신입 5급 일반행정/서울"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "27명",
+                      "47명",
+                      "2026.10.12"
+                    ],
+                    [
+                      "2차",
+                      "24명",
+                      "24명",
+                      "2026.10.20"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
             }
           ]
         },
@@ -11661,15 +11804,16 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 8,
+            "publishedRaw": "8",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
@@ -11685,15 +11829,15 @@
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 10,
+                "selected": 2,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
-              "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-              "receivedAt": "2026-11-01T13:20:12.246+00:00",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
               "rawUnitName": "기간제계약직 신입 5급 일반행정/홍성",
               "rows": [
                 [
@@ -11719,14 +11863,86 @@
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "2명",
+                  "10명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 8 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "8",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 16,
+                "selected": 11,
+                "date": "2026-10-12"
+              },
+              {
+                "name": "2차",
+                "applicants": 11,
+                "selected": 11,
+                "date": "2026-10-20"
+              },
+              {
+                "name": "최종",
+                "applicants": 10,
+                "selected": 2,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
+              "rawUnitName": "기간제계약직 신입 5급 일반행정/홍성",
+              "rows": [
+                [
+                  "기간제계약직 신입 5급 일반행정/홍성"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "11명",
+                  "16명",
+                  "2026.10.12"
+                ],
+                [
+                  "2차",
+                  "11명",
+                  "11명",
+                  "2026.10.20"
+                ],
+                [
+                  "최종",
+                  "2명",
+                  "10명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 8 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -11878,6 +12094,76 @@
                 },
                 "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
               }
+            },
+            {
+              "supersededAt": "2026-12-20T21:34:27.888+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": 16,
+                    "selected": 11,
+                    "date": "2026-10-12"
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": 11,
+                    "selected": 11,
+                    "date": "2026-10-20"
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+                  "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
+                  "receivedAt": "2026-11-01T13:20:12.246+00:00",
+                  "rawUnitName": "기간제계약직 신입 5급 일반행정/홍성",
+                  "rows": [
+                    [
+                      "기간제계약직 신입 5급 일반행정/홍성"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "11명",
+                      "16명",
+                      "2026.10.12"
+                    ],
+                    [
+                      "2차",
+                      "11명",
+                      "11명",
+                      "2026.10.20"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
             }
           ]
         },
@@ -11994,15 +12280,16 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 5.67,
+            "publishedRaw": "5.67",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
@@ -12018,15 +12305,15 @@
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 9,
+                "selected": 3,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
-              "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-              "receivedAt": "2026-11-01T13:20:12.246+00:00",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
               "rawUnitName": "기간제계약직 신입 5급 일반행정/목포",
               "rows": [
                 [
@@ -12052,14 +12339,86 @@
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "3명",
+                  "9명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 5.67 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "5.67",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 17,
+                "selected": 16,
+                "date": "2026-10-12"
+              },
+              {
+                "name": "2차",
+                "applicants": 15,
+                "selected": 15,
+                "date": "2026-10-20"
+              },
+              {
+                "name": "최종",
+                "applicants": 9,
+                "selected": 3,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
+              "rawUnitName": "기간제계약직 신입 5급 일반행정/목포",
+              "rows": [
+                [
+                  "기간제계약직 신입 5급 일반행정/목포"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "16명",
+                  "17명",
+                  "2026.10.12"
+                ],
+                [
+                  "2차",
+                  "15명",
+                  "15명",
+                  "2026.10.20"
+                ],
+                [
+                  "최종",
+                  "3명",
+                  "9명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 5.67 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -12211,6 +12570,76 @@
                 },
                 "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
               }
+            },
+            {
+              "supersededAt": "2026-12-20T21:34:27.888+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": 17,
+                    "selected": 16,
+                    "date": "2026-10-12"
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": 15,
+                    "selected": 15,
+                    "date": "2026-10-20"
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+                  "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
+                  "receivedAt": "2026-11-01T13:20:12.246+00:00",
+                  "rawUnitName": "기간제계약직 신입 5급 일반행정/목포",
+                  "rows": [
+                    [
+                      "기간제계약직 신입 5급 일반행정/목포"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "16명",
+                      "17명",
+                      "2026.10.12"
+                    ],
+                    [
+                      "2차",
+                      "15명",
+                      "15명",
+                      "2026.10.20"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
             }
           ]
         },
@@ -12327,15 +12756,16 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 12.5,
+            "publishedRaw": "12.50",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
@@ -12351,15 +12781,15 @@
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 4,
+                "selected": 2,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
-              "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-              "receivedAt": "2026-11-01T13:20:12.246+00:00",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
               "rawUnitName": "기간제계약직 신입 5급 일반행정/창원",
               "rows": [
                 [
@@ -12385,14 +12815,86 @@
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "2명",
+                  "4명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 12.50 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "12.50",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 25,
+                "selected": 11,
+                "date": "2026-10-12"
+              },
+              {
+                "name": "2차",
+                "applicants": 7,
+                "selected": 7,
+                "date": "2026-10-20"
+              },
+              {
+                "name": "최종",
+                "applicants": 4,
+                "selected": 2,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
+              "rawUnitName": "기간제계약직 신입 5급 일반행정/창원",
+              "rows": [
+                [
+                  "기간제계약직 신입 5급 일반행정/창원"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "11명",
+                  "25명",
+                  "2026.10.12"
+                ],
+                [
+                  "2차",
+                  "7명",
+                  "7명",
+                  "2026.10.20"
+                ],
+                [
+                  "최종",
+                  "2명",
+                  "4명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 12.50 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -12544,6 +13046,76 @@
                 },
                 "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
               }
+            },
+            {
+              "supersededAt": "2026-12-20T21:34:27.888+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": 25,
+                    "selected": 11,
+                    "date": "2026-10-12"
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": 7,
+                    "selected": 7,
+                    "date": "2026-10-20"
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+                  "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
+                  "receivedAt": "2026-11-01T13:20:12.246+00:00",
+                  "rawUnitName": "기간제계약직 신입 5급 일반행정/창원",
+                  "rows": [
+                    [
+                      "기간제계약직 신입 5급 일반행정/창원"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "11명",
+                      "25명",
+                      "2026.10.12"
+                    ],
+                    [
+                      "2차",
+                      "7명",
+                      "7명",
+                      "2026.10.20"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
             }
           ]
         },
@@ -12660,15 +13232,16 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 12.5,
+            "publishedRaw": "12.50",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
@@ -12684,15 +13257,15 @@
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 2,
+                "selected": 2,
+                "date": "2026-11-10"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
-              "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-              "receivedAt": "2026-11-01T13:20:12.246+00:00",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
               "rawUnitName": "기간제계약직 신입 5급 일반행정/제주",
               "rows": [
                 [
@@ -12718,14 +13291,86 @@
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "2명",
+                  "2명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 12.50 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "12.50",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 25,
+                "selected": 10,
+                "date": "2026-10-12"
+              },
+              {
+                "name": "2차",
+                "applicants": 9,
+                "selected": 9,
+                "date": "2026-10-20"
+              },
+              {
+                "name": "최종",
+                "applicants": 2,
+                "selected": 2,
+                "date": "2026-11-10"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+              "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+              "receivedAt": "2026-12-20T21:34:27.888+00:00",
+              "rawUnitName": "기간제계약직 신입 5급 일반행정/제주",
+              "rows": [
+                [
+                  "기간제계약직 신입 5급 일반행정/제주"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "10명",
+                  "25명",
+                  "2026.10.12"
+                ],
+                [
+                  "2차",
+                  "9명",
+                  "9명",
+                  "2026.10.20"
+                ],
+                [
+                  "최종",
+                  "2명",
+                  "2명",
+                  "2026.11.10"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 12.50 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -12877,6 +13522,76 @@
                 },
                 "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
               }
+            },
+            {
+              "supersededAt": "2026-12-20T21:34:27.888+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": 25,
+                    "selected": 10,
+                    "date": "2026-10-12"
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": 9,
+                    "selected": 9,
+                    "date": "2026-10-20"
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=304996",
+                  "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
+                  "receivedAt": "2026-11-01T13:20:12.246+00:00",
+                  "rawUnitName": "기간제계약직 신입 5급 일반행정/제주",
+                  "rows": [
+                    [
+                      "기간제계약직 신입 5급 일반행정/제주"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "10명",
+                      "25명",
+                      "2026.10.12"
+                    ],
+                    [
+                      "2차",
+                      "9명",
+                      "9명",
+                      "2026.10.20"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
             }
           ]
         }
@@ -12891,8 +13606,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=304996",
-          "sha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-          "receivedAt": "2026-11-01T13:20:12.246+00:00"
+          "sha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+          "receivedAt": "2026-12-20T21:34:27.888+00:00"
         }
       ],
       "attachments": [
@@ -12950,16 +13665,16 @@
         "heldUnitCount": 21
       },
       "autoSync": {
-        "semanticHash": "8bb790b504d08b53abebe0eefa724a40f5623074031a681f5826c98040c3f3a1",
+        "semanticHash": "8cac83a570d38af2b34901b9016b19d13a6f4fc75f50b4b303e504a17ee6543a",
         "conditionsHash": "96a62cd0abb7dcb69f7a65c98a0ee641e433c51f81a82f6bebd17ccb89f90289",
-        "rawSha256": "b277cbaef2e8a5168808d70a8704392607cbc2bba6d65197613d9461b8c468ae",
-        "lastFetchedAt": "2026-11-01T13:20:12.246+00:00",
-        "contentChangedAt": "2026-11-01T13:20:12.246+00:00",
+        "rawSha256": "dca4489ff6b8187897d8b013d7bad25d5df2aa8e5fa9d6b430ddd088d2bf0b2b",
+        "lastFetchedAt": "2026-12-20T21:34:27.888+00:00",
+        "contentChangedAt": "2026-12-20T21:34:27.888+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-01T13:20:12.246+00:00",
+          "checkedAt": "2026-12-20T21:34:27.888+00:00",
           "status": "checked",
           "changedUnitIds": [
             "auto-962a2e74d07fb2f6",
@@ -15839,7 +16554,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305037",
           "sha256": "50d805b6586cb431203f2647452032bd25c3352bc84ccc868f261882aff3f368",
-          "receivedAt": "2026-11-15T06:26:54.858+00:00"
+          "receivedAt": "2026-12-20T21:34:30.795+00:00"
         }
       ],
       "attachments": [
@@ -15912,18 +16627,15 @@
         "semanticHash": "134cd1d35d092fda8ae80570bd0969d4f770fb2c9ebb3c2ddc720c2096f697a1",
         "conditionsHash": "578f8d96ed6b63b1c57dc47a8637c98c785f42b12b9064ba6dc7174c5e447fc0",
         "rawSha256": "50d805b6586cb431203f2647452032bd25c3352bc84ccc868f261882aff3f368",
-        "lastFetchedAt": "2026-11-15T06:26:54.858+00:00",
+        "lastFetchedAt": "2026-12-20T21:34:30.795+00:00",
         "contentChangedAt": "2026-11-15T06:26:54.858+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-15T06:26:54.858+00:00",
+          "checkedAt": "2026-12-20T21:34:30.795+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-79e5bc7c67d270cc",
-            "auto-3dd30f6780f011f8"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -128575,7 +129287,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=307876",
           "sha256": "e911aa0a84d5a8956c3d6b4d4b44b6efb3761b08aa55c8f7af78de030b1c059e",
-          "receivedAt": "2026-12-17T12:59:09.511+00:00"
+          "receivedAt": "2026-12-20T21:34:24.932+00:00"
         }
       ],
       "attachments": [
@@ -128642,13 +129354,13 @@
         "semanticHash": "afebd24afe172544f96761cd265a7cb4af26ad9e23b935ba7fc516636bd947b8",
         "conditionsHash": "a5e0a43b54de5a1d911a5ed415f2334d3cb5642044397680c259bb4df11b174d",
         "rawSha256": "e911aa0a84d5a8956c3d6b4d4b44b6efb3761b08aa55c8f7af78de030b1c059e",
-        "lastFetchedAt": "2026-12-17T12:59:09.511+00:00",
+        "lastFetchedAt": "2026-12-20T21:34:24.932+00:00",
         "contentChangedAt": "2026-12-12T09:30:51.967+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-17T12:59:09.511+00:00",
+          "checkedAt": "2026-12-20T21:34:24.932+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -134164,19 +134876,859 @@
         "evaluatedDate": "2026-12-21",
         "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
       }
+    },
+    {
+      "id": "job-alio-308096",
+      "idx": 308096,
+      "organization": "예술의전당",
+      "title": "2026년도 5차 예술의전당 직원 블라인드 채용",
+      "posted": "2026-12-15",
+      "deadline": "2026-12-29",
+      "deadlineTime": null,
+      "announcementPeriod": {
+        "start": "2026-12-15",
+        "end": "2026-12-29",
+        "scope": "announcement"
+      },
+      "applicationPeriod": {
+        "start": null,
+        "end": null,
+        "endTime": null,
+        "status": "unverified",
+        "scope": "announcement",
+        "sources": [
+          "auto_alio"
+        ],
+        "raw": null,
+        "note": "명시된 접수기간을 단일 기간으로 해석하지 못했습니다. 공고기간으로 대체하지 않습니다."
+      },
+      "applicationStart": null,
+      "regions": [
+        "서울"
+      ],
+      "totalVacancies": 28,
+      "employment": "비정규직",
+      "units": [
+        {
+          "id": "auto-040559117d6724f4",
+          "title": "재무회계",
+          "sourceUnitName": "재무회계",
+          "employment": "비정규직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "응시자격(공통)\r\n□ 학력·성별·지역 제한 없음\r\n□ 공고일 기준, 만 18세 이상이며 정년(만 60세)에 도달하지 않은 자\r\n□ 최종합격자 발표 이후 즉시 근무 가능한 자(‘27.2.10. 예정)\r\n□ 병역의무대상자는 군필 또는 면제자\r\n□ 당사 인사관리규정의 결격사유에 해당사항이 없는 자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "[일반직 계약직 채용분야 및 인원]\r\n\r\n재무회계  3명\r\n행정비서  1명\r\n오케스트라 운영  2명\r\n예술행정(공연·콘서트·교육 기획보조)  3명\r\n공연제작 PD  5명\r\n야외행사 기획  4명\r\n디자이너  2명\r\n영상편집감독  3명\r\n하우스매니저  1명\r\n전시장 공간관리자  1명\r\n안전관리자  1명\r\n홍보콘텐츠 촬영·관리  1명\r\n매표·고객서비스 운영 지원  1명\r\n\r\n□ 서류전형 : 입사지원서, 자기소개서, 선발인원의 6배수\r\n□ 면접전형: 실무면접(의사소통능력, 문제해결능력 등 평가)\r\n\r\n* 세부사항은 채용사이트 및 공고문 참조",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00",
+              "rawUnitName": "재무회계",
+              "rows": [
+                [
+                  "재무회계"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "announcement",
+            "method": "announcement_single_employment",
+            "value": "비정규직",
+            "quote": "비정규직",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "예술의전당",
+            "job": "재무회계",
+            "rawUnitName": "재무회계",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "비정규직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00"
+            }
+          }
+        },
+        {
+          "id": "auto-bcae160d196461df",
+          "title": "예술행정(공연·콘서트·교육 기획보조)",
+          "sourceUnitName": "예술행정(공연·콘서트·교육 기획보조)",
+          "employment": "비정규직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "응시자격(공통)\r\n□ 학력·성별·지역 제한 없음\r\n□ 공고일 기준, 만 18세 이상이며 정년(만 60세)에 도달하지 않은 자\r\n□ 최종합격자 발표 이후 즉시 근무 가능한 자(‘27.2.10. 예정)\r\n□ 병역의무대상자는 군필 또는 면제자\r\n□ 당사 인사관리규정의 결격사유에 해당사항이 없는 자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "[일반직 계약직 채용분야 및 인원]\r\n\r\n재무회계  3명\r\n행정비서  1명\r\n오케스트라 운영  2명\r\n예술행정(공연·콘서트·교육 기획보조)  3명\r\n공연제작 PD  5명\r\n야외행사 기획  4명\r\n디자이너  2명\r\n영상편집감독  3명\r\n하우스매니저  1명\r\n전시장 공간관리자  1명\r\n안전관리자  1명\r\n홍보콘텐츠 촬영·관리  1명\r\n매표·고객서비스 운영 지원  1명\r\n\r\n□ 서류전형 : 입사지원서, 자기소개서, 선발인원의 6배수\r\n□ 면접전형: 실무면접(의사소통능력, 문제해결능력 등 평가)\r\n\r\n* 세부사항은 채용사이트 및 공고문 참조",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00",
+              "rawUnitName": "예술행정(공연·콘서트·교육 기획보조)",
+              "rows": [
+                [
+                  "예술행정(공연·콘서트·교육 기획보조)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "announcement",
+            "method": "announcement_single_employment",
+            "value": "비정규직",
+            "quote": "비정규직",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "예술의전당",
+            "job": "예술행정(공연·콘서트·교육 기획보조)",
+            "rawUnitName": "예술행정(공연·콘서트·교육 기획보조)",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "비정규직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00"
+            }
+          }
+        },
+        {
+          "id": "auto-1474e85aad89f09f",
+          "title": "홍보콘텐츠 촬영·관리",
+          "sourceUnitName": "홍보콘텐츠 촬영·관리",
+          "employment": "비정규직",
+          "regions": [
+            "서울"
+          ],
+          "vacancies": {
+            "value": null,
+            "status": "unverified",
+            "note": "해당 모집단위의 계획 모집인원 미확인. 공고 전체 인원·전형별 선발인원은 대입하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "duties": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "requirements": {
+            "value": "응시자격(공통)\r\n□ 학력·성별·지역 제한 없음\r\n□ 공고일 기준, 만 18세 이상이며 정년(만 60세)에 도달하지 않은 자\r\n□ 최종합격자 발표 이후 즉시 근무 가능한 자(‘27.2.10. 예정)\r\n□ 병역의무대상자는 군필 또는 면제자\r\n□ 당사 인사관리규정의 결격사유에 해당사항이 없는 자",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "응시자격",
+            "evidenceLocator": "공고 전체 · 응시자격"
+          },
+          "computer": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "english": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "workplace": {
+            "value": "서울",
+            "status": "partial",
+            "note": "공고 전체 근무지역입니다. 해당 단위의 배치 지역·상세 주소는 미확인입니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceLocator": "공고 메타데이터 · 근무지"
+          },
+          "pay": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "contract": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "selection": {
+            "value": "[일반직 계약직 채용분야 및 인원]\r\n\r\n재무회계  3명\r\n행정비서  1명\r\n오케스트라 운영  2명\r\n예술행정(공연·콘서트·교육 기획보조)  3명\r\n공연제작 PD  5명\r\n야외행사 기획  4명\r\n디자이너  2명\r\n영상편집감독  3명\r\n하우스매니저  1명\r\n전시장 공간관리자  1명\r\n안전관리자  1명\r\n홍보콘텐츠 촬영·관리  1명\r\n매표·고객서비스 운영 지원  1명\r\n\r\n□ 서류전형 : 입사지원서, 자기소개서, 선발인원의 6배수\r\n□ 면접전형: 실무면접(의사소통능력, 문제해결능력 등 평가)\r\n\r\n* 세부사항은 채용사이트 및 공고문 참조",
+            "status": "partial",
+            "note": "공고 전체 본문 원문입니다. 다른 모집단위 조건이 섞일 수 있으며, 선택 단위에 모두 적용된다고 확정하지 않습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser",
+            "scope": "announcement",
+            "evidenceSection": "전형절차/방법",
+            "evidenceLocator": "공고 전체 · 전형절차/방법"
+          },
+          "documents": {
+            "value": null,
+            "status": "unverified",
+            "note": "모집단위별 근거를 자동으로 해석하지 못했습니다.",
+            "sources": [
+              "auto_alio"
+            ],
+            "method": "deterministic_public_html_parser"
+          },
+          "competition": null,
+          "competitionRecord": {
+            "status": "not_disclosed",
+            "officialValueRaw": null,
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              },
+              {
+                "name": "최종",
+                "applicants": null,
+                "selected": null,
+                "date": null
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00",
+              "rawUnitName": "홍보콘텐츠 촬영·관리",
+              "rows": [
+                [
+                  "홍보콘텐츠 촬영·관리"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "-",
+                  "-",
+                  "-"
+                ],
+                [
+                  "최종",
+                  "-",
+                  "-",
+                  "-"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            },
+            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+          },
+          "employmentEvidence": {
+            "scope": "announcement",
+            "method": "announcement_single_employment",
+            "value": "비정규직",
+            "quote": "비정규직",
+            "sources": [
+              "auto_alio"
+            ]
+          },
+          "evaluationRequirements": {
+            "eligibility": {
+              "computerRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "englishRequired": {
+                "value": null,
+                "status": "unverified"
+              },
+              "additionalRequirements": {
+                "value": null,
+                "status": "unverified"
+              }
+            },
+            "scoredCriteria": [],
+            "englishEvaluation": {
+              "status": "unverified",
+              "points": null,
+              "tests": null
+            },
+            "scoreFormulaImplemented": false,
+            "reviewMethod": "not_semantically_reviewed",
+            "note": "지원 필수조건과 배점·가점·적용전형·상한·중복조건은 자동 판정하지 않았습니다."
+          },
+          "comparisonContext": {
+            "institution": "예술의전당",
+            "job": "홍보콘텐츠 촬영·관리",
+            "rawUnitName": "홍보콘텐츠 촬영·관리",
+            "regions": [
+              "서울"
+            ],
+            "regionsScope": "announcement",
+            "employment": "비정규직",
+            "recruitmentCategory": {
+              "value": "신입+경력",
+              "status": "partial",
+              "scope": "announcement"
+            },
+            "ratioScope": "recruitment_unit",
+            "definitionStatus": "unverified"
+          },
+          "pastComparison": {
+            "status": "unavailable",
+            "label": "비교자료 없음",
+            "sampleCount": 0,
+            "comparisonPeriod": {
+              "start": null,
+              "end": null
+            },
+            "matches": [],
+            "conditionMatch": null,
+            "note": "검증해 연결한 과거 비교자료가 없으며 0:1 또는 예상 경쟁률이 아닙니다."
+          },
+          "provenance": {
+            "method": "auto-normalize-0.1",
+            "semanticReview": "none",
+            "automaticProcessing": "공식 모집단위명·고용형태 규칙 확인, 본문 원문 복사, 단위별 결과 표 파싱",
+            "rawDetail": {
+              "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+              "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+              "receivedAt": "2026-12-20T21:34:22.188+00:00"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto_alio",
+          "label": "JOB-ALIO 상세 · 코드 수신·자동 정리",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+          "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+          "receivedAt": "2026-12-20T21:34:22.188+00:00"
+        },
+        {
+          "id": "auto_original_1",
+          "label": "기관 원문 링크 · 내용 미확인",
+          "url": "https://sac.hrdms.kr"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "공식 첨부 1",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3094650",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        },
+        {
+          "name": "공식 첨부 2",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3094651",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        },
+        {
+          "name": "공식 첨부 3",
+          "url": "https://www.alio.go.kr/download/download.json?fileNo=3094652",
+          "status": "unverified",
+          "note": "상세 페이지의 링크만 자동 확인. 파일 수신·내용 해석 미수행."
+        }
+      ],
+      "checkedAt": "2026-12-20T21:34:22.188+00:00",
+      "collectionMethod": "automatic_public_html",
+      "collectionLabel": "코드 원격 수신 → 규칙 기반 모집단위 정리 → 저장·화면 생성 · GPT 미사용",
+      "sourceNote": "자동으로 확인 가능한 본문·결과 표만 정리했습니다. 첨부·모집단위별 상세 조건은 미확인이며, 공고 전체 원문은 별도로 표시합니다.",
+      "announcementMetadata": {
+        "raw": {
+          "표준직무(NCS)": "경영.회계.사무,문화.예술.디자인.방송,환경.에너지.안전",
+          "학력정보": "학력무관",
+          "근무분야": "계약직",
+          "채용구분": "신입+경력",
+          "고용형태": "비정규직",
+          "대체인력여부": "아니오",
+          "근무지": "서울",
+          "급여정보": "신입 / 평균",
+          "채용인원": "28명",
+          "우대조건": "보훈대상자, 장애인, 예술의전당 근무경력자, 전문 자격증 및 어학성적 보유자",
+          "채용기간": "26.12.15 ~ 26.12.29",
+          "등록일": "2026.12.15"
+        },
+        "rawApplicationPeriod": {
+          "raw": null,
+          "status": "미확인",
+          "source_section": "전형절차/방법",
+          "note": "명시된 접수기간 원문만 추출; 날짜 정규화·모집단위별 상이한 기간 검토는 별도"
+        },
+        "sourceSha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+        "sourceReceivedAt": "2026-12-20T21:34:22.188+00:00",
+        "method": "auto-normalize-0.1"
+      },
+      "autoNormalization": {
+        "version": "auto-normalize-0.1",
+        "semanticHash": "059a1665af13dff0e3ca8d8dd468808b1054b2810063d6471c0010c79ebd7e2f",
+        "generatedFrom": {
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+          "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+          "receivedAt": "2026-12-20T21:34:22.188+00:00"
+        },
+        "aiUsed": false,
+        "heldUnitCount": 10
+      },
+      "autoSync": {
+        "semanticHash": "059a1665af13dff0e3ca8d8dd468808b1054b2810063d6471c0010c79ebd7e2f",
+        "conditionsHash": "b48713ad649af0b5ad5cbf894633bea2610551d11906dbdc3a9deea54424f75e",
+        "rawSha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+        "lastFetchedAt": "2026-12-20T21:34:22.188+00:00",
+        "contentChangedAt": "2026-12-20T21:34:22.188+00:00",
+        "baselineStatus": "first_capture",
+        "needsReview": true,
+        "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
+        "resultCheck": {
+          "checkedAt": "2026-12-20T21:34:22.188+00:00",
+          "status": "checked",
+          "changedUnitIds": [
+            "auto-040559117d6724f4",
+            "auto-bcae160d196461df",
+            "auto-1474e85aad89f09f"
+          ],
+          "preservedUnitIds": [],
+          "unmatchedUnitIds": [],
+          "issues": []
+        }
+      },
+      "lifecycle": {
+        "status": "open",
+        "evaluatedDate": "2026-12-21",
+        "basis": "마감 시각 미확인: 저장된 마감일 다음 날부터 지난 공고로 분류"
+      }
     }
   ],
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-20T17:18:53+00:00",
-    "lastSuccessAt": "2026-12-20T17:18:53+00:00",
-    "candidatesCount": 1456,
+    "lastAttemptAt": "2026-12-20T21:34:14+00:00",
+    "lastSuccessAt": "2026-12-20T21:34:14+00:00",
+    "candidatesCount": 1465,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 117,
-      "heldUnitCount": 1339,
-      "nextPage": 4,
+      "queuedNoticeCount": 116,
+      "heldUnitCount": 1349,
+      "nextPage": 5,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
