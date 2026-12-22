@@ -43417,33 +43417,34 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 10,
+            "publishedRaw": "10",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 10,
+                "selected": 5,
+                "date": "2026-11-02"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 3,
+                "selected": 1,
+                "date": "2026-11-11"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
-              "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
-              "receivedAt": "2026-10-01T05:50:10.146+00:00",
+              "sha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+              "receivedAt": "2026-12-22T00:31:57.389+00:00",
               "rawUnitName": "기간제근로자(라)_일반행정(경영기획)",
               "rows": [
                 [
@@ -43457,20 +43458,80 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "10명",
+                  "2026.11.02"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "1명",
+                  "3명",
+                  "2026.11.11"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 10 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "10",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 10,
+                "selected": 5,
+                "date": "2026-11-02"
+              },
+              {
+                "name": "최종",
+                "applicants": 3,
+                "selected": 1,
+                "date": "2026-11-11"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
+              "sha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+              "receivedAt": "2026-12-22T00:31:57.389+00:00",
+              "rawUnitName": "기간제근로자(라)_일반행정(경영기획)",
+              "rows": [
+                [
+                  "기간제근로자(라)_일반행정(경영기획)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "5명",
+                  "10명",
+                  "2026.11.02"
+                ],
+                [
+                  "최종",
+                  "1명",
+                  "3명",
+                  "2026.11.11"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 10 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -43544,7 +43605,67 @@
               "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
               "receivedAt": "2026-10-01T05:50:10.146+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-22T00:31:57.389+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
+                  "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
+                  "receivedAt": "2026-10-01T05:50:10.146+00:00",
+                  "rawUnitName": "기간제근로자(라)_일반행정(경영기획)",
+                  "rows": [
+                    [
+                      "기간제근로자(라)_일반행정(경영기획)"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         },
         {
           "id": "auto-b638f98fa66c5c80",
@@ -43652,33 +43773,34 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 22,
+            "publishedRaw": "22",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 22,
+                "selected": 5,
+                "date": "2026-11-02"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 2,
+                "selected": 1,
+                "date": "2026-11-11"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
-              "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
-              "receivedAt": "2026-10-01T05:50:10.146+00:00",
+              "sha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+              "receivedAt": "2026-12-22T00:31:57.389+00:00",
               "rawUnitName": "기간제근로자(마)_일반행정(독도체험관 관련 업무)",
               "rows": [
                 [
@@ -43692,20 +43814,80 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "22명",
+                  "2026.11.02"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "1명",
+                  "2명",
+                  "2026.11.11"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 22 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
-            },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            }
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "22",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 22,
+                "selected": 5,
+                "date": "2026-11-02"
+              },
+              {
+                "name": "최종",
+                "applicants": 2,
+                "selected": 1,
+                "date": "2026-11-11"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
+              "sha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+              "receivedAt": "2026-12-22T00:31:57.389+00:00",
+              "rawUnitName": "기간제근로자(마)_일반행정(독도체험관 관련 업무)",
+              "rows": [
+                [
+                  "기간제근로자(마)_일반행정(독도체험관 관련 업무)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "5명",
+                  "22명",
+                  "2026.11.02"
+                ],
+                [
+                  "최종",
+                  "1명",
+                  "2명",
+                  "2026.11.11"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 22 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "recruitment_unit",
@@ -43779,7 +43961,67 @@
               "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
               "receivedAt": "2026-10-01T05:50:10.146+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-22T00:31:57.389+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=305584",
+                  "sha256": "30397c16d49b5e5e220e76f7f7338509bc49a20691de14ad5579f40123ce864a",
+                  "receivedAt": "2026-10-01T05:50:10.146+00:00",
+                  "rawUnitName": "기간제근로자(마)_일반행정(독도체험관 관련 업무)",
+                  "rows": [
+                    [
+                      "기간제근로자(마)_일반행정(독도체험관 관련 업무)"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         }
       ],
       "sources": [
@@ -43792,8 +44034,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305584",
-          "sha256": "868070c973b3a0267fdaa838187c58347abb4d34eaf5095ca1f64601acd20d0b",
-          "receivedAt": "2026-11-02T15:47:09.687+00:00"
+          "sha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+          "receivedAt": "2026-12-22T00:31:57.389+00:00"
         }
       ],
       "attachments": [
@@ -43845,18 +44087,21 @@
         "heldUnitCount": 4
       },
       "autoSync": {
-        "semanticHash": "a812d85fe1db33302781dcf8f9bd97fc0151160f830c3f13ed75d93bbd236426",
+        "semanticHash": "93daaaa1c11fb2fdbd5dc5aa45a05646c1057666f264a55ac08a3fd3cedb115c",
         "conditionsHash": "08d078985137c94f8055b17a7b972ed9ca647d38fb7cd1ed9d3e878cbfb6b0dc",
-        "rawSha256": "868070c973b3a0267fdaa838187c58347abb4d34eaf5095ca1f64601acd20d0b",
-        "lastFetchedAt": "2026-11-02T15:47:09.687+00:00",
-        "contentChangedAt": "2026-10-01T05:50:10.146+00:00",
+        "rawSha256": "8fe254add91d5ba7cb506348f254df6f56b11ec130120aa3e28cc61cc9e69725",
+        "lastFetchedAt": "2026-12-22T00:31:57.389+00:00",
+        "contentChangedAt": "2026-12-22T00:31:57.389+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-02T15:47:09.687+00:00",
+          "checkedAt": "2026-12-22T00:31:57.389+00:00",
           "status": "checked",
-          "changedUnitIds": [],
+          "changedUnitIds": [
+            "auto-07fd239b130672b1",
+            "auto-b638f98fa66c5c80"
+          ],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -65329,7 +65574,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306071",
           "sha256": "7bb9536ba9c4c4a6e842fa2c7e12d0f45225d03fb307cd34c83ea6d095e0d1ac",
-          "receivedAt": "2026-11-18T07:25:04.313+00:00"
+          "receivedAt": "2026-12-22T00:32:01.281+00:00"
         }
       ],
       "attachments": [
@@ -65408,17 +65653,15 @@
         "semanticHash": "b0d8e90d170ba62c1eeb695cc89eff84238769e7236da0628cf2bd4ec4dde17f",
         "conditionsHash": "52de0dcd12be047dab83bc25ad022331c0ddc669bb0307f583c50d155639a6f3",
         "rawSha256": "7bb9536ba9c4c4a6e842fa2c7e12d0f45225d03fb307cd34c83ea6d095e0d1ac",
-        "lastFetchedAt": "2026-11-18T07:25:04.313+00:00",
+        "lastFetchedAt": "2026-12-22T00:32:01.281+00:00",
         "contentChangedAt": "2026-11-18T07:25:04.313+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-18T07:25:04.313+00:00",
+          "checkedAt": "2026-12-22T00:32:01.281+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-318f6679a6ed8f57"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -130022,7 +130265,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=308017",
           "sha256": "f84f0c1563e7ee828714368f46d117dd1f82d14c96014acda2e290b5be29ea64",
-          "receivedAt": "2026-12-18T12:41:09.679+00:00"
+          "receivedAt": "2026-12-22T00:31:52.525+00:00"
         }
       ],
       "attachments": [
@@ -130089,13 +130332,13 @@
         "semanticHash": "df9a23a0c0471d1d08ac25e69d6f3ea2d32b025b824ec59e5ce0779af27ffb04",
         "conditionsHash": "fb49db1391afb8fec5281bda3484825bec123c2ea359da7edb37811e18fb9fe1",
         "rawSha256": "f84f0c1563e7ee828714368f46d117dd1f82d14c96014acda2e290b5be29ea64",
-        "lastFetchedAt": "2026-12-18T12:41:09.679+00:00",
+        "lastFetchedAt": "2026-12-22T00:31:52.525+00:00",
         "contentChangedAt": "2026-12-13T21:30:02.396+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-18T12:41:09.679+00:00",
+          "checkedAt": "2026-12-22T00:31:52.525+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -136447,16 +136690,16 @@
     }
   ],
   "refresh": {
-    "status": "success",
+    "status": "partial_success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-21T15:12:29+00:00",
+    "lastAttemptAt": "2026-12-22T00:31:12+00:00",
     "lastSuccessAt": "2026-12-21T15:12:29+00:00",
     "candidatesCount": 1471,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
       "queuedNoticeCount": 121,
       "heldUnitCount": 1350,
-      "nextPage": 3,
+      "nextPage": 4,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
