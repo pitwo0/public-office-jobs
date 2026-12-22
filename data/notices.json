@@ -49260,7 +49260,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=304341",
           "sha256": "a3f0d2997edd86791cb95ed9c8d38a4ed3a3944e2f35f2d7cd57ce52e6e2b213",
-          "receivedAt": "2026-11-18T20:29:05.627+00:00"
+          "receivedAt": "2026-12-22T13:57:27.557+00:00"
         }
       ],
       "attachments": [
@@ -49333,17 +49333,15 @@
         "semanticHash": "587345fa777f88ffebe4d173dba3765afff52df74ba50055ab03fb2ec15bdccc",
         "conditionsHash": "9a01e7b083fe021f9299245fce5f2baa12e4d8841a0db8345ecaed80c334abbd",
         "rawSha256": "a3f0d2997edd86791cb95ed9c8d38a4ed3a3944e2f35f2d7cd57ce52e6e2b213",
-        "lastFetchedAt": "2026-11-18T20:29:05.627+00:00",
+        "lastFetchedAt": "2026-12-22T13:57:27.557+00:00",
         "contentChangedAt": "2026-11-18T20:29:05.627+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-18T20:29:05.627+00:00",
+          "checkedAt": "2026-12-22T13:57:27.557+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-9dd59c021bc12052"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -88301,33 +88299,34 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 0,
+            "publishedRaw": "0",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-12"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-12"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306343",
-              "sha256": "af3d65901a52425f782bc83a3be827997bbb3e3f3c09a9ae0c9c065a7d12aaba",
-              "receivedAt": "2026-10-26T22:38:58.649+00:00",
+              "sha256": "186b65e8dc5de6d1a1dc11014f8c66af2aabaec7153b30921c1eb4c8c2eadfd2",
+              "receivedAt": "2026-12-22T13:57:24.565+00:00",
               "rawUnitName": "행정지원(보훈 제한경쟁)",
               "rows": [
                 [
@@ -88341,20 +88340,81 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.12"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.12"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
             },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            "note": "최종 선발 0명입니다. 공식 표기값을 지원자 없음이나 낮은 경쟁률로 해석하지 않습니다."
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "0",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-12"
+              },
+              {
+                "name": "최종",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-12"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306343",
+              "sha256": "186b65e8dc5de6d1a1dc11014f8c66af2aabaec7153b30921c1eb4c8c2eadfd2",
+              "receivedAt": "2026-12-22T13:57:24.565+00:00",
+              "rawUnitName": "행정지원(보훈 제한경쟁)",
+              "rows": [
+                [
+                  "행정지원(보훈 제한경쟁)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "0명",
+                  "0명",
+                  "2026.11.12"
+                ],
+                [
+                  "최종",
+                  "0명",
+                  "0명",
+                  "2026.11.12"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "announcement",
@@ -88428,7 +88488,67 @@
               "sha256": "af3d65901a52425f782bc83a3be827997bbb3e3f3c09a9ae0c9c065a7d12aaba",
               "receivedAt": "2026-10-26T22:38:58.649+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-22T13:57:24.565+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306343",
+                  "sha256": "af3d65901a52425f782bc83a3be827997bbb3e3f3c09a9ae0c9c065a7d12aaba",
+                  "receivedAt": "2026-10-26T22:38:58.649+00:00",
+                  "rawUnitName": "행정지원(보훈 제한경쟁)",
+                  "rows": [
+                    [
+                      "행정지원(보훈 제한경쟁)"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         }
       ],
       "sources": [
@@ -88441,8 +88561,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306343",
-          "sha256": "af3d65901a52425f782bc83a3be827997bbb3e3f3c09a9ae0c9c065a7d12aaba",
-          "receivedAt": "2026-11-03T14:10:29.389+00:00"
+          "sha256": "186b65e8dc5de6d1a1dc11014f8c66af2aabaec7153b30921c1eb4c8c2eadfd2",
+          "receivedAt": "2026-12-22T13:57:24.565+00:00"
         }
       ],
       "attachments": [
@@ -88512,18 +88632,20 @@
         "heldUnitCount": 0
       },
       "autoSync": {
-        "semanticHash": "c37db52b4a24fd95f5c0ac99f053535be434e73184795d4f1ac8f7c094989146",
+        "semanticHash": "4740bf3994ee4a52ed8f1af9ce1169db01a4b20285282cb8405060a546c92dc1",
         "conditionsHash": "919cae0d6d8e0765ddbe1e0d3cf10250f9885b15c17272d71aa150386f6d5e86",
-        "rawSha256": "af3d65901a52425f782bc83a3be827997bbb3e3f3c09a9ae0c9c065a7d12aaba",
-        "lastFetchedAt": "2026-11-03T14:10:29.389+00:00",
-        "contentChangedAt": "2026-10-26T22:38:58.649+00:00",
+        "rawSha256": "186b65e8dc5de6d1a1dc11014f8c66af2aabaec7153b30921c1eb4c8c2eadfd2",
+        "lastFetchedAt": "2026-12-22T13:57:24.565+00:00",
+        "contentChangedAt": "2026-12-22T13:57:24.565+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-03T14:10:29.389+00:00",
+          "checkedAt": "2026-12-22T13:57:24.565+00:00",
           "status": "checked",
-          "changedUnitIds": [],
+          "changedUnitIds": [
+            "auto-27e85e96e12b5f84"
+          ],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -127568,7 +127690,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=307886",
           "sha256": "69d6db583b9cb4cb4bd2d5fc68344499b63af1a40cd1a488739ef6ce2fabf9cc",
-          "receivedAt": "2026-12-18T21:57:24.620+00:00"
+          "receivedAt": "2026-12-22T13:57:19.950+00:00"
         }
       ],
       "attachments": [
@@ -127641,13 +127763,13 @@
         "semanticHash": "b95208c194f5df52bbabb0c6637b759555514acc025a8451eeee738826265394",
         "conditionsHash": "f935468ec0bc43cb4616d5b010ec859dcfa81e2c712d2bcc1602972aa4347b12",
         "rawSha256": "69d6db583b9cb4cb4bd2d5fc68344499b63af1a40cd1a488739ef6ce2fabf9cc",
-        "lastFetchedAt": "2026-12-18T21:57:24.620+00:00",
+        "lastFetchedAt": "2026-12-22T13:57:19.950+00:00",
         "contentChangedAt": "2026-12-07T08:03:35.184+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-18T21:57:24.620+00:00",
+          "checkedAt": "2026-12-22T13:57:19.950+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -136690,16 +136812,16 @@
     }
   ],
   "refresh": {
-    "status": "partial_success",
+    "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-22T00:31:12+00:00",
-    "lastSuccessAt": "2026-12-21T15:12:29+00:00",
-    "candidatesCount": 1471,
+    "lastAttemptAt": "2026-12-22T13:57:07+00:00",
+    "lastSuccessAt": "2026-12-22T13:57:07+00:00",
+    "candidatesCount": 1479,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 121,
-      "heldUnitCount": 1350,
-      "nextPage": 4,
+      "queuedNoticeCount": 128,
+      "heldUnitCount": 1351,
+      "nextPage": 5,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
@@ -136710,6 +136832,17 @@
       "requestLimit": 6,
       "automaticRetries": 0,
       "heldNotices": [
+        {
+          "id": "job-alio-308278",
+          "organization": "한국수자원공사",
+          "title": "[한국수자원공사] 청주권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308278",
+          "lastFetchedAt": "2026-12-22T13:57:16.682+00:00",
+          "reasons": [
+            "모집단위명만으로 사무직 여부 미확인"
+          ],
+          "status": "unverified"
+        },
         {
           "id": "job-alio-308228",
           "organization": "한국수자원공사",
@@ -136918,20 +137051,9 @@
             "모집단위명만으로 사무직 여부 미확인"
           ],
           "status": "unverified"
-        },
-        {
-          "id": "job-alio-307391",
-          "organization": "한국수자원공사",
-          "title": "[한국수자원공사] 영·섬유역협력단 군산현대화사업소 노후 상수관망 정비사업 특수직(사무관리_건설사업) 채용 공고",
-          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307391",
-          "lastFetchedAt": "2026-11-25T08:29:17.687+00:00",
-          "reasons": [
-            "모집단위명만으로 사무직 여부 미확인"
-          ],
-          "status": "unverified"
         }
       ],
-      "heldNoticesTotal": 176,
+      "heldNoticesTotal": 177,
       "heldNoticesShownLimit": 20
     }
   }
