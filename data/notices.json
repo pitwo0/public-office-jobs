@@ -24399,7 +24399,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305269",
           "sha256": "0b0d6a5e7cd5156640021dff34054abe1f43edbb40f1662a1dde35ad23353822",
-          "receivedAt": "2026-11-19T20:33:38.472+00:00"
+          "receivedAt": "2026-12-23T13:44:55.246+00:00"
         }
       ],
       "attachments": [
@@ -24466,13 +24466,13 @@
         "semanticHash": "0a9feb81976b17af4f856b3ff9d4f5e34673ff30c75d6994c9b4eccd632f90a5",
         "conditionsHash": "5e522d53b908f421cd468fdaa6dfe5a8509eb044169e280b89139b085c3a4be9",
         "rawSha256": "0b0d6a5e7cd5156640021dff34054abe1f43edbb40f1662a1dde35ad23353822",
-        "lastFetchedAt": "2026-11-19T20:33:38.472+00:00",
+        "lastFetchedAt": "2026-12-23T13:44:55.246+00:00",
         "contentChangedAt": "2026-10-20T17:01:38.681+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-19T20:33:38.472+00:00",
+          "checkedAt": "2026-12-23T13:44:55.246+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -88809,15 +88809,15 @@
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 20,
+                "selected": 5,
+                "date": "2026-11-16"
               },
               {
                 "name": "2차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 4,
+                "selected": 4,
+                "date": "2026-11-25"
               },
               {
                 "name": "최종",
@@ -88828,8 +88828,8 @@
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306340",
-              "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
-              "receivedAt": "2026-10-26T22:39:06.846+00:00",
+              "sha256": "b5696d460369d046a41f4823fdeaab4c21275183cd4c988b388ed7b29804192a",
+              "receivedAt": "2026-12-23T13:44:51.751+00:00",
               "rawUnitName": "육아휴직 대체 기간제_경영일반 FC(부산경남A)_일반직 7급",
               "rows": [
                 [
@@ -88843,15 +88843,15 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "20명",
+                  "2026.11.16"
                 ],
                 [
                   "2차",
-                  "-",
-                  "-",
-                  "-"
+                  "4명",
+                  "4명",
+                  "2026.11.25"
                 ],
                 [
                   "최종",
@@ -88938,7 +88938,79 @@
               "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
               "receivedAt": "2026-10-26T22:39:06.846+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-23T13:44:51.751+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306340",
+                  "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
+                  "receivedAt": "2026-10-26T22:39:06.846+00:00",
+                  "rawUnitName": "육아휴직 대체 기간제_경영일반 FC(부산경남A)_일반직 7급",
+                  "rows": [
+                    [
+                      "육아휴직 대체 기간제_경영일반 FC(부산경남A)_일반직 7급"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "2차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         },
         {
           "id": "auto-b6da897418882422",
@@ -89060,15 +89132,15 @@
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 31,
+                "selected": 5,
+                "date": "2026-11-16"
               },
               {
                 "name": "2차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 5,
+                "selected": 5,
+                "date": "2026-11-25"
               },
               {
                 "name": "최종",
@@ -89079,8 +89151,8 @@
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306340",
-              "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
-              "receivedAt": "2026-10-26T22:39:06.846+00:00",
+              "sha256": "b5696d460369d046a41f4823fdeaab4c21275183cd4c988b388ed7b29804192a",
+              "receivedAt": "2026-12-23T13:44:51.751+00:00",
               "rawUnitName": "육아휴직 대체 기간제_경영일반 FC(부산경남B)_일반직 7급",
               "rows": [
                 [
@@ -89094,15 +89166,15 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "31명",
+                  "2026.11.16"
                 ],
                 [
                   "2차",
-                  "-",
-                  "-",
-                  "-"
+                  "5명",
+                  "5명",
+                  "2026.11.25"
                 ],
                 [
                   "최종",
@@ -89189,7 +89261,79 @@
               "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
               "receivedAt": "2026-10-26T22:39:06.846+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-23T13:44:51.751+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306340",
+                  "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
+                  "receivedAt": "2026-10-26T22:39:06.846+00:00",
+                  "rawUnitName": "육아휴직 대체 기간제_경영일반 FC(부산경남B)_일반직 7급",
+                  "rows": [
+                    [
+                      "육아휴직 대체 기간제_경영일반 FC(부산경남B)_일반직 7급"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "2차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         }
       ],
       "sources": [
@@ -89202,8 +89346,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306340",
-          "sha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
-          "receivedAt": "2026-11-03T23:21:07.007+00:00"
+          "sha256": "b5696d460369d046a41f4823fdeaab4c21275183cd4c988b388ed7b29804192a",
+          "receivedAt": "2026-12-23T13:44:51.751+00:00"
         }
       ],
       "attachments": [
@@ -89267,18 +89411,21 @@
         "heldUnitCount": 4
       },
       "autoSync": {
-        "semanticHash": "3cd18b1fef28b6d3d87e9bbb7d548d9d87948384548d49a3fc1bca10f1db3af8",
+        "semanticHash": "7124d66eaa00eff757f6783c852443aaf6333935d4231987682da66e029bc936",
         "conditionsHash": "3eee016c20e558bd09f174504fcd70067788fa39e5bb2e37c6cc9923a2d57817",
-        "rawSha256": "35250a705c8d45413f349722ce7ab0e59a9052dc1a02e175163448439c2cb5e4",
-        "lastFetchedAt": "2026-11-03T23:21:07.007+00:00",
-        "contentChangedAt": "2026-10-26T22:39:06.846+00:00",
+        "rawSha256": "b5696d460369d046a41f4823fdeaab4c21275183cd4c988b388ed7b29804192a",
+        "lastFetchedAt": "2026-12-23T13:44:51.751+00:00",
+        "contentChangedAt": "2026-12-23T13:44:51.751+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-03T23:21:07.007+00:00",
+          "checkedAt": "2026-12-23T13:44:51.751+00:00",
           "status": "checked",
-          "changedUnitIds": [],
+          "changedUnitIds": [
+            "auto-ba350b4777eae946",
+            "auto-b6da897418882422"
+          ],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -128181,7 +128328,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=307902",
           "sha256": "a989256f6189030667fd5168e0daed9d280d8a24b13716891841d16d4b4114ea",
-          "receivedAt": "2026-12-19T12:00:10.436+00:00"
+          "receivedAt": "2026-12-23T13:44:48.632+00:00"
         }
       ],
       "attachments": [
@@ -128248,13 +128395,13 @@
         "semanticHash": "5c61815e64e5434834dca3a8e4c4f658500d43486fbc87d38172ddb32d8ec8b1",
         "conditionsHash": "b1635daba89ff3c1ef6e6b676843d07cee2f88c8f6754e03043b4f9718550741",
         "rawSha256": "a989256f6189030667fd5168e0daed9d280d8a24b13716891841d16d4b4114ea",
-        "lastFetchedAt": "2026-12-19T12:00:10.436+00:00",
+        "lastFetchedAt": "2026-12-23T13:44:48.632+00:00",
         "contentChangedAt": "2026-12-08T01:57:41.094+00:00",
         "baselineStatus": "compared",
         "needsReview": false,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-19T12:00:10.436+00:00",
+          "checkedAt": "2026-12-23T13:44:48.632+00:00",
           "status": "checked",
           "changedUnitIds": [],
           "preservedUnitIds": [],
@@ -137673,14 +137820,14 @@
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-23T05:57:49+00:00",
-    "lastSuccessAt": "2026-12-23T05:57:49+00:00",
-    "candidatesCount": 1478,
+    "lastAttemptAt": "2026-12-23T13:44:36+00:00",
+    "lastSuccessAt": "2026-12-23T13:44:36+00:00",
+    "candidatesCount": 1486,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 127,
-      "heldUnitCount": 1351,
-      "nextPage": 3,
+      "queuedNoticeCount": 134,
+      "heldUnitCount": 1352,
+      "nextPage": 4,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
@@ -137691,6 +137838,17 @@
       "requestLimit": 6,
       "automaticRetries": 0,
       "heldNotices": [
+        {
+          "id": "job-alio-308335",
+          "organization": "한국수자원공사",
+          "title": "[한국수자원공사] 청주산업용수관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308335",
+          "lastFetchedAt": "2026-12-23T13:44:44.742+00:00",
+          "reasons": [
+            "모집단위명만으로 사무직 여부 미확인"
+          ],
+          "status": "unverified"
+        },
         {
           "id": "job-alio-308278",
           "organization": "한국수자원공사",
@@ -137899,20 +138057,9 @@
             "모집단위명만으로 사무직 여부 미확인"
           ],
           "status": "unverified"
-        },
-        {
-          "id": "job-alio-307385",
-          "organization": "한국수자원공사",
-          "title": "[한국수자원공사] 영·섬유역협력단 남원현대화사업소 노후상수관망 정비사업 특수직(사무관리_건설사업) 채용 공고",
-          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307385",
-          "lastFetchedAt": "2026-11-25T21:39:40.937+00:00",
-          "reasons": [
-            "모집단위명만으로 사무직 여부 미확인"
-          ],
-          "status": "unverified"
         }
       ],
-      "heldNoticesTotal": 177,
+      "heldNoticesTotal": 178,
       "heldNoticesShownLimit": 20
     }
   }
