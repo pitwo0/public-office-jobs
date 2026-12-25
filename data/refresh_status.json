@@ -1,76 +1,38 @@
 {
-  "startedAt": "2026-12-25T13:42:27+00:00",
+  "startedAt": "2026-12-25T22:51:24+00:00",
   "mode": "live",
-  "records": [],
-  "errors": [
+  "records": [
     {
-      "id": null,
-      "phase": "list",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": false
+      "id": "job-alio-308331",
+      "status": "held",
+      "unitCount": 0
     },
     {
-      "id": "job-alio-308346",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": false
+      "id": "job-alio-308171",
+      "status": "unchanged",
+      "unitCount": 1
     },
     {
-      "id": "job-alio-308119",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
+      "id": "job-alio-306727",
+      "status": "results_changed",
+      "unitCount": 1
     },
     {
-      "id": "job-alio-306405",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
-    },
-    {
-      "id": "job-alio-306095",
-      "phase": "detail",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error",
-      "existingNoticePreserved": true
-    },
-    {
-      "phase": "list",
-      "page": 1,
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-308346",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-308119",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-306405",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
-    },
-    {
-      "phase": "detail",
-      "id": "job-alio-306095",
-      "error": "원문 수신 실패·불완전·접근제한: transport_error"
+      "id": "job-alio-304804",
+      "status": "unchanged",
+      "unitCount": 1
     }
   ],
-  "newRemoteRequests": 5,
-  "status": "failed",
+  "errors": [],
+  "newRemoteRequests": 6,
+  "status": "success",
   "noticeCount": 227,
   "added": 0,
-  "changedIds": [],
-  "deadlineEvents": [],
-  "actualListPages": 0,
-  "preservedFailedIds": [
-    "job-alio-306095",
-    "job-alio-306405",
-    "job-alio-308119",
-    "job-alio-308346"
+  "changedIds": [
+    "job-alio-306727"
   ],
-  "finishedAt": "2026-12-25T13:44:13+00:00"
+  "deadlineEvents": [],
+  "actualListPages": 2,
+  "preservedFailedIds": [],
+  "finishedAt": "2026-12-25T22:51:42+00:00"
 }
