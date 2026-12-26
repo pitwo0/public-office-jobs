@@ -42332,7 +42332,7 @@
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=305528",
           "sha256": "38e8ed1f6e6df29b696fab8adc1e72fa70ed3beb3fe266710b8bbc55c8a12249",
-          "receivedAt": "2026-11-23T07:34:14.153+00:00"
+          "receivedAt": "2026-12-26T05:50:09.418+00:00"
         }
       ],
       "attachments": [
@@ -42411,17 +42411,15 @@
         "semanticHash": "776bcaa96e9e47c23943ba7c26a7a39a26a6df28612e4f1112de27016f05ef17",
         "conditionsHash": "730acbf046a7d9349a1a92ef8485d94c895cd57d3b36e552387e27ace4d65f74",
         "rawSha256": "38e8ed1f6e6df29b696fab8adc1e72fa70ed3beb3fe266710b8bbc55c8a12249",
-        "lastFetchedAt": "2026-11-23T07:34:14.153+00:00",
+        "lastFetchedAt": "2026-12-26T05:50:09.418+00:00",
         "contentChangedAt": "2026-11-23T07:34:14.153+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-23T07:34:14.153+00:00",
+          "checkedAt": "2026-12-26T05:50:09.418+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-9e9e92206eb3105f"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -96349,39 +96347,40 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 0,
+            "publishedRaw": "0",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 1,
+                "selected": 0,
+                "date": "2026-11-13"
               },
               {
                 "name": "2차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-19"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-25"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
-              "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
-              "receivedAt": "2026-10-27T17:59:22.704+00:00",
+              "sha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+              "receivedAt": "2026-12-26T05:50:06.334+00:00",
               "rawUnitName": "위촉3급-행정",
               "rows": [
                 [
@@ -96395,26 +96394,99 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "1명",
+                  "2026.11.13"
                 ],
                 [
                   "2차",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.19"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.25"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
             },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            "note": "최종 선발 0명입니다. 공식 표기값을 지원자 없음이나 낮은 경쟁률로 해석하지 않습니다."
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "0",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 1,
+                "selected": 0,
+                "date": "2026-11-13"
+              },
+              {
+                "name": "2차",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-19"
+              },
+              {
+                "name": "최종",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-25"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
+              "sha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+              "receivedAt": "2026-12-26T05:50:06.334+00:00",
+              "rawUnitName": "위촉3급-행정",
+              "rows": [
+                [
+                  "위촉3급-행정"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "0명",
+                  "1명",
+                  "2026.11.13"
+                ],
+                [
+                  "2차",
+                  "0명",
+                  "0명",
+                  "2026.11.19"
+                ],
+                [
+                  "최종",
+                  "0명",
+                  "0명",
+                  "2026.11.25"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "announcement",
@@ -96488,7 +96560,79 @@
               "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
               "receivedAt": "2026-10-27T17:59:22.704+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-26T05:50:06.334+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
+                  "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
+                  "receivedAt": "2026-10-27T17:59:22.704+00:00",
+                  "rawUnitName": "위촉3급-행정",
+                  "rows": [
+                    [
+                      "위촉3급-행정"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "2차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         },
         {
           "id": "auto-23eb119a19a439ba",
@@ -96596,39 +96740,40 @@
             ],
             "method": "deterministic_public_html_parser"
           },
-          "competition": null,
-          "competitionRecord": {
-            "status": "not_disclosed",
-            "officialValueRaw": null,
-            "officialLabel": "최종 경쟁률",
+          "competition": {
+            "label": "JOB-ALIO 최종 경쟁률",
+            "published": 0,
+            "publishedRaw": "0",
             "scope": "recruitment_unit",
+            "definition": "공식 표기값입니다. 산식·분자/분모 정의는 미확인입니다. 전형별 인원과 구분합니다.",
             "definitionStatus": "unverified",
-            "numeratorDefinition": null,
-            "denominatorDefinition": null,
+            "sources": [
+              "auto_alio"
+            ],
             "stages": [
               {
                 "name": "1차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 1,
+                "selected": 0,
+                "date": "2026-11-13"
               },
               {
                 "name": "2차",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-19"
               },
               {
                 "name": "최종",
-                "applicants": null,
-                "selected": null,
-                "date": null
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-25"
               }
             ],
             "evidence": {
               "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
-              "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
-              "receivedAt": "2026-10-27T17:59:22.704+00:00",
+              "sha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+              "receivedAt": "2026-12-26T05:50:06.334+00:00",
               "rawUnitName": "위촉3급-행정(전산)",
               "rows": [
                 [
@@ -96642,26 +96787,99 @@
                 ],
                 [
                   "1차",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "1명",
+                  "2026.11.13"
                 ],
                 [
                   "2차",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.19"
                 ],
                 [
                   "최종",
-                  "-",
-                  "-",
-                  "-"
+                  "0명",
+                  "0명",
+                  "2026.11.25"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
                 ]
               ],
               "method": "deterministic_public_html_parser"
             },
-            "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+            "note": "최종 선발 0명입니다. 공식 표기값을 지원자 없음이나 낮은 경쟁률로 해석하지 않습니다."
+          },
+          "competitionRecord": {
+            "status": "confirmed",
+            "officialValueRaw": "0",
+            "officialLabel": "최종 경쟁률",
+            "scope": "recruitment_unit",
+            "definitionStatus": "unverified",
+            "numeratorDefinition": null,
+            "denominatorDefinition": null,
+            "stages": [
+              {
+                "name": "1차",
+                "applicants": 1,
+                "selected": 0,
+                "date": "2026-11-13"
+              },
+              {
+                "name": "2차",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-19"
+              },
+              {
+                "name": "최종",
+                "applicants": 0,
+                "selected": 0,
+                "date": "2026-11-25"
+              }
+            ],
+            "evidence": {
+              "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
+              "sha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+              "receivedAt": "2026-12-26T05:50:06.334+00:00",
+              "rawUnitName": "위촉3급-행정(전산)",
+              "rows": [
+                [
+                  "위촉3급-행정(전산)"
+                ],
+                [
+                  "구분",
+                  "선발인원",
+                  "응시인원",
+                  "결과 확정일"
+                ],
+                [
+                  "1차",
+                  "0명",
+                  "1명",
+                  "2026.11.13"
+                ],
+                [
+                  "2차",
+                  "0명",
+                  "0명",
+                  "2026.11.19"
+                ],
+                [
+                  "최종",
+                  "0명",
+                  "0명",
+                  "2026.11.25"
+                ],
+                [
+                  "경쟁률",
+                  "최종 경쟁률 0 대 1"
+                ]
+              ],
+              "method": "deterministic_public_html_parser"
+            }
           },
           "employmentEvidence": {
             "scope": "announcement",
@@ -96735,7 +96953,79 @@
               "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
               "receivedAt": "2026-10-27T17:59:22.704+00:00"
             }
-          }
+          },
+          "competitionHistory": [
+            {
+              "supersededAt": "2026-12-26T05:50:06.334+00:00",
+              "competition": null,
+              "competitionRecord": {
+                "status": "not_disclosed",
+                "officialValueRaw": null,
+                "officialLabel": "최종 경쟁률",
+                "scope": "recruitment_unit",
+                "definitionStatus": "unverified",
+                "numeratorDefinition": null,
+                "denominatorDefinition": null,
+                "stages": [
+                  {
+                    "name": "1차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "2차",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  },
+                  {
+                    "name": "최종",
+                    "applicants": null,
+                    "selected": null,
+                    "date": null
+                  }
+                ],
+                "evidence": {
+                  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306395",
+                  "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
+                  "receivedAt": "2026-10-27T17:59:22.704+00:00",
+                  "rawUnitName": "위촉3급-행정(전산)",
+                  "rows": [
+                    [
+                      "위촉3급-행정(전산)"
+                    ],
+                    [
+                      "구분",
+                      "선발인원",
+                      "응시인원",
+                      "결과 확정일"
+                    ],
+                    [
+                      "1차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "2차",
+                      "-",
+                      "-",
+                      "-"
+                    ],
+                    [
+                      "최종",
+                      "-",
+                      "-",
+                      "-"
+                    ]
+                  ],
+                  "method": "deterministic_public_html_parser"
+                },
+                "note": "확인한 해당 모집단위 결과 표의 공식 경쟁률 공란입니다. 0:1이 아닙니다."
+              }
+            }
+          ]
         }
       ],
       "sources": [
@@ -96748,8 +97038,8 @@
           "id": "auto_alio",
           "label": "JOB-ALIO 상세 · 자동 수신",
           "url": "https://job.alio.go.kr/recruitview.do?idx=306395",
-          "sha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
-          "receivedAt": "2026-11-05T19:55:52.158+00:00"
+          "sha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+          "receivedAt": "2026-12-26T05:50:06.334+00:00"
         }
       ],
       "attachments": [
@@ -96813,18 +97103,21 @@
         "heldUnitCount": 5
       },
       "autoSync": {
-        "semanticHash": "acfe1946d0ac3ded96edc6f32327afbc73d89f64bf81837cdf9da0bd8b6bd29c",
+        "semanticHash": "f8fc676c4d504ff31c4e4ce249b96c61dea6d1b0c4485532999a9820b3249520",
         "conditionsHash": "e8130645fcc25b84436278f4974c2f149f368b9bbcf14a172d2763d00432660d",
-        "rawSha256": "00203ad635e1114f24c4c6c692ff05df0a85f34366b6024827372cc352791216",
-        "lastFetchedAt": "2026-11-05T19:55:52.158+00:00",
-        "contentChangedAt": "2026-10-27T17:59:22.704+00:00",
+        "rawSha256": "2a56f650764c658008d5002d0e53c49d1a3fcfc3d1148bea8f03712af310b124",
+        "lastFetchedAt": "2026-12-26T05:50:06.334+00:00",
+        "contentChangedAt": "2026-12-26T05:50:06.334+00:00",
         "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-11-05T19:55:52.158+00:00",
+          "checkedAt": "2026-12-26T05:50:06.334+00:00",
           "status": "checked",
-          "changedUnitIds": [],
+          "changedUnitIds": [
+            "auto-48cb23ed4e79fa9a",
+            "auto-23eb119a19a439ba"
+          ],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -138651,16 +138944,16 @@
       ],
       "sources": [
         {
-          "id": "auto_alio",
-          "label": "JOB-ALIO 상세 · 코드 수신·자동 정리",
-          "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
-          "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
-          "receivedAt": "2026-12-20T21:34:22.188+00:00"
-        },
-        {
           "id": "auto_original_1",
           "label": "기관 원문 링크 · 내용 미확인",
           "url": "https://sac.hrdms.kr"
+        },
+        {
+          "id": "auto_alio",
+          "label": "JOB-ALIO 상세 · 자동 수신",
+          "url": "https://job.alio.go.kr/recruitview.do?idx=308096",
+          "sha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
+          "receivedAt": "2026-12-26T05:50:02.974+00:00"
         }
       ],
       "attachments": [
@@ -138727,19 +139020,15 @@
         "semanticHash": "059a1665af13dff0e3ca8d8dd468808b1054b2810063d6471c0010c79ebd7e2f",
         "conditionsHash": "b48713ad649af0b5ad5cbf894633bea2610551d11906dbdc3a9deea54424f75e",
         "rawSha256": "579ad3875856521bcc09f2388e53983f75f2c3f0011ceacd987f4d79c94aa7a3",
-        "lastFetchedAt": "2026-12-20T21:34:22.188+00:00",
+        "lastFetchedAt": "2026-12-26T05:50:02.974+00:00",
         "contentChangedAt": "2026-12-20T21:34:22.188+00:00",
-        "baselineStatus": "first_capture",
+        "baselineStatus": "compared",
         "needsReview": true,
         "note": "본문·결과 표만 자동 수신. 첨부 파일 내용은 재확인하지 않았습니다. 기존 AI 검토시각은 갱신하지 않습니다.",
         "resultCheck": {
-          "checkedAt": "2026-12-20T21:34:22.188+00:00",
+          "checkedAt": "2026-12-26T05:50:02.974+00:00",
           "status": "checked",
-          "changedUnitIds": [
-            "auto-040559117d6724f4",
-            "auto-bcae160d196461df",
-            "auto-1474e85aad89f09f"
-          ],
+          "changedUnitIds": [],
           "preservedUnitIds": [],
           "unmatchedUnitIds": [],
           "issues": []
@@ -140234,14 +140523,14 @@
   "refresh": {
     "status": "success",
     "mode": "live",
-    "lastAttemptAt": "2026-12-25T22:51:24+00:00",
-    "lastSuccessAt": "2026-12-25T22:51:24+00:00",
+    "lastAttemptAt": "2026-12-26T05:49:52+00:00",
+    "lastSuccessAt": "2026-12-26T05:49:52+00:00",
     "candidatesCount": 1495,
     "coverage": {
       "description": "JOB-ALIO 최근60일 이내 진행중·비정규직·경영회계사무 목록, 목록최대2페이지·상세최대4건/회. 저장된 마감공고도 결과를 순환 재확인합니다. 전체공고 수집 아님.",
-      "queuedNoticeCount": 138,
-      "heldUnitCount": 1357,
-      "nextPage": 5,
+      "queuedNoticeCount": 137,
+      "heldUnitCount": 1358,
+      "nextPage": 6,
       "closedRecheck": {
         "recentDays": 30,
         "recentOrUnknownIntervalDays": 1,
@@ -140252,6 +140541,17 @@
       "requestLimit": 6,
       "automaticRetries": 0,
       "heldNotices": [
+        {
+          "id": "job-alio-308325",
+          "organization": "한국수자원공사",
+          "title": "[한국수자원공사] 전주권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308325",
+          "lastFetchedAt": "2026-12-26T05:50:00.132+00:00",
+          "reasons": [
+            "모집단위명만으로 사무직 여부 미확인"
+          ],
+          "status": "unverified"
+        },
         {
           "id": "job-alio-308331",
           "organization": "한국수자원공사",
@@ -140460,20 +140760,9 @@
             "모집단위명만으로 사무직 여부 미확인"
           ],
           "status": "unverified"
-        },
-        {
-          "id": "job-alio-307514",
-          "organization": "한국도로공사",
-          "title": "한국도로공사 직계약휴게소 시범운영 현장관리 기간제근로자(휴게소장) 채용공고",
-          "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307514",
-          "lastFetchedAt": "2026-11-30T08:16:47.784+00:00",
-          "reasons": [
-            "모집단위명만으로 사무직 여부 미확인"
-          ],
-          "status": "unverified"
         }
       ],
-      "heldNoticesTotal": 183,
+      "heldNoticesTotal": 184,
       "heldNoticesShownLimit": 20
     }
   }
