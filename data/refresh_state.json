@@ -2338,8 +2338,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-26T11:23:16.611+00:00",
-      "lastAttemptAt": "2026-11-23T07:34:17.580+00:00",
-      "lastSuccessAt": "2026-11-23T07:34:17.580+00:00",
+      "lastAttemptAt": "2026-12-26T12:58:40.210+00:00",
+      "lastSuccessAt": "2026-12-26T12:58:40.210+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-304927": {
@@ -4075,8 +4075,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-15T11:26:28.180+00:00",
-      "lastAttemptAt": "2026-11-05T19:55:54.924+00:00",
-      "lastSuccessAt": "2026-11-05T19:55:54.924+00:00"
+      "lastAttemptAt": "2026-12-26T12:58:36.907+00:00",
+      "lastSuccessAt": "2026-12-26T12:58:36.907+00:00"
     },
     "job-alio-305653": {
       "state": "held",
@@ -11992,7 +11992,7 @@
         "region_raw": "전북",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.10",
-        "closing_raw": "26.12.27 D-2",
+        "closing_raw": "26.12.27 D+0",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12003,7 +12003,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-24T13:49:23.576+00:00"
+      "lastSeenAt": "2026-12-26T12:58:26.152+00:00"
     },
     "job-alio-307988": {
       "state": "queued",
@@ -12180,7 +12180,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.14",
-        "closing_raw": "26.12.28 D-3",
+        "closing_raw": "26.12.28 D-1",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12191,7 +12191,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-24T13:49:23.576+00:00",
+      "lastSeenAt": "2026-12-26T12:58:26.152+00:00",
       "lastAttemptAt": "2026-12-22T00:31:52.525+00:00",
       "lastSuccessAt": "2026-12-22T00:31:52.525+00:00"
     },
@@ -12205,7 +12205,7 @@
         "region_raw": "전남광주",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.14",
-        "closing_raw": "26.12.29 D-4",
+        "closing_raw": "26.12.29 D-2",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12216,7 +12216,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-24T13:49:23.576+00:00"
+      "lastSeenAt": "2026-12-26T12:58:26.152+00:00"
     },
     "job-alio-308061": {
       "state": "published",
@@ -12808,8 +12808,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-12-25T05:56:55.627+00:00",
-      "lastAttemptAt": "2026-12-21T15:12:37.150+00:00",
-      "lastSuccessAt": "2026-12-21T15:12:37.150+00:00"
+      "lastAttemptAt": "2026-12-26T12:58:32.905+00:00",
+      "lastSuccessAt": "2026-12-26T12:58:32.905+00:00"
     },
     "job-alio-308234": {
       "state": "queued",
@@ -13242,7 +13242,7 @@
       "lastSuccessAt": "2026-12-26T05:50:00.132+00:00"
     },
     "job-alio-308323": {
-      "state": "queued",
+      "state": "held",
       "row": {
         "id": "job-alio-308323",
         "idx": "308323",
@@ -13262,7 +13262,9 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-24T22:51:01.809+00:00"
+      "lastSeenAt": "2026-12-24T22:51:01.809+00:00",
+      "lastAttemptAt": "2026-12-26T12:58:29.283+00:00",
+      "lastSuccessAt": "2026-12-26T12:58:29.283+00:00"
     },
     "job-alio-308322": {
       "state": "queued",
@@ -13308,7 +13310,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00"
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00"
     },
     "job-alio-308307": {
       "state": "queued",
@@ -13331,7 +13333,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00"
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00"
     },
     "job-alio-308306": {
       "state": "queued",
@@ -13354,7 +13356,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00"
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00"
     },
     "job-alio-308353": {
       "state": "published",
@@ -13377,7 +13379,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00",
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00",
       "lastAttemptAt": "2026-12-24T05:59:57.003+00:00",
       "lastSuccessAt": "2026-12-24T05:59:57.003+00:00"
     },
@@ -13402,7 +13404,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00",
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00",
       "lastAttemptAt": "2026-12-25T13:43:09.434+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
@@ -13427,7 +13429,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00"
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00"
     },
     "job-alio-308367": {
       "state": "queued",
@@ -13450,7 +13452,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00"
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00"
     },
     "job-alio-308366": {
       "state": "held",
@@ -13473,7 +13475,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00",
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00",
       "lastAttemptAt": "2026-12-24T13:49:27.532+00:00",
       "lastSuccessAt": "2026-12-24T13:49:27.532+00:00"
     },
@@ -13498,7 +13500,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00",
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00",
       "lastAttemptAt": "2026-12-24T22:51:04.773+00:00",
       "lastSuccessAt": "2026-12-24T22:51:04.773+00:00"
     },
@@ -13523,7 +13525,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:54.299+00:00",
+      "lastSeenAt": "2026-12-26T12:58:23.076+00:00",
       "lastAttemptAt": "2026-12-25T05:56:58.843+00:00",
       "lastSuccessAt": "2026-12-25T05:56:58.843+00:00"
     }
@@ -21042,136 +21044,6 @@
         "receivedAt": "2026-11-05T06:42:55.553+00:00"
       },
       "employmentEvidence": "기간제 근로자 창업지원(지역관광협력팀)"
-    },
-    "job-alio-305660:auto-d3568bba6efcb446": {
-      "id": "job-alio-305660:auto-d3568bba6efcb446",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번1. 보상일반역_광명시흥사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-63eb32c676b5edff": {
-      "id": "job-alio-305660:auto-63eb32c676b5edff",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번2. 보상일반역_화성사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-53074af9a0fd3923": {
-      "id": "job-alio-305660:auto-53074af9a0fd3923",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번3. 보상일반역_오산동탄사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-c8be9bb4b025f47c": {
-      "id": "job-alio-305660:auto-c8be9bb4b025f47c",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번4. 보상일반역_의왕과천사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-8c1f4edf00cba61e": {
-      "id": "job-alio-305660:auto-8c1f4edf00cba61e",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번5. 보상일반역_의왕과천사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-3eab9019e48cc149": {
-      "id": "job-alio-305660:auto-3eab9019e48cc149",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번7. 보상전문역_광명시흥사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-a252c491070e7ed7": {
-      "id": "job-alio-305660:auto-a252c491070e7ed7",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번8. 보상전문역_화성사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-10332e35cde2d5b3": {
-      "id": "job-alio-305660:auto-10332e35cde2d5b3",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번9. 보상전문역_오산동탄사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-6512c409e8bace9c": {
-      "id": "job-alio-305660:auto-6512c409e8bace9c",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번10. 보상전문역_의왕과천사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-305660:auto-fd85e6457bc23c98": {
-      "id": "job-alio-305660:auto-fd85e6457bc23c98",
-      "noticeId": "job-alio-305660",
-      "rawUnitName": "연번11. 보상전문역_의왕과천사업본부",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
-        "sha256": "043d8c81704e81d61cfb24bc5491e75c3b8328ce539e7d2ba2ed886bfe5c9a50",
-        "receivedAt": "2026-11-05T19:55:54.924+00:00"
-      },
-      "employmentEvidence": "비정규직"
     },
     "job-alio-306381:auto-71488109b5053e87": {
       "id": "job-alio-306381:auto-71488109b5053e87",
@@ -31182,8 +31054,151 @@
         "receivedAt": "2026-12-26T05:50:09.418+00:00"
       },
       "employmentEvidence": "5. 비대면상담/본부(용기한걸음센터)/계약직"
+    },
+    "job-alio-308323:auto-349abfe04a9a1e81": {
+      "id": "job-alio-308323:auto-349abfe04a9a1e81",
+      "noticeId": "job-alio-308323",
+      "rawUnitName": "단기계약근로자(금강보관리단)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308323",
+        "sha256": "5c04835a744d6a7c1540b8aed96f610062fbb729510ae42740c3793d4266141d",
+        "receivedAt": "2026-12-26T12:58:29.283+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-d3568bba6efcb446": {
+      "id": "job-alio-305660:auto-d3568bba6efcb446",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번1. 보상일반역_광명시흥사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-63eb32c676b5edff": {
+      "id": "job-alio-305660:auto-63eb32c676b5edff",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번2. 보상일반역_화성사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-53074af9a0fd3923": {
+      "id": "job-alio-305660:auto-53074af9a0fd3923",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번3. 보상일반역_오산동탄사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-c8be9bb4b025f47c": {
+      "id": "job-alio-305660:auto-c8be9bb4b025f47c",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번4. 보상일반역_의왕과천사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-8c1f4edf00cba61e": {
+      "id": "job-alio-305660:auto-8c1f4edf00cba61e",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번5. 보상일반역_의왕과천사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-3eab9019e48cc149": {
+      "id": "job-alio-305660:auto-3eab9019e48cc149",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번7. 보상전문역_광명시흥사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-a252c491070e7ed7": {
+      "id": "job-alio-305660:auto-a252c491070e7ed7",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번8. 보상전문역_화성사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-10332e35cde2d5b3": {
+      "id": "job-alio-305660:auto-10332e35cde2d5b3",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번9. 보상전문역_오산동탄사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-6512c409e8bace9c": {
+      "id": "job-alio-305660:auto-6512c409e8bace9c",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번10. 보상전문역_의왕과천사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-305660:auto-fd85e6457bc23c98": {
+      "id": "job-alio-305660:auto-fd85e6457bc23c98",
+      "noticeId": "job-alio-305660",
+      "rawUnitName": "연번11. 보상전문역_의왕과천사업본부",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305660",
+        "sha256": "95cecf20896fdbb05e7a084150c8735649003e0af18c1af65ff0b9e21e833806",
+        "receivedAt": "2026-12-26T12:58:36.907+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 6,
+  "nextPage": 2,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
