@@ -471,7 +471,7 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-20T04:52:39.279+00:00",
-      "lastAttemptAt": "2026-11-23T23:51:29.663+00:00",
+      "lastAttemptAt": "2026-12-27T05:43:19.607+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error",
       "lastSuccessAt": "2026-11-23T23:51:29.663+00:00"
     },
@@ -6885,8 +6885,9 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-09T06:23:10.093+00:00",
-      "lastAttemptAt": "2026-11-06T06:40:23.379+00:00",
-      "lastSuccessAt": "2026-11-06T06:40:23.379+00:00"
+      "lastAttemptAt": "2026-12-27T05:42:58.581+00:00",
+      "lastSuccessAt": "2026-11-06T06:40:23.379+00:00",
+      "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-306404": {
       "state": "published",
@@ -12192,8 +12193,9 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-12-26T12:58:26.152+00:00",
-      "lastAttemptAt": "2026-12-22T00:31:52.525+00:00",
-      "lastSuccessAt": "2026-12-22T00:31:52.525+00:00"
+      "lastAttemptAt": "2026-12-27T05:42:37.554+00:00",
+      "lastSuccessAt": "2026-12-22T00:31:52.525+00:00",
+      "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-307969": {
       "state": "queued",
@@ -13312,7 +13314,9 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T21:47:11.447+00:00"
+      "lastSeenAt": "2026-12-26T21:47:11.447+00:00",
+      "lastAttemptAt": "2026-12-27T05:42:16.524+00:00",
+      "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
     "job-alio-308307": {
       "state": "queued",
