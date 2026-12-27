@@ -497,9 +497,9 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-20T04:52:39.279+00:00",
-      "lastAttemptAt": "2026-11-24T09:51:50.539+00:00",
+      "lastAttemptAt": "2026-12-27T22:14:38.953+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error",
-      "lastSuccessAt": "2026-11-24T09:51:50.539+00:00"
+      "lastSuccessAt": "2026-12-27T22:14:38.953+00:00"
     },
     "job-alio-304697": {
       "state": "published",
@@ -7011,8 +7011,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-09T06:23:10.093+00:00",
-      "lastAttemptAt": "2026-11-07T05:55:59.972+00:00",
-      "lastSuccessAt": "2026-11-07T05:55:59.972+00:00"
+      "lastAttemptAt": "2026-12-27T22:14:35.890+00:00",
+      "lastSuccessAt": "2026-12-27T22:14:35.890+00:00"
     },
     "job-alio-306444": {
       "state": "held",
@@ -12242,8 +12242,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-12-26T05:49:57.494+00:00",
-      "lastAttemptAt": "2026-12-22T23:03:17.752+00:00",
-      "lastSuccessAt": "2026-12-22T23:03:17.752+00:00"
+      "lastAttemptAt": "2026-12-27T22:14:32.863+00:00",
+      "lastSuccessAt": "2026-12-27T22:14:32.863+00:00"
     },
     "job-alio-308058": {
       "state": "queued",
@@ -12759,11 +12759,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308220",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308215": {
       "state": "queued",
@@ -12782,11 +12782,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308215",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308243": {
       "state": "published",
@@ -12805,11 +12805,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308243",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00",
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00",
       "lastAttemptAt": "2026-12-26T12:58:32.905+00:00",
       "lastSuccessAt": "2026-12-26T12:58:32.905+00:00"
     },
@@ -12830,11 +12830,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308234",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00",
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00",
       "lastAttemptAt": "2026-12-22T00:31:47.281+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
@@ -12848,7 +12848,7 @@
         "region_raw": "서울 외 4",
         "employment_raw": "무기계약직 외 1",
         "registered_raw": "2026.12.21",
-        "closing_raw": "27.01.04 D-9",
+        "closing_raw": "27.01.04 D-7",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12859,7 +12859,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308231": {
       "state": "queued",
@@ -12871,7 +12871,7 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.21",
-        "closing_raw": "27.01.05 D-10",
+        "closing_raw": "27.01.05 D-8",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -12882,7 +12882,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308278": {
       "state": "held",
@@ -12997,11 +12997,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308266",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308262": {
       "state": "queued",
@@ -13020,11 +13020,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308262",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308257": {
       "state": "queued",
@@ -13043,11 +13043,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308257",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308279": {
       "state": "queued",
@@ -13066,11 +13066,11 @@
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308279",
-        "list_page": 3,
+        "list_page": 4,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:20.571+00:00"
+      "lastSeenAt": "2026-12-27T22:14:26.591+00:00"
     },
     "job-alio-308281": {
       "state": "published",
@@ -13458,7 +13458,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:16.764+00:00",
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00",
       "lastAttemptAt": "2026-12-27T13:12:24.637+00:00",
       "lastSuccessAt": "2026-12-27T13:12:24.637+00:00"
     },
@@ -13483,7 +13483,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-27T13:12:16.764+00:00",
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00",
       "lastAttemptAt": "2026-12-24T13:49:27.532+00:00",
       "lastSuccessAt": "2026-12-24T13:49:27.532+00:00"
     },
@@ -13536,6 +13536,192 @@
       "lastSeenAt": "2026-12-27T13:12:16.764+00:00",
       "lastAttemptAt": "2026-12-25T05:56:58.843+00:00",
       "lastSuccessAt": "2026-12-25T05:56:58.843+00:00"
+    },
+    "job-alio-308370": {
+      "state": "held",
+      "row": {
+        "id": "job-alio-308370",
+        "idx": "308370",
+        "title": "한국토지주택공사 광주전남지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "전남광주",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308370",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00",
+      "lastAttemptAt": "2026-12-27T22:14:29.631+00:00",
+      "lastSuccessAt": "2026-12-27T22:14:29.631+00:00"
+    },
+    "job-alio-308368": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308368",
+        "idx": "308368",
+        "title": "한국토지주택공사 경기북부지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "경기",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.11 D-14",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308368",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308363": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308363",
+        "idx": "308363",
+        "title": "한국토지주택공사 대구경북지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "대구",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308363",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308362": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308362",
+        "idx": "308362",
+        "title": "한국토지주택공사 충북지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "충북",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308362",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308358": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308358",
+        "idx": "308358",
+        "title": "한국토지주택공사 인천지역본부 기간제근로자(보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "인천 외 1",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308358",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308354": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308354",
+        "idx": "308354",
+        "title": "한국환경공단 수도권동부환경본부 환경시설관리처 기간제근로자(촉탁직,일용직) 채용 공고",
+        "org": "한국환경공단",
+        "region_raw": "경기",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.11 D-14",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308354",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308345": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308345",
+        "idx": "308345",
+        "title": "한국토지주택공사 대전충남지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "대전 외 1",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308345",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
+    },
+    "job-alio-308327": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308327",
+        "idx": "308327",
+        "title": "한국토지주택공사 경기남부지역본부 기간제근로자(보상일반역, 보상전문역) 채용공고",
+        "org": "한국토지주택공사",
+        "region_raw": "경기",
+        "employment_raw": "비정규직",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.22 D-25",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308327",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-27T22:14:23.262+00:00"
     }
   },
   "candidates": {
@@ -21430,19 +21616,6 @@
       },
       "employmentEvidence": "계약직_철도운영단 호남권 2권역_전호연료직"
     },
-    "job-alio-306419:auto-719e04ae587b7136": {
-      "id": "job-alio-306419:auto-719e04ae587b7136",
-      "noticeId": "job-alio-306419",
-      "rawUnitName": "전산",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=306419",
-        "sha256": "67da5f4a7a90ad77665d5f314acde661fdca52bcb6b288aa5c80a5379e320c80",
-        "receivedAt": "2026-11-07T05:55:59.972+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
     "job-alio-306336:auto-748d6c24074ce575": {
       "id": "job-alio-306336:auto-748d6c24074ce575",
       "noticeId": "job-alio-306336",
@@ -24326,71 +24499,6 @@
         "url": "https://job.alio.go.kr/recruitview.do?idx=307395",
         "sha256": "ab016fcdacfaf7280b12b17e39554cd301dc23c137b447f03d3aa096b2cc5e79",
         "receivedAt": "2026-11-24T09:51:41.413+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304699:auto-30c0503df98be4e0": {
-      "id": "job-alio-304699:auto-30c0503df98be4e0",
-      "noticeId": "job-alio-304699",
-      "rawUnitName": "탄소중립분야 아이디어거래사업화지원사업",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
-        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
-        "receivedAt": "2026-11-24T09:51:50.539+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304699:auto-f62dd85fbfee6d76": {
-      "id": "job-alio-304699:auto-f62dd85fbfee6d76",
-      "noticeId": "job-alio-304699",
-      "rawUnitName": "특허기반 사업화 R&D사업",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
-        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
-        "receivedAt": "2026-11-24T09:51:50.539+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304699:auto-c2789b21e9e3ca4b": {
-      "id": "job-alio-304699:auto-c2789b21e9e3ca4b",
-      "noticeId": "job-alio-304699",
-      "rawUnitName": "지식재산거래지원사업",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
-        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
-        "receivedAt": "2026-11-24T09:51:50.539+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304699:auto-2de08b5814721f00": {
-      "id": "job-alio-304699:auto-2de08b5814721f00",
-      "noticeId": "job-alio-304699",
-      "rawUnitName": "직업계고 인식제고사업(사업관리)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
-        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
-        "receivedAt": "2026-11-24T09:51:50.539+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304699:auto-c55c44bd65829c9e": {
-      "id": "job-alio-304699:auto-c55c44bd65829c9e",
-      "noticeId": "job-alio-304699",
-      "rawUnitName": "특허분석평가시스템 운용사업",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
-        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
-        "receivedAt": "2026-11-24T09:51:50.539+00:00"
       },
       "employmentEvidence": "비정규직"
     },
@@ -30140,19 +30248,6 @@
       },
       "employmentEvidence": "비정규직"
     },
-    "job-alio-308061:auto-d99f5911fafd932c": {
-      "id": "job-alio-308061:auto-d99f5911fafd932c",
-      "noticeId": "job-alio-308061",
-      "rawUnitName": "계약직연구원(인공지능 기반 해양데이터 활용 기술 개발)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
-        "sha256": "a792da9244ddba894ac5cf47571288b9a7d00392927cdf49a2077a4bd55d28fb",
-        "receivedAt": "2026-12-22T23:03:17.752+00:00"
-      },
-      "employmentEvidence": "계약직연구원(인공지능 기반 해양데이터 활용 기술 개발)"
-    },
     "job-alio-304899:auto-772f27ff04d77ec7": {
       "id": "job-alio-304899:auto-772f27ff04d77ec7",
       "noticeId": "job-alio-304899",
@@ -31231,8 +31326,151 @@
         "receivedAt": "2026-12-27T13:12:34.433+00:00"
       },
       "employmentEvidence": "해양교통안전문화 진흥사업(육아휴직 대체 채용)"
+    },
+    "job-alio-308370:auto-2280aa35884d9a89": {
+      "id": "job-alio-308370:auto-2280aa35884d9a89",
+      "noticeId": "job-alio-308370",
+      "rawUnitName": "(연번1) 보상팀 - 보상일반역",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308370",
+        "sha256": "f0734b8a6b03098ecd674dc42e0cef70c55e9a0572f643ddaeee9d8b6d2b0916",
+        "receivedAt": "2026-12-27T22:14:29.631+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308370:auto-1c47115d948e9beb": {
+      "id": "job-alio-308370:auto-1c47115d948e9beb",
+      "noticeId": "job-alio-308370",
+      "rawUnitName": "(연번2) 보상팀 - 보상일반역",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308370",
+        "sha256": "f0734b8a6b03098ecd674dc42e0cef70c55e9a0572f643ddaeee9d8b6d2b0916",
+        "receivedAt": "2026-12-27T22:14:29.631+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308370:auto-4de2d3a773ec542d": {
+      "id": "job-alio-308370:auto-4de2d3a773ec542d",
+      "noticeId": "job-alio-308370",
+      "rawUnitName": "(연번3) 보상팀 - 보상전문역",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308370",
+        "sha256": "f0734b8a6b03098ecd674dc42e0cef70c55e9a0572f643ddaeee9d8b6d2b0916",
+        "receivedAt": "2026-12-27T22:14:29.631+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308370:auto-244850c1a30b0e17": {
+      "id": "job-alio-308370:auto-244850c1a30b0e17",
+      "noticeId": "job-alio-308370",
+      "rawUnitName": "(연번4) 보상팀 - 보상전문역(목포임성 보상사업소)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308370",
+        "sha256": "f0734b8a6b03098ecd674dc42e0cef70c55e9a0572f643ddaeee9d8b6d2b0916",
+        "receivedAt": "2026-12-27T22:14:29.631+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308061:auto-d99f5911fafd932c": {
+      "id": "job-alio-308061:auto-d99f5911fafd932c",
+      "noticeId": "job-alio-308061",
+      "rawUnitName": "계약직연구원(인공지능 기반 해양데이터 활용 기술 개발)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
+        "sha256": "a792da9244ddba894ac5cf47571288b9a7d00392927cdf49a2077a4bd55d28fb",
+        "receivedAt": "2026-12-27T22:14:32.863+00:00"
+      },
+      "employmentEvidence": "계약직연구원(인공지능 기반 해양데이터 활용 기술 개발)"
+    },
+    "job-alio-306419:auto-719e04ae587b7136": {
+      "id": "job-alio-306419:auto-719e04ae587b7136",
+      "noticeId": "job-alio-306419",
+      "rawUnitName": "전산",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=306419",
+        "sha256": "9d6a06d8c964b163cf40248e822aadf8589c5a9f2056d5b5b897a51f5e009bc0",
+        "receivedAt": "2026-12-27T22:14:35.890+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304699:auto-30c0503df98be4e0": {
+      "id": "job-alio-304699:auto-30c0503df98be4e0",
+      "noticeId": "job-alio-304699",
+      "rawUnitName": "탄소중립분야 아이디어거래사업화지원사업",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
+        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
+        "receivedAt": "2026-12-27T22:14:38.953+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304699:auto-f62dd85fbfee6d76": {
+      "id": "job-alio-304699:auto-f62dd85fbfee6d76",
+      "noticeId": "job-alio-304699",
+      "rawUnitName": "특허기반 사업화 R&D사업",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
+        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
+        "receivedAt": "2026-12-27T22:14:38.953+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304699:auto-c2789b21e9e3ca4b": {
+      "id": "job-alio-304699:auto-c2789b21e9e3ca4b",
+      "noticeId": "job-alio-304699",
+      "rawUnitName": "지식재산거래지원사업",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
+        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
+        "receivedAt": "2026-12-27T22:14:38.953+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304699:auto-2de08b5814721f00": {
+      "id": "job-alio-304699:auto-2de08b5814721f00",
+      "noticeId": "job-alio-304699",
+      "rawUnitName": "직업계고 인식제고사업(사업관리)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
+        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
+        "receivedAt": "2026-12-27T22:14:38.953+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304699:auto-c55c44bd65829c9e": {
+      "id": "job-alio-304699:auto-c55c44bd65829c9e",
+      "noticeId": "job-alio-304699",
+      "rawUnitName": "특허분석평가시스템 운용사업",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304699",
+        "sha256": "9b4f47345bde7e0c12864b8e841dff656f3b1c00edb57f9b4724d035b764cfa9",
+        "receivedAt": "2026-12-27T22:14:38.953+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 4,
+  "nextPage": 5,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
