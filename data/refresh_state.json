@@ -523,9 +523,9 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-09-20T04:52:39.279+00:00",
-      "lastAttemptAt": "2026-11-24T22:24:40.450+00:00",
+      "lastAttemptAt": "2026-12-28T22:25:09.442+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error",
-      "lastSuccessAt": "2026-11-24T22:24:40.450+00:00"
+      "lastSuccessAt": "2026-12-28T22:25:09.442+00:00"
     },
     "job-alio-304695": {
       "state": "published",
@@ -6208,8 +6208,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-11-07T12:57:50.296+00:00",
-      "lastAttemptAt": "2026-11-07T21:48:00.349+00:00",
-      "lastSuccessAt": "2026-11-07T21:48:00.349+00:00"
+      "lastAttemptAt": "2026-12-28T22:25:06.322+00:00",
+      "lastSuccessAt": "2026-12-28T22:25:06.322+00:00"
     },
     "job-alio-306278": {
       "state": "published",
@@ -12280,18 +12280,18 @@
         "region_raw": "세종",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.16",
-        "closing_raw": "26.12.31 D-4",
+        "closing_raw": "26.12.31 D-2",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308119",
-        "list_page": 5,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:57.494+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-25T13:43:30.957+00:00",
       "lastSuccessAt": "2026-12-20T12:10:38.507+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
@@ -12306,18 +12306,18 @@
         "region_raw": "해외",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-3",
+        "closing_raw": "26.12.30 D-1",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308103",
-        "list_page": 5,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:57.494+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-20T17:19:02.858+00:00",
       "lastSuccessAt": "2026-12-20T17:19:02.858+00:00"
     },
@@ -12331,18 +12331,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.29 D-2",
+        "closing_raw": "26.12.29 D+0",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308096",
-        "list_page": 5,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:57.494+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-26T05:50:02.974+00:00",
       "lastSuccessAt": "2026-12-26T05:50:02.974+00:00"
     },
@@ -12356,18 +12356,18 @@
         "region_raw": "대전 외 1",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.15",
-        "closing_raw": "26.12.30 D-3",
+        "closing_raw": "26.12.30 D-1",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308085",
-        "list_page": 5,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:57.494+00:00"
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00"
     },
     "job-alio-308079": {
       "state": "published",
@@ -12452,18 +12452,18 @@
         "region_raw": "대전",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "27.01.03 D-7",
+        "closing_raw": "27.01.03 D-5",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308133",
-        "list_page": 5,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-26T05:49:57.494+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-24T22:51:07.949+00:00",
       "lastSuccessAt": "2026-12-24T22:51:07.949+00:00"
     },
@@ -12502,18 +12502,18 @@
         "region_raw": "충남",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-5",
+        "closing_raw": "26.12.31 D-2",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308159",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-17T22:02:31.081+00:00",
       "lastSuccessAt": "2026-12-17T22:02:31.081+00:00"
     },
@@ -12527,18 +12527,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-5",
+        "closing_raw": "26.12.31 D-2",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308156",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-24T13:49:31.774+00:00",
       "lastSuccessAt": "2026-12-24T13:49:31.774+00:00"
     },
@@ -12602,18 +12602,18 @@
         "region_raw": "경기",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "26.12.31 D-5",
+        "closing_raw": "26.12.31 D-2",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308171",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-25T22:51:36.039+00:00",
       "lastSuccessAt": "2026-12-25T22:51:36.039+00:00"
     },
@@ -12627,20 +12627,20 @@
         "region_raw": "강원",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.17",
-        "closing_raw": "27.01.03 D-8",
+        "closing_raw": "27.01.03 D-5",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308170",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00",
-      "lastAttemptAt": "2026-12-23T22:54:20.350+00:00",
-      "lastSuccessAt": "2026-12-23T22:54:20.350+00:00"
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
+      "lastAttemptAt": "2026-12-28T22:25:03.160+00:00",
+      "lastSuccessAt": "2026-12-28T22:25:03.160+00:00"
     },
     "job-alio-308189": {
       "state": "published",
@@ -12702,18 +12702,18 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.18",
-        "closing_raw": "27.01.04 D-9",
+        "closing_raw": "27.01.04 D-6",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308182",
-        "list_page": 4,
+        "list_page": 6,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-25T22:51:29.082+00:00",
+      "lastSeenAt": "2026-12-28T22:24:55.960+00:00",
       "lastAttemptAt": "2026-12-26T21:47:20.843+00:00",
       "lastSuccessAt": "2026-12-26T21:47:20.843+00:00"
     },
@@ -13558,7 +13558,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00",
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00",
       "lastAttemptAt": "2026-12-27T22:14:29.631+00:00",
       "lastSuccessAt": "2026-12-27T22:14:29.631+00:00"
     },
@@ -13744,7 +13744,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00",
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00",
       "lastAttemptAt": "2026-12-28T06:23:57.550+00:00",
       "lastSuccessAt": "2026-12-28T06:23:57.550+00:00"
     },
@@ -13769,7 +13769,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
     },
     "job-alio-308397": {
       "state": "queued",
@@ -13792,7 +13792,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
     },
     "job-alio-308392": {
       "state": "queued",
@@ -13815,7 +13815,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
     },
     "job-alio-308391": {
       "state": "queued",
@@ -13838,7 +13838,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
     },
     "job-alio-308390": {
       "state": "queued",
@@ -13861,7 +13861,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
     },
     "job-alio-308388": {
       "state": "queued",
@@ -13884,7 +13884,55 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-28T06:23:49.741+00:00"
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
+    },
+    "job-alio-308398": {
+      "state": "queued",
+      "row": {
+        "id": "job-alio-308398",
+        "idx": "308398",
+        "title": "[제2026-129호] 2026년도 제8차 경상북도장애아동·발달장애인지원센터 장애아동지원팀 육아휴직 대체인력, 체험형 청년인턴(장애인 제한경쟁) 채용 공고",
+        "org": "한국장애인개발원",
+        "region_raw": "경북",
+        "employment_raw": "비정규직 외 1",
+        "registered_raw": "2026.12.29",
+        "closing_raw": "27.01.12 D-14",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308398",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00"
+    },
+    "job-alio-308428": {
+      "state": "published",
+      "row": {
+        "id": "job-alio-308428",
+        "idx": "308428",
+        "title": "2027년 한국고용노동교육원 제1차 계약직(일반, 체험형 청년인턴) 채용 공고",
+        "org": "한국고용노동교육원",
+        "region_raw": "경기",
+        "employment_raw": "비정규직 외 1",
+        "registered_raw": "2026.12.28",
+        "closing_raw": "27.01.12 D-14",
+        "application_period": {
+          "raw": null,
+          "status": "미확인",
+          "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
+        },
+        "source_url": "https://job.alio.go.kr/recruitview.do?idx=308428",
+        "list_page": 1,
+        "collection_method": "python_public_html",
+        "review_status": "transport_sample_not_office_unit_reviewed"
+      },
+      "lastSeenAt": "2026-12-28T22:24:52.563+00:00",
+      "lastAttemptAt": "2026-12-28T22:25:00.011+00:00",
+      "lastSuccessAt": "2026-12-28T22:25:00.011+00:00"
     }
   },
   "candidates": {
@@ -24561,188 +24609,6 @@
       },
       "employmentEvidence": "비정규직"
     },
-    "job-alio-304697:auto-acc8ae326e227cd2": {
-      "id": "job-alio-304697:auto-acc8ae326e227cd2",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "육휴대체_전산전문요원_중급기술자(개인정보 보호 업무)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-8da740a9ac6682fb": {
-      "id": "job-alio-304697:auto-8da740a9ac6682fb",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "육휴대체_전산전문요원_중급기술자(보건의료정보 AX 사업 관리)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-0c8694d4e0e12c84": {
-      "id": "job-alio-304697:auto-0c8694d4e0e12c84",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "육휴대체_전산전문요원_중급기술자(방역통합정보시스템 운영)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-3bbb734788626f0c": {
-      "id": "job-alio-304697:auto-3bbb734788626f0c",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_중급기술자(기관 운영 및 정보보호 업무)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-1605e0d56260e03a": {
-      "id": "job-alio-304697:auto-1605e0d56260e03a",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_중급기술자(휴·폐업의료기관 진료기록보관시스템 운영)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-cf9a3d6631fe2740": {
-      "id": "job-alio-304697:auto-cf9a3d6631fe2740",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_중급기술자(희귀질환 등록관리시스템 운영)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-b46ae3cd4dc6740e": {
-      "id": "job-alio-304697:auto-b46ae3cd4dc6740e",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_중급기술자(국가통합바이오빅데이터 정보화 사업 관리 및 운영 지원)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-c4b1613ac88d4853": {
-      "id": "job-alio-304697:auto-c4b1613ac88d4853",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_초급기술자(건강정보 고속도로 마이데이터 검증 및 기술 지원 등)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-254866989c645bdd": {
-      "id": "job-alio-304697:auto-254866989c645bdd",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "연구직_선임연구원(국가통합바이오빅데이터 수집·연계, 표준화·품질관리·개방)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-706bcac607f83304": {
-      "id": "job-alio-304697:auto-706bcac607f83304",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "연구직_연구원(국가통합바이오빅데이터 수집·연계 및 표준화·품질관리·개방)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-9d49f36989495ff5": {
-      "id": "job-alio-304697:auto-9d49f36989495ff5",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "연구직_연구원(국가통합바이오빅데이터 사업 운영지원)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-091816aaade78ee7": {
-      "id": "job-alio-304697:auto-091816aaade78ee7",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "연구직_연구보조원(국가통합바이오빅데이터 수집·연계 및 표준화·품질관리·개방 행정업무 지원)",
-      "status": "held",
-      "reason": "office_and_other_role_mixed_in_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-dc31574162c81677": {
-      "id": "job-alio-304697:auto-dc31574162c81677",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_고급기술자(오송지소_국가통합바이오빅데이터 정보화 사업 운영)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-304697:auto-0637144c013a5ca5": {
-      "id": "job-alio-304697:auto-0637144c013a5ca5",
-      "noticeId": "job-alio-304697",
-      "rawUnitName": "전산전문요원_초급기술자(오송지소_국가통합바이오빅데이터 정보화 사업 운영 지원)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
-        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
-        "receivedAt": "2026-11-24T22:24:40.450+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
     "job-alio-307391:auto-53a689f3f3503de6": {
       "id": "job-alio-307391:auto-53a689f3f3503de6",
       "noticeId": "job-alio-307391",
@@ -30437,45 +30303,6 @@
       },
       "employmentEvidence": "비정규직"
     },
-    "job-alio-308170:auto-7ab8ff571113459b": {
-      "id": "job-alio-308170:auto-7ab8ff571113459b",
-      "noticeId": "job-alio-308170",
-      "rawUnitName": "기록물",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
-        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
-        "receivedAt": "2026-12-23T22:54:20.350+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-308170:auto-beff908259d22050": {
-      "id": "job-alio-308170:auto-beff908259d22050",
-      "noticeId": "job-alio-308170",
-      "rawUnitName": "안전",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
-        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
-        "receivedAt": "2026-12-23T22:54:20.350+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
-    "job-alio-308170:auto-719e04ae587b7136": {
-      "id": "job-alio-308170:auto-719e04ae587b7136",
-      "noticeId": "job-alio-308170",
-      "rawUnitName": "전산",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
-        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
-        "receivedAt": "2026-12-23T22:54:20.350+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
     "job-alio-305310:auto-f3e84f941f1d2794": {
       "id": "job-alio-305310:auto-f3e84f941f1d2794",
       "noticeId": "job-alio-305310",
@@ -31658,8 +31485,255 @@
         "receivedAt": "2026-12-28T06:24:04.230+00:00"
       },
       "employmentEvidence": "전기안전(계약직(4급 상당))"
+    },
+    "job-alio-308428:auto-e17937530d5b656b": {
+      "id": "job-alio-308428:auto-e17937530d5b656b",
+      "noticeId": "job-alio-308428",
+      "rawUnitName": "체험형 청년인턴(홍보) / 2명",
+      "status": "held",
+      "reason": "not_target_employment",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
+        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
+        "receivedAt": "2026-12-28T22:25:00.011+00:00"
+      },
+      "employmentEvidence": "체험형 청년인턴(홍보) / 2명"
+    },
+    "job-alio-308428:auto-dc4daa52386cf9ce": {
+      "id": "job-alio-308428:auto-dc4daa52386cf9ce",
+      "noticeId": "job-alio-308428",
+      "rawUnitName": "체험형 청년인턴(개발지원) / 1명",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
+        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
+        "receivedAt": "2026-12-28T22:25:00.011+00:00"
+      },
+      "employmentEvidence": "체험형 청년인턴(개발지원) / 1명"
+    },
+    "job-alio-308170:auto-7ab8ff571113459b": {
+      "id": "job-alio-308170:auto-7ab8ff571113459b",
+      "noticeId": "job-alio-308170",
+      "rawUnitName": "기록물",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
+        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
+        "receivedAt": "2026-12-28T22:25:03.160+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308170:auto-beff908259d22050": {
+      "id": "job-alio-308170:auto-beff908259d22050",
+      "noticeId": "job-alio-308170",
+      "rawUnitName": "안전",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
+        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
+        "receivedAt": "2026-12-28T22:25:03.160+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-308170:auto-719e04ae587b7136": {
+      "id": "job-alio-308170:auto-719e04ae587b7136",
+      "noticeId": "job-alio-308170",
+      "rawUnitName": "전산",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308170",
+        "sha256": "be8e9dd9c2b755426b59bdb529ec1c31bb9145b9c99f2911980c2dbec6112375",
+        "receivedAt": "2026-12-28T22:25:03.160+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-acc8ae326e227cd2": {
+      "id": "job-alio-304697:auto-acc8ae326e227cd2",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "육휴대체_전산전문요원_중급기술자(개인정보 보호 업무)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-8da740a9ac6682fb": {
+      "id": "job-alio-304697:auto-8da740a9ac6682fb",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "육휴대체_전산전문요원_중급기술자(보건의료정보 AX 사업 관리)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-0c8694d4e0e12c84": {
+      "id": "job-alio-304697:auto-0c8694d4e0e12c84",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "육휴대체_전산전문요원_중급기술자(방역통합정보시스템 운영)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-3bbb734788626f0c": {
+      "id": "job-alio-304697:auto-3bbb734788626f0c",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_중급기술자(기관 운영 및 정보보호 업무)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-1605e0d56260e03a": {
+      "id": "job-alio-304697:auto-1605e0d56260e03a",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_중급기술자(휴·폐업의료기관 진료기록보관시스템 운영)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-cf9a3d6631fe2740": {
+      "id": "job-alio-304697:auto-cf9a3d6631fe2740",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_중급기술자(희귀질환 등록관리시스템 운영)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-b46ae3cd4dc6740e": {
+      "id": "job-alio-304697:auto-b46ae3cd4dc6740e",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_중급기술자(국가통합바이오빅데이터 정보화 사업 관리 및 운영 지원)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-c4b1613ac88d4853": {
+      "id": "job-alio-304697:auto-c4b1613ac88d4853",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_초급기술자(건강정보 고속도로 마이데이터 검증 및 기술 지원 등)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-254866989c645bdd": {
+      "id": "job-alio-304697:auto-254866989c645bdd",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "연구직_선임연구원(국가통합바이오빅데이터 수집·연계, 표준화·품질관리·개방)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-706bcac607f83304": {
+      "id": "job-alio-304697:auto-706bcac607f83304",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "연구직_연구원(국가통합바이오빅데이터 수집·연계 및 표준화·품질관리·개방)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-9d49f36989495ff5": {
+      "id": "job-alio-304697:auto-9d49f36989495ff5",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "연구직_연구원(국가통합바이오빅데이터 사업 운영지원)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-091816aaade78ee7": {
+      "id": "job-alio-304697:auto-091816aaade78ee7",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "연구직_연구보조원(국가통합바이오빅데이터 수집·연계 및 표준화·품질관리·개방 행정업무 지원)",
+      "status": "held",
+      "reason": "office_and_other_role_mixed_in_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-dc31574162c81677": {
+      "id": "job-alio-304697:auto-dc31574162c81677",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_고급기술자(오송지소_국가통합바이오빅데이터 정보화 사업 운영)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
+    },
+    "job-alio-304697:auto-0637144c013a5ca5": {
+      "id": "job-alio-304697:auto-0637144c013a5ca5",
+      "noticeId": "job-alio-304697",
+      "rawUnitName": "전산전문요원_초급기술자(오송지소_국가통합바이오빅데이터 정보화 사업 운영 지원)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=304697",
+        "sha256": "7204d9cb4f33211ffde53c0b252f5ac4a5d25562874f88fff4e8703781e8b2a2",
+        "receivedAt": "2026-12-28T22:25:09.442+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 6,
+  "nextPage": 7,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
