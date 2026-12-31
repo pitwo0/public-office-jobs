@@ -1,50 +1,38 @@
 {
-  "startedAt": "2026-12-31T06:15:43+00:00",
+  "startedAt": "2026-12-31T14:37:28+00:00",
   "mode": "live",
   "records": [
     {
-      "id": "job-alio-308543",
+      "id": "job-alio-308542",
       "status": "added",
       "unitCount": 1
     },
     {
-      "id": "job-alio-308119",
-      "status": "unchanged",
-      "unitCount": 2
-    },
-    {
-      "id": "job-alio-300568",
+      "id": "job-alio-308171",
       "status": "unchanged",
       "unitCount": 1
     },
     {
-      "id": "job-alio-305497",
+      "id": "job-alio-306289",
+      "status": "results_changed",
+      "unitCount": 1
+    },
+    {
+      "id": "job-alio-304510",
       "status": "unchanged",
       "unitCount": 1
     }
   ],
-  "errors": [
-    {
-      "id": "job-alio-300568",
-      "phase": "result_fields",
-      "issues": [
-        {
-          "unitId": "office",
-          "status": "unverified",
-          "note": "현재 공식 표와 모집단위명이 정확히 대응하지 않아 결과를 연결하지 않았습니다."
-        }
-      ],
-      "error": "결과 표 일부 미확인·추출 실패. 기존 정상 결과를 보존했습니다.",
-      "existingNoticePreserved": true
-    }
-  ],
+  "errors": [],
   "newRemoteRequests": 6,
-  "status": "partial_success",
-  "noticeCount": 232,
+  "status": "success",
+  "noticeCount": 233,
   "added": 1,
-  "changedIds": [],
+  "changedIds": [
+    "job-alio-306289"
+  ],
   "deadlineEvents": [],
   "actualListPages": 2,
   "preservedFailedIds": [],
-  "finishedAt": "2026-12-31T06:16:04+00:00"
+  "finishedAt": "2026-12-31T14:37:45+00:00"
 }
