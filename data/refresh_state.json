@@ -2516,8 +2516,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-05T05:37:14.922+00:00",
-      "lastAttemptAt": "2026-11-11T14:20:57.040+00:00",
-      "lastSuccessAt": "2026-11-11T14:20:57.040+00:00"
+      "lastAttemptAt": "2027-01-02T13:39:47.629+00:00",
+      "lastSuccessAt": "2027-01-02T13:39:47.629+00:00"
     },
     "job-alio-305211": {
       "state": "held",
@@ -3649,8 +3649,8 @@
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
       "lastSeenAt": "2026-10-13T14:09:15.434+00:00",
-      "lastAttemptAt": "2026-11-28T19:59:18.014+00:00",
-      "lastSuccessAt": "2026-11-28T19:59:18.014+00:00"
+      "lastAttemptAt": "2027-01-02T13:39:51.217+00:00",
+      "lastSuccessAt": "2027-01-02T13:39:51.217+00:00"
     },
     "job-alio-305497": {
       "state": "published",
@@ -13740,18 +13740,18 @@
         "region_raw": "대구 외 1",
         "employment_raw": "무기계약직 외 1",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.11 D-11",
+        "closing_raw": "27.01.11 D-8",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308413",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T06:19:16.156+00:00",
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00",
       "lastAttemptAt": "2027-01-01T19:49:52.854+00:00",
       "lastSuccessAt": "2027-01-01T19:49:52.854+00:00"
     },
@@ -13765,7 +13765,7 @@
         "region_raw": "서울 외 11",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.11 D-11",
+        "closing_raw": "27.01.11 D-8",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13776,7 +13776,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00",
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00",
       "lastAttemptAt": "2026-12-29T19:56:31.101+00:00",
       "lastError": "원문 수신 실패·불완전·접근제한: transport_error"
     },
@@ -13790,7 +13790,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.12 D-12",
+        "closing_raw": "27.01.12 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13801,7 +13801,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308392": {
       "state": "queued",
@@ -13813,7 +13813,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.22 D-22",
+        "closing_raw": "27.01.22 D-19",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13824,7 +13824,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308391": {
       "state": "queued",
@@ -13836,7 +13836,7 @@
         "region_raw": "세종",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.20 D-20",
+        "closing_raw": "27.01.20 D-17",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13847,7 +13847,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308390": {
       "state": "queued",
@@ -13859,7 +13859,7 @@
         "region_raw": "서울 외 1",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.10 D-10",
+        "closing_raw": "27.01.10 D-7",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13870,7 +13870,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308388": {
       "state": "queued",
@@ -13882,7 +13882,7 @@
         "region_raw": "서울",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.22 D-22",
+        "closing_raw": "27.01.22 D-19",
         "application_period": {
           "raw": null,
           "status": "미확인",
@@ -13893,7 +13893,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T23:37:06.202+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308398": {
       "state": "queued",
@@ -13905,18 +13905,18 @@
         "region_raw": "경북",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.29",
-        "closing_raw": "27.01.12 D-12",
+        "closing_raw": "27.01.12 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308398",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T06:19:16.156+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00"
     },
     "job-alio-308428": {
       "state": "published",
@@ -13928,20 +13928,20 @@
         "region_raw": "경기",
         "employment_raw": "비정규직 외 1",
         "registered_raw": "2026.12.28",
-        "closing_raw": "27.01.12 D-12",
+        "closing_raw": "27.01.12 D-9",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308428",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T06:19:16.156+00:00",
-      "lastAttemptAt": "2026-12-28T22:25:00.011+00:00",
-      "lastSuccessAt": "2026-12-28T22:25:00.011+00:00"
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00",
+      "lastAttemptAt": "2027-01-02T13:39:44.707+00:00",
+      "lastSuccessAt": "2027-01-02T13:39:44.707+00:00"
     },
     "job-alio-308443": {
       "state": "held",
@@ -13953,18 +13953,18 @@
         "region_raw": "세종",
         "employment_raw": "비정규직",
         "registered_raw": "2026.12.29",
-        "closing_raw": "27.01.13 D-13",
+        "closing_raw": "27.01.13 D-10",
         "application_period": {
           "raw": null,
           "status": "미확인",
           "note": "목록의 등록일/마감일을 접수기간으로 바꾸지 않음"
         },
         "source_url": "https://job.alio.go.kr/recruitview.do?idx=308443",
-        "list_page": 2,
+        "list_page": 3,
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2026-12-30T06:19:16.156+00:00",
+      "lastSeenAt": "2027-01-02T13:39:36.345+00:00",
       "lastAttemptAt": "2026-12-29T07:01:36.554+00:00",
       "lastSuccessAt": "2026-12-29T07:01:36.554+00:00"
     },
@@ -13989,7 +13989,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00",
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00",
       "lastAttemptAt": "2026-12-30T06:19:20.095+00:00",
       "lastSuccessAt": "2026-12-30T06:19:20.095+00:00"
     },
@@ -14132,7 +14132,7 @@
       "lastSeenAt": "2027-01-02T06:06:10.035+00:00"
     },
     "job-alio-308474": {
-      "state": "queued",
+      "state": "published",
       "row": {
         "id": "job-alio-308474",
         "idx": "308474",
@@ -14152,7 +14152,9 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:10.035+00:00"
+      "lastSeenAt": "2027-01-02T06:06:10.035+00:00",
+      "lastAttemptAt": "2027-01-02T13:39:40.463+00:00",
+      "lastSuccessAt": "2027-01-02T13:39:40.463+00:00"
     },
     "job-alio-308473": {
       "state": "queued",
@@ -14244,7 +14246,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00",
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00",
       "lastAttemptAt": "2026-12-30T23:37:11.251+00:00",
       "lastSuccessAt": "2026-12-30T23:37:11.251+00:00"
     },
@@ -14269,7 +14271,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     },
     "job-alio-308519": {
       "state": "published",
@@ -14292,7 +14294,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00",
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00",
       "lastAttemptAt": "2027-01-01T19:49:49.755+00:00",
       "lastSuccessAt": "2027-01-01T19:49:49.755+00:00"
     },
@@ -14317,7 +14319,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     },
     "job-alio-308503": {
       "state": "published",
@@ -14340,7 +14342,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00",
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00",
       "lastAttemptAt": "2027-01-02T06:06:14.419+00:00",
       "lastSuccessAt": "2027-01-02T06:06:14.419+00:00"
     },
@@ -14365,7 +14367,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     },
     "job-alio-308561": {
       "state": "queued",
@@ -14388,7 +14390,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     },
     "job-alio-308543": {
       "state": "published",
@@ -14511,7 +14513,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     },
     "job-alio-308576": {
       "state": "queued",
@@ -14534,7 +14536,7 @@
         "collection_method": "python_public_html",
         "review_status": "transport_sample_not_office_unit_reviewed"
       },
-      "lastSeenAt": "2027-01-02T06:06:06.510+00:00"
+      "lastSeenAt": "2027-01-02T13:39:33.041+00:00"
     }
   },
   "candidates": {
@@ -23092,19 +23094,6 @@
       },
       "employmentEvidence": "비정규직"
     },
-    "job-alio-305152:auto-362aee2a21bb909a": {
-      "id": "job-alio-305152:auto-362aee2a21bb909a",
-      "noticeId": "job-alio-305152",
-      "rawUnitName": "(기술직) 시설유지관리(영선분야)",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=305152",
-        "sha256": "042cb83f20d3ab274f0d9f97f7fed2bd27a9bb187ada1fc73d28970c0a2c5bcd",
-        "receivedAt": "2026-11-11T14:20:57.040+00:00"
-      },
-      "employmentEvidence": "비정규직"
-    },
     "job-alio-306916:auto-4d1cc11125a7f71d": {
       "id": "job-alio-306916:auto-4d1cc11125a7f71d",
       "noticeId": "job-alio-306916",
@@ -31490,32 +31479,6 @@
       },
       "employmentEvidence": "전기안전(계약직(4급 상당))"
     },
-    "job-alio-308428:auto-e17937530d5b656b": {
-      "id": "job-alio-308428:auto-e17937530d5b656b",
-      "noticeId": "job-alio-308428",
-      "rawUnitName": "체험형 청년인턴(홍보) / 2명",
-      "status": "held",
-      "reason": "not_target_employment",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
-        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
-        "receivedAt": "2026-12-28T22:25:00.011+00:00"
-      },
-      "employmentEvidence": "체험형 청년인턴(홍보) / 2명"
-    },
-    "job-alio-308428:auto-dc4daa52386cf9ce": {
-      "id": "job-alio-308428:auto-dc4daa52386cf9ce",
-      "noticeId": "job-alio-308428",
-      "rawUnitName": "체험형 청년인턴(개발지원) / 1명",
-      "status": "held",
-      "reason": "office_role_not_identifiable_from_unit_name",
-      "evidence": {
-        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
-        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
-        "receivedAt": "2026-12-28T22:25:00.011+00:00"
-      },
-      "employmentEvidence": "체험형 청년인턴(개발지원) / 1명"
-    },
     "job-alio-308170:auto-7ab8ff571113459b": {
       "id": "job-alio-308170:auto-7ab8ff571113459b",
       "noticeId": "job-alio-308170",
@@ -32360,8 +32323,47 @@
         "receivedAt": "2027-01-02T06:06:26.722+00:00"
       },
       "employmentEvidence": "간호사(계약직_육아휴직대체/서울)"
+    },
+    "job-alio-308428:auto-e17937530d5b656b": {
+      "id": "job-alio-308428:auto-e17937530d5b656b",
+      "noticeId": "job-alio-308428",
+      "rawUnitName": "체험형 청년인턴(홍보) / 2명",
+      "status": "held",
+      "reason": "not_target_employment",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
+        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
+        "receivedAt": "2027-01-02T13:39:44.707+00:00"
+      },
+      "employmentEvidence": "체험형 청년인턴(홍보) / 2명"
+    },
+    "job-alio-308428:auto-dc4daa52386cf9ce": {
+      "id": "job-alio-308428:auto-dc4daa52386cf9ce",
+      "noticeId": "job-alio-308428",
+      "rawUnitName": "체험형 청년인턴(개발지원) / 1명",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=308428",
+        "sha256": "be0c60627bf792ebbc92d1b50aa6110fd6da48f898c72d57e01c43aa2e975f0d",
+        "receivedAt": "2027-01-02T13:39:44.707+00:00"
+      },
+      "employmentEvidence": "체험형 청년인턴(개발지원) / 1명"
+    },
+    "job-alio-305152:auto-362aee2a21bb909a": {
+      "id": "job-alio-305152:auto-362aee2a21bb909a",
+      "noticeId": "job-alio-305152",
+      "rawUnitName": "(기술직) 시설유지관리(영선분야)",
+      "status": "held",
+      "reason": "office_role_not_identifiable_from_unit_name",
+      "evidence": {
+        "url": "https://job.alio.go.kr/recruitview.do?idx=305152",
+        "sha256": "de2fc1ac073808eb897ee7abb6fb4090ec0384a09f8a833305442ce05efadc90",
+        "receivedAt": "2027-01-02T13:39:47.629+00:00"
+      },
+      "employmentEvidence": "비정규직"
     }
   },
-  "nextPage": 3,
+  "nextPage": 4,
   "schemaVersion": "automatic-refresh-state-0.2"
 }
